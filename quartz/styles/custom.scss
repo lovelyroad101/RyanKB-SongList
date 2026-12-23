@@ -1,0 +1,149 @@
+@use "./base.scss";
+
+/* 保留您原本的 Explorer 與 Dataview 設定 */
+.explorer {
+  overflow-x: auto !important;
+  &::-webkit-scrollbar { height: 4px; }
+  &::-webkit-scrollbar-thumb { background: #888; border-radius: 2px; }
+}
+.explorer .folder-container a, 
+.explorer .folder-container button {
+  white-space: nowrap !important; display: inline-block; min-width: max-content; padding-right: 10px;
+}
+.explorer .folder-outer { min-width: max-content; }
+.dataview.table-view-table tr { border-bottom: 1px solid rgba(255, 255, 255, 0.2); }
+
+
+/* ======================================================
+   [!lyrics] 最終極版 (支援自然換行 & 清單)
+   ====================================================== */
+
+/* 1. 容器設定 */
+.callout[data-callout="lyrics"] {
+    background-color: transparent !important;
+    border: none !important;
+    box-shadow: none !important;
+    padding: 0 !important;
+    margin: 0 !important;
+}
+.callout[data-callout="lyrics"] .callout-title { display: none; }
+
+/* 2. 核心佈局：Grid */
+.callout[data-callout="lyrics"] .callout-content {
+    display: grid;
+    /* 定義兩欄：[圖片寬度] [文字寬度] */
+    grid-template-columns: minmax(200px, 40%) 1fr;
+    gap: 30px;
+    align-items: start;
+}
+
+/* 3. 左側圖片 (永遠鎖定在左邊) */
+/* 選擇內容裡的第一個元素 (通常是包含圖片的段落) */
+.callout[data-callout="lyrics"] .callout-content > p:first-child {
+    margin: 0 !important;
+    grid-column: 1;      /* 放在第 1 欄 */
+    grid-row: 1 / span 99; /* 【關鍵】讓圖片向下延伸佔用 99 行，強迫右邊文字只能待在右邊 */
+}
+
+.callout[data-callout="lyrics"] .callout-content > p:first-child img {
+    width: 100%;
+    height: auto;
+    border-radius: 6px;
+    display: block;
+}
+
+/* 4. 右側文字 (自動抓取所有非圖片的內容) */
+.callout[data-callout="lyrics"] .callout-content > *:not(:first-child) {
+    grid-column: 2; /* 強制放在第 2 欄 */
+    text-align: left !important;
+    margin-top: 0 !important;
+    margin-bottom: 0.5em !important; 
+    
+    /* 【新增這行】這就是魔法！它會保留您在 Markdown 裡按下的所有 Enter 換行 */
+    white-space: pre-wrap !important; 
+}
+
+/* 5. 針對清單的特別優化 (如果您想用清單的話) */
+.callout[data-callout="lyrics"] .callout-content ul,
+.callout[data-callout="lyrics"] .callout-content ol {
+    margin-left: 1em !important;
+    padding-left: 0 !important;
+}
+
+/* 隱藏列表頁右側的標籤 */
+.section-ul .tags {
+    display: none !important;
+}
+
+/* ======================================================
+   cssclasses: [two-col] 通用雙欄歌單排版
+   支援 --- 分隔左/右欄（圖+文、文+圖、純文+純文皆可）
+   若無 --- 則自動以第一張圖片作為左欄
+   ====================================================== */
+article.two-col {
+  display: grid;
+  grid-template-columns: minmax(220px, 42%) 1fr;
+  column-gap: 28px;
+  row-gap: 16px;
+  align-items: start;
+}
+
+article.two-col > * {
+  grid-column: 1 / -1;
+}
+
+/* 有 --- 分隔線時：info 後、hr 前放左欄；hr 之後放右欄 */
+article.two-col:has(> hr) > *:not(blockquote.info):not(hr):not(hr ~ *) {
+  grid-column: 1;
+  grid-row: 2 / span 99;
+  position: sticky;
+  top: 1.5rem;
+  margin: 0 !important;
+}
+
+article.two-col:has(> hr) > hr {
+  display: none;
+}
+
+article.two-col:has(> hr) > hr ~ * {
+  grid-column: 2;
+  margin-top: 0 !important;
+  margin-bottom: 0.6em !important;
+}
+
+/* 無 --- 分隔線時：自動以圖片作為左欄 */
+article.two-col:not(:has(> hr)) > p:has(img) {
+  grid-column: 1;
+  grid-row: auto / span 99;
+  position: sticky;
+  top: 1.5rem;
+  margin: 0 !important;
+}
+
+article.two-col:not(:has(> hr)) > p:has(img) ~ * {
+  grid-column: 2;
+  margin-top: 0 !important;
+  margin-bottom: 0.6em !important;
+}
+
+article.two-col img {
+  width: 100%;
+  height: auto;
+  border-radius: 6px;
+  display: block;
+}
+
+@media (max-width: 768px) {
+  article.two-col {
+    grid-template-columns: 1fr;
+  }
+  article.two-col:has(> hr) > *:not(blockquote.info):not(hr):not(hr ~ *),
+  article.two-col:not(:has(> hr)) > p:has(img) {
+    position: static;
+    grid-row: auto;
+  }
+  article.two-col:has(> hr) > hr ~ *,
+  article.two-col:not(:has(> hr)) > p:has(img) ~ * {
+    grid-column: 1;
+  }
+}
