@@ -17,7 +17,7 @@ const config: QuartzConfig = {
     },
     locale: "en-US",
     baseUrl: "lovelyroad101.github.io/RyanKB-SongList",
-    ignorePatterns: ["private", "templates", ".obsidian", "Metadata", "Template"],
+    ignorePatterns: ["private", "templates", ".obsidian", "Metadata", "Template", "Singer"],
     defaultDateType: "modified",
     theme: {
       fontOrigin: "googleFonts",

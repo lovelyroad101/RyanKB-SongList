@@ -2,36 +2,21 @@
 title: 🎹 Ryan's Song List
 ---
 
-🚀 How to Navigate / 如何使用本站
+> 🕒 **網站最後更新**：2026-12-28 16:48
 
-🔍 Search (搜尋):
+> [!tip] 🚀 小白快速操作指南（點歌必看）
+> - 📱 **手機用戶**：點畫面上方的 **🔍 Search** 直接輸入歌名搜尋，或點 **左上角 `☰` 選單圖示** 展開所有歌單資料夾（展開後可上下滑動）。
+> - 💻 **電腦用戶**：直接從 **左側欄資料夾** 瀏覽歌單，或點左上方 **🔍 Search** 搜尋歌名／原唱。
+> - 🔗 **快捷入口**：不想找選單的話，直接點下方分類即可開始瀏覽！
 
-search for any song or artist instantly.
+---
 
-點擊放大鏡，快速搜尋歌名或歌手。
+## 📂 快速進入歌單分類
 
-📂 Browse (瀏覽):
-
-Use the Explorer open on the left sidebar to navigate through folders 
-
-使用左側點開的 Explorer (檔案瀏覽器) 查看不同分類的資料夾
-
-🔗 Graph View (關聯圖):
-
-Check the graph on the right to see how songs and artists are connected.
-
-查看右側的關聯圖，探索歌曲與歌手之間的連結網絡。
-
-## 🎤 Artists (演唱歌手 ) 
-
-Exclusive playlists for collaborating artists
-合作歌手專屬歌單
-- [[Singer/Ryan]]
-- [[Singer/StephanieH]]
-- [[Singer/小丰]]
-- [[Singer/小天]]
-- [[Singer/虹竹]]
-
-
-
-
+- [[Ryan KB-Song List/中文/index|🇹🇼 中文歌單]]
+- [[Ryan KB-Song List/英文/index|🇺🇸 英文歌單]]
+- [[Ryan KB-Song List/1224|🎤 1224 場次]]
+- [[Ryan KB-Song List/1212子龍|🎤 1212 子龍]]
+- [[Ryan KB-Song List/1204中壢|🎤 1204 中壢]]
+- [[Ryan KB-Song List/1127|🎤 1127 場次]]
+- [[Ryan KB-Song List/Those Days|🎶 Those Days]]
