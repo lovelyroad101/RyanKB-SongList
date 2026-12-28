@@ -11,6 +11,15 @@
   white-space: nowrap !important; display: inline-block; min-width: max-content; padding-right: 10px;
 }
 .explorer .folder-outer { min-width: max-content; }
+
+/* 修正 Quartz v4.5.2 手機版 Explorer 被 overflow: hidden 鎖死無法上下/左右滑動 */
+@media all and (max-width: 800px) {
+  .explorer .explorer-content {
+    overflow-y: auto !important;
+    overflow-x: auto !important;
+    -webkit-overflow-scrolling: touch;
+  }
+}
 .dataview.table-view-table tr { border-bottom: 1px solid rgba(255, 255, 255, 0.2); }
 
 
