@@ -1,0 +1,63 @@
+filters:
+  and:
+    - file.inFolder("66 Publish/RyanKBSongList/Ryan KB-Song List")
+    - file.hasTag("Singer/StephanieH")
+formulas:
+  steph_key: file.tags.filter(value.replace("#", "").startsWith("Singer/StephanieH/")).map(value.replace("#", "").replace("Singer/StephanieH/", "")).join(", ")
+  style_bpm: file.tags.filter(value.replace("#", "").startsWith("Style/")).map(value.replace("#", "").replace("Style/", "")).join(", ")
+properties:
+  file.name:
+    displayName: 歌名
+  note.title:
+    displayName: 曲名 - 原唱
+  formula.steph_key:
+    displayName: Key
+  formula.style_bpm:
+    displayName: Style / BPM
+  note.org_artist:
+    displayName: 原唱
+  file.folder:
+    displayName: 資料夾
+  note.yt_link:
+    displayName: 原曲連結
+views:
+  - type: table
+    name: Steph 全部曲目（點擊欄位排序）
+    order:
+      - file.name
+      - formula.steph_key
+      - formula.style_bpm
+      - org_artist
+      - file.folder
+      - yt_link
+    sort:
+      - property: formula.steph_key
+        direction: ASC
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: 依 Key 分組
+    groupBy:
+      property: formula.steph_key
+      direction: ASC
+    order:
+      - file.name
+      - formula.steph_key
+      - formula.style_bpm
+      - org_artist
+      - file.folder
+    sort:
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: 1224 演出歌單
+    filters: file.inFolder("66 Publish/RyanKBSongList/Ryan KB-Song List/1224")
+    order:
+      - file.name
+      - formula.steph_key
+      - formula.style_bpm
+      - org_artist
+      - yt_link
+    sort:
+      - property: formula.steph_key
+        direction: ASC

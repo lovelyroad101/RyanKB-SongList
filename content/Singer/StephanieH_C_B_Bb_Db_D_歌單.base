@@ -1,0 +1,47 @@
+filters:
+  and:
+    - file.inFolder("66 Publish/RyanKBSongList/Ryan KB-Song List")
+    - or:
+        - file.hasTag("Singer/StephanieH/C")
+        - file.hasTag("Singer/StephanieH/B")
+        - file.hasTag("Singer/StephanieH/Bb")
+        - file.hasTag("Singer/StephanieH/A#")
+        - file.hasTag("Singer/StephanieH/Db")
+        - file.hasTag("Singer/StephanieH/C#")
+        - file.hasTag("Singer/StephanieH/D")
+    - not:
+        - file.inFolder("66 Publish/RyanKBSongList/Ryan KB-Song List/1127")
+        - file.inFolder("66 Publish/RyanKBSongList/Ryan KB-Song List/1204中壢")
+        - file.inFolder("66 Publish/RyanKBSongList/Ryan KB-Song List/1212子龍")
+        - file.path == "66 Publish/RyanKBSongList/Ryan KB-Song List/1224/How deep is your love.md"
+        - file.path == "66 Publish/RyanKBSongList/Ryan KB-Song List/1224/I wish you love.md"
+        - file.path == "66 Publish/RyanKBSongList/Ryan KB-Song List/1224/Santa baby.md"
+formulas:
+  steph_key: file.tags.filter(value.replace("#", "").startsWith("Singer/StephanieH/")).map(value.replace("#", "").replace("Singer/StephanieH/", "")).join(", ")
+properties:
+  file.name:
+    displayName: 曲目
+  formula.steph_key:
+    displayName: Key
+views:
+  - type: table
+    name: 可排序歌單（點擊欄位排序）
+    order:
+      - file.name
+      - formula.steph_key
+    sort:
+      - property: formula.steph_key
+        direction: ASC
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: 依 Key 分組
+    groupBy:
+      property: formula.steph_key
+      direction: ASC
+    order:
+      - file.name
+      - formula.steph_key
+    sort:
+      - property: file.name
+        direction: ASC

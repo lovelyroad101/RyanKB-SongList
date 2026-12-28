@@ -27,4 +27,4 @@ yt_link: https://music.youtube.com/watch?v=YFham2Xu6nA&si=im4V-LMl4gJ-aj1i
 
 > [!lyrics]
 > ![[assets/The Way You Look Tonight.png]]
-![[99 System/Assets/螢幕擷取畫面 2026-06-18 185903.png]]
+![[99 System/Assets/螢幕擷取畫面 2026-06-18 185903.png|604x1029]]
