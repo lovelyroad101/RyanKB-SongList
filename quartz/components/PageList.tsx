@@ -34,6 +34,21 @@ export function byDateAndAlphabeticalFolderFirst(cfg: GlobalConfiguration): Sort
     if (f1IsFolder && !f2IsFolder) return -1
     if (!f1IsFolder && f2IsFolder) return 1
 
+    const f1Raw = f1.frontmatter?.title ?? ""
+    const f2Raw = f2.frontmatter?.title ?? ""
+    const hasCjk = (s: string) => /[\u4e00-\u9fff]/.test(s)
+    if (!f1IsFolder && hasCjk(f1Raw) && hasCjk(f2Raw)) {
+      const aName = f1Raw.split(" - ")[0].trim()
+      const bName = f2Raw.split(" - ")[0].trim()
+      const aLen = Array.from(aName.replace(/\s+/g, "")).length
+      const bLen = Array.from(bName.replace(/\s+/g, "")).length
+      if (aLen !== bLen) return aLen - bLen
+      return aName.localeCompare(bName, "zh-CN-u-co-pinyin", {
+        numeric: true,
+        sensitivity: "base",
+      })
+    }
+
     // If both are folders or both are files, sort by date/alphabetical
     if (f1.dates && f2.dates) {
       // sort descending
