@@ -7,6 +7,8 @@ tags:
 org_artist:
   - Maroon 5
 yt_link: https://music.youtube.com/watch?v=lNilb-EaTOU&si=DFd31oh1wQUFTegI
+cssclasses:
+  - two-col
 ---
 > [!info] 
 > -  原唱： <a href="/tags/Maroon_5.html">Maroon 5</a> (原 Key: B) &nbsp; [🎧 原曲聆聽](https://music.youtube.com/watch?v=lNilb-EaTOU&si=DFd31oh1wQUFTegI)
@@ -19,14 +21,19 @@ yt_link: https://music.youtube.com/watch?v=lNilb-EaTOU&si=DFd31oh1wQUFTegI
 > 
 > - 🎹 Piano
 
+![[assets/Memories.png]]
 
-> [!lyrics]
-> ![[assets/Memories.png]]
->
->
-> - Intr ：
-> - Ver. ：
-> - PrC.：
-> - C.    ：
-> - Brg ：
-> - Otr ：
+```Note
+- Intr ：
+- Ver. ：
+- PrC.：
+- C.    ：
+- Brg ：
+- Otr ：
+```
+
+---
+
+```Lyrics
+
+```

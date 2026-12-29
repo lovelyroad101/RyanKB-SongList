@@ -7,6 +7,8 @@ tags:
 org_artist:
   - Elvis Presley
 yt_link: https://music.youtube.com/watch?v=0eJ7C7-NQJ0&si=pzVF58oZF_PLht-u
+cssclasses:
+  - two-col
 ---
 > [!info] 
 > -  原唱： <a href="/tags/Elvis_Presley.html">Elvis Presley</a> (原 Key: G) &nbsp; [🎧 原曲聆聽](https://music.youtube.com/watch?v=0eJ7C7-NQJ0&si=pzVF58oZF_PLht-u)
@@ -19,14 +21,19 @@ yt_link: https://music.youtube.com/watch?v=0eJ7C7-NQJ0&si=pzVF58oZF_PLht-u
 > 
 > - 🥁 GoldSlowBeat - 24 (BPM: 85)
 
+![[assets/Always on my mind.png]]
 
-> [!lyrics]
-> ![[assets/Always on my mind.png]]
->
->
-> - Intr ：
-> - Ver. ：
-> - PrC.：
-> - C.    ：
-> - Brg ：
-> - Otr ：
+```Note
+- Intr ：
+- Ver. ：
+- PrC.：
+- C.    ：
+- Brg ：
+- Otr ：
+```
+
+---
+
+```Lyrics
+
+```

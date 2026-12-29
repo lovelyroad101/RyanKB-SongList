@@ -8,6 +8,8 @@ tags:
 org_artist:
   - Frank Sinatra
 yt_link: https://music.youtube.com/watch?v=xz5W5bKLj_4&si=0hpzJRc2KCHy2Oqo
+cssclasses:
+  - two-col
 ---
 > [!info] 
 > -  原唱： <a href="/tags/Frank_Sinatra.html">Frank Sinatra</a> (原 Key: Db) &nbsp; [🎧 原曲聆聽](https://music.youtube.com/watch?v=xz5W5bKLj_4&si=0hpzJRc2KCHy2Oqo)
@@ -20,9 +22,14 @@ yt_link: https://music.youtube.com/watch?v=xz5W5bKLj_4&si=0hpzJRc2KCHy2Oqo
 > 
 > - 🥁 OrchSlow.Jazz - 58 (BPM: 130)
 
+![[assets/I got you under my skin.png]]
 
-> [!lyrics]
-> ![[assets/I got you under my skin.png]]
->
->
-> 2M 6M
+```Note
+2M 6M
+```
+
+---
+
+```Lyrics
+
+```

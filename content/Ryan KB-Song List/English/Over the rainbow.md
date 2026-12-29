@@ -9,6 +9,8 @@ tags:
 org_artist:
   - Israel "IZ" Kamakawiwoʻole
 yt_link: https://music.youtube.com/watch?v=V1bFr2SWP1I&si=rHPqfovBxulvbmgA
+cssclasses:
+  - two-col
 ---
 > [!info] 
 > -  原唱： <a href="/tags/Israel_IZ_Kamakawiwoʻole.html">Israel "IZ" Kamakawiwoʻole</a> (原 Key: C) &nbsp; [🎧 原曲聆聽](https://music.youtube.com/watch?v=V1bFr2SWP1I&si=rHPqfovBxulvbmgA)
@@ -22,14 +24,19 @@ yt_link: https://music.youtube.com/watch?v=V1bFr2SWP1I&si=rHPqfovBxulvbmgA
 > 
 > - 🎹 Piano
 
+![[assets/Over the rainbow.png]]
 
-> [!lyrics]
-> ![[assets/Over the rainbow.png]]
->
->
-> - Intr ：
-> - Ver. ：
-> - PrC.：
-> - C.    ：
-> - Brg ：
-> - Otr ：
+```Note
+- Intr ：
+- Ver. ：
+- PrC.：
+- C.    ：
+- Brg ：
+- Otr ：
+```
+
+---
+
+```Lyrics
+
+```

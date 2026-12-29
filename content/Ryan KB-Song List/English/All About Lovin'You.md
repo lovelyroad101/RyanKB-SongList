@@ -1,3 +1,10 @@
+---
+title: All About Lovin'You
+cssclasses:
+  - two-col
+tags: []
+---
+```Note
 ORG (G)
 [In]
 1...7...7b...4...
@@ -27,3 +34,10 @@ ORG (G)
 [Out]
 2.3.5...
 1......
+```
+
+---
+
+```Lyrics
+
+```

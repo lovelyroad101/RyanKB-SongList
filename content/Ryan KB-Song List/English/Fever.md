@@ -8,6 +8,8 @@ tags:
 org_artist:
   - Peggy Lee
 yt_link: https://music.youtube.com/watch?v=JBANWpzsHts&si=KcbyJM7E212a7mVj
+cssclasses:
+  - two-col
 ---
 > [!info] 
 > -  原唱： <a href="/tags/Peggy_Lee.html">Peggy Lee</a> (原 Key: C) &nbsp; [🎧 原曲聆聽](https://music.youtube.com/watch?v=JBANWpzsHts&si=KcbyJM7E212a7mVj)
@@ -20,14 +22,19 @@ yt_link: https://music.youtube.com/watch?v=JBANWpzsHts&si=KcbyJM7E212a7mVj
 > 
 > - 🥁 Swingin - 81 (BPM: 115)
 
+![[assets/Fever.png]]
 
-> [!lyrics]
-> ![[assets/Fever.png]]
->
->
-> - Intr ：
-> - Ver. ：
-> - PrC.：
-> - C.    ：
-> - Brg ：
-> - Otr ：
+```Note
+- Intr ：
+- Ver. ：
+- PrC.：
+- C.    ：
+- Brg ：
+- Otr ：
+```
+
+---
+
+```Lyrics
+
+```

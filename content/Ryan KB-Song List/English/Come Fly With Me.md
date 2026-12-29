@@ -8,6 +8,8 @@ tags:
 org_artist:
   - Frank Sinatra
 yt_link: https://music.youtube.com/watch?v=yOzEeJZ92X8&si=747WCWgyyrx5fAX7
+cssclasses:
+  - two-col
 ---
 > [!info] 
 > -  原唱： <a href="/tags/Frank_Sinatra.html">Frank Sinatra</a> (原 Key: Bb) &nbsp; [🎧 原曲聆聽](https://music.youtube.com/watch?v=yOzEeJZ92X8&si=747WCWgyyrx5fAX7)
@@ -20,10 +22,15 @@ yt_link: https://music.youtube.com/watch?v=yOzEeJZ92X8&si=747WCWgyyrx5fAX7
 > 
 > - 🥁 BigBand Fast - 75 (BPM: 138)
 
+![[assets/Come Fly With Me.png]]
+![[assets/Come Fly With Me.jpg]]
 
-> [!lyrics]
->  ![[assets/Come Fly With Me.png]]
->
->
->End [2]
-> ![[assets/Come Fly With Me.jpg]]
+```Note
+End [2]
+```
+
+---
+
+```Lyrics
+
+```

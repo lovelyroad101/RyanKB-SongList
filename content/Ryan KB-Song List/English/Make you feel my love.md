@@ -10,6 +10,8 @@ tags:
 org_artist:
   - Adele
 yt_link: https://music.youtube.com/watch?v=9IzKueQ2ZxY&si=kNmOeIdgqQKLdgds
+cssclasses:
+  - two-col
 ---
 > [!info] 
 > -  原唱： <a href="/tags/Adele.html">Adele</a> (原 Key: Bb) &nbsp; [🎧 原曲聆聽](https://music.youtube.com/watch?v=9IzKueQ2ZxY&si=kNmOeIdgqQKLdgds)
@@ -24,16 +26,19 @@ yt_link: https://music.youtube.com/watch?v=9IzKueQ2ZxY&si=kNmOeIdgqQKLdgds
 > 
 > - 🎹 Piano
 
+![[assets/Make you feel my love.png]]
 
+```Note
+- Intr ：
+- Ver. ：
+- PrC.：
+- C.    ：
+- Brg ：
+- Otr ：
+```
 
+---
 
-> [!lyrics]
-> ![[assets/Make you feel my love.png]]
->
->
-> - Intr ：
-> - Ver. ：
-> - PrC.：
-> - C.    ：
-> - Brg ：
-> - Otr ：
+```Lyrics
+
+```

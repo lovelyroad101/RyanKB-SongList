@@ -7,6 +7,8 @@ tags:
 org_artist:
   - Carpenters
 yt_link: https://music.youtube.com/watch?v=KGmgHjSX0wY&list=PL4-YINOqmZE9_1DH747HWrXdw09zF51Fv
+cssclasses:
+  - two-col
 ---
 > [!info] 
 > -  原唱： <a href="/tags/Carpenters.html">Carpenters</a> (原 Key: A) &nbsp; [🎧 原曲聆聽](https://music.youtube.com/watch?v=KGmgHjSX0wY&list=PL4-YINOqmZE9_1DH747HWrXdw09zF51Fv)
@@ -20,3 +22,9 @@ yt_link: https://music.youtube.com/watch?v=KGmgHjSX0wY&list=PL4-YINOqmZE9_1DH747
 > - 🥁 Country Beat - 254 (BPM: 130)
 
 ![[99 System/Assets/Pasted image 20260524122622.jpg]]
+
+---
+
+```Lyrics
+
+```

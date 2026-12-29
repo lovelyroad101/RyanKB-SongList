@@ -20,8 +20,12 @@ yt_link:
 > 
 > - 🥁 Style - 079/108
 
+```Note
 [Lyrics]
+```
 
 ---
 
+```Lyrics
 ![[assets/Screenshot_2026_1224_121105.png]]
+```

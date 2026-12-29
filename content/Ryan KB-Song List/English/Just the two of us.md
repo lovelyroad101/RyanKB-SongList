@@ -12,6 +12,8 @@ org_artist:
   - Grover Washington
   - Jr.
 yt_link: https://music.youtube.com/watch?v=KYwA5k00p2I&si=BYyOOpHKtUXAECrT
+cssclasses:
+  - two-col
 ---
 > [!info] 
 > -  原唱： <a href="/tags/Grover_Washington.html">Grover Washington</a> & <a href="/tags/Jr..html">Jr.</a> #合唱 (原 Key: Ab) &nbsp; [🎧 原曲聆聽](https://music.youtube.com/watch?v=KYwA5k00p2I&si=BYyOOpHKtUXAECrT)
@@ -26,14 +28,19 @@ yt_link: https://music.youtube.com/watch?v=KYwA5k00p2I&si=BYyOOpHKtUXAECrT
 > 
 > - 🥁 Unplugged Pop - 56 (BPM: 96)
 
+![[assets/Just the two of us.png]]
 
-> [!lyrics]
-> ![[assets/Just the two of us.png]]
->
->
-> - Intr ：
-> - Ver. ：
-> - PrC.：
-> - C.    ：
-> - Brg ：
-> - Otr ：
+```Note
+- Intr ：
+- Ver. ：
+- PrC.：
+- C.    ：
+- Brg ：
+- Otr ：
+```
+
+---
+
+```Lyrics
+
+```

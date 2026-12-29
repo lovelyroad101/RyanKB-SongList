@@ -7,6 +7,8 @@ tags:
 org_artist:
   - Taylor Swift
 yt_link: https://music.youtube.com/watch?v=uLL2xTK35Qc&si=L2tM1B33a9aWQ3jC
+cssclasses:
+  - two-col
 ---
 > [!info] 
 > -  原唱： <a href="/tags/Taylor_Swift.html">Taylor Swift</a> (原 Key: 未設定) &nbsp; [🎧 原曲聆聽](https://music.youtube.com/watch?v=uLL2xTK35Qc&si=L2tM1B33a9aWQ3jC)
@@ -19,14 +21,19 @@ yt_link: https://music.youtube.com/watch?v=uLL2xTK35Qc&si=L2tM1B33a9aWQ3jC
 > 
 > - 🥁 6.8 Pop - 51 (BPM: 103)
 
+![[assets/Lover.png]]
 
-> [!lyrics]
-> ![[assets/Lover.png]]
->
->
-> - Intr ：
-> - Ver. ：
-> - PrC.：
-> - C.    ：
-> - Brg ：
-> - Otr ：
+```Note
+- Intr ：
+- Ver. ：
+- PrC.：
+- C.    ：
+- Brg ：
+- Otr ：
+```
+
+---
+
+```Lyrics
+
+```

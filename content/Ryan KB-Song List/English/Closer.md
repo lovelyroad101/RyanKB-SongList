@@ -8,6 +8,8 @@ tags:
 org_artist:
   - The Chainsmokers
 yt_link: https://music.youtube.com/watch?v=r7zTKRonHXM
+cssclasses:
+  - two-col
 ---
 > [!info] 
 > -  原唱： <a href="/tags/The_Chainsmokers.html">The Chainsmokers</a> (原 Key: D) &nbsp; [🎧 原曲聆聽](https://music.youtube.com/watch?v=r7zTKRonHXM)
@@ -20,8 +22,7 @@ yt_link: https://music.youtube.com/watch?v=r7zTKRonHXM
 > 
 > - 🥁 CrosovrDance - 141 (BPM: 105)
 
-
-
+```Note
 Hey, I was doing just fine before I met you  
 I drink too much and that's an issue, but I'm okay  
 Hey, you tell your friends it was nice to meet them  
@@ -76,3 +77,10 @@ Older
 We ain't ever gettin' older  
 Older  
 No, we ain't ever gettin' older
+```
+
+---
+
+```Lyrics
+
+```

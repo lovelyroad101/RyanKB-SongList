@@ -10,6 +10,8 @@ tags:
 org_artist:
   - Camila Cabello
 yt_link: https://music.youtube.com/watch?v=mJLDjIWuPXU&si=DdtJgVGHQq-1bc9Z
+cssclasses:
+  - two-col
 ---
 > [!info] 
 > -  原唱： <a href="/tags/Camila_Cabello.html">Camila Cabello</a> (原 Key: Bb) &nbsp; [🎧 原曲聆聽](https://music.youtube.com/watch?v=mJLDjIWuPXU&si=DdtJgVGHQq-1bc9Z)
@@ -24,14 +26,19 @@ yt_link: https://music.youtube.com/watch?v=mJLDjIWuPXU&si=DdtJgVGHQq-1bc9Z
 > - 🥁 Bachata - 202 (BPM: 100)
 > - 🥁 Cuba Salsa - 204 (BPM: 100)
 
+![[assets/Havana.png]]
 
-> [!lyrics]
-> ![[assets/Havana.png]]
->
->
-> - Intr ：
-> - Ver. ：
-> - PrC.：
-> - C.    ：
-> - Brg ：
-> - Otr ：
+```Note
+- Intr ：
+- Ver. ：
+- PrC.：
+- C.    ：
+- Brg ：
+- Otr ：
+```
+
+---
+
+```Lyrics
+
+```

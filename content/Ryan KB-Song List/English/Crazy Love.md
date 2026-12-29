@@ -7,6 +7,8 @@ tags:
 org_artist:
   - Van Morrison
 yt_link: https://music.youtube.com/watch?v=OIaKy1vM9hs&si=heSmLBoKwZWpoWvQ
+cssclasses:
+  - two-col
 ---
 > [!info] 
 > -  原唱： <a href="/tags/Van_Morrison.html">Van Morrison</a> (原 Key: A) &nbsp; [🎧 原曲聆聽](https://music.youtube.com/watch?v=OIaKy1vM9hs&si=heSmLBoKwZWpoWvQ)
@@ -19,14 +21,19 @@ yt_link: https://music.youtube.com/watch?v=OIaKy1vM9hs&si=heSmLBoKwZWpoWvQ
 > 
 > - 🥁 8Bt GtrBand - 2 (BPM: 70)
 
+![[assets/Crazy Love.png]]
 
-> [!lyrics]
-> ![[assets/Crazy Love.png]]
->
->
-> - Intr ：
-> - Ver. ：
-> - PrC.：
-> - C.    ：
-> - Brg ：
-> - Otr ：
+```Note
+- Intr ：
+- Ver. ：
+- PrC.：
+- C.    ：
+- Brg ：
+- Otr ：
+```
+
+---
+
+```Lyrics
+
+```

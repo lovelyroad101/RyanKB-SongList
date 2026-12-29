@@ -9,6 +9,8 @@ tags:
 org_artist:
   - Ed Sheeran
 yt_link: https://music.youtube.com/watch?v=SlbfAYvA_gI&si=JLrTD0iNWhIEsCL4
+cssclasses:
+  - two-col
 ---
 > [!info] 
 > -  原唱： <a href="/tags/Ed_Sheeran.html">Ed Sheeran</a> (原 Key: E) &nbsp; [🎧 原曲聆聽](https://music.youtube.com/watch?v=SlbfAYvA_gI&si=JLrTD0iNWhIEsCL4)
@@ -22,14 +24,20 @@ yt_link: https://music.youtube.com/watch?v=SlbfAYvA_gI&si=JLrTD0iNWhIEsCL4
 > 
 > - 🎹 Piano
 
+![[assets/Photograph.png]]
 
-> [!lyrics]
-> ![[assets/Photograph.png]]
->
->1 1 7 1 5 4 3 1 1 7 1 5 4 3
-> - Intr ：
-> - Ver. ：
-> - PrC.：
-> - C.    ：
-> - Brg ：
-> - Otr ：
+```Note
+1 1 7 1 5 4 3 1 1 7 1 5 4 3
+- Intr ：
+- Ver. ：
+- PrC.：
+- C.    ：
+- Brg ：
+- Otr ：
+```
+
+---
+
+```Lyrics
+
+```

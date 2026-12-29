@@ -8,6 +8,8 @@ tags:
 org_artist:
   - The Rolling Stones
 yt_link: https://music.youtube.com/watch?v=Q131ZJ6YkG0&si=H7S36TrbUR_-CCX_
+cssclasses:
+  - two-col
 ---
 > [!info] 
 > -  原唱： <a href="/tags/The_Rolling_Stones.html">The Rolling Stones</a> (原 Key: A) &nbsp; [🎧 原曲聆聽](https://music.youtube.com/watch?v=Q131ZJ6YkG0&si=H7S36TrbUR_-CCX_)
@@ -20,14 +22,19 @@ yt_link: https://music.youtube.com/watch?v=Q131ZJ6YkG0&si=H7S36TrbUR_-CCX_
 > 
 > - 🥁 Swing Fast - 70 (BPM: 150)
 
+![[assets/Route 66.png]]
 
-> [!lyrics]
-> ![[assets/Route 66.png]]
->
->
-> - Intr ：
-> - Ver. ：
-> - PrC.：
-> - C.    ：
-> - Brg ：
-> - Otr ：
+```Note
+- Intr ：
+- Ver. ：
+- PrC.：
+- C.    ：
+- Brg ：
+- Otr ：
+```
+
+---
+
+```Lyrics
+
+```

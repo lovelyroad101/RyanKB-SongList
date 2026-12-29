@@ -8,6 +8,8 @@ tags:
 org_artist:
   - Elvis Presley
 yt_link: https://music.youtube.com/watch?v=oA-ACOQSvwY&si=CC9X-ewu53eEz-DV
+cssclasses:
+  - two-col
 ---
 > [!info] 
 > -  原唱： <a href="/tags/Elvis_Presley.html">Elvis Presley</a> (原 Key: C) &nbsp; [🎧 原曲聆聽](https://music.youtube.com/watch?v=oA-ACOQSvwY&si=CC9X-ewu53eEz-DV)
@@ -20,13 +22,19 @@ yt_link: https://music.youtube.com/watch?v=oA-ACOQSvwY&si=CC9X-ewu53eEz-DV
 > 
 > - 🥁 Gol Rock'N - 95 (BPM: 180)
 
-> [!lyrics]
-> ![[assets/Blue Suede Shoes.png]]
->
->
-> - Intr ：
-> - Ver. ：
-> - PrC.：
-> - C.    ：
-> - Brg ：
-> - Otr ：
+![[assets/Blue Suede Shoes.png]]
+
+```Note
+- Intr ：
+- Ver. ：
+- PrC.：
+- C.    ：
+- Brg ：
+- Otr ：
+```
+
+---
+
+```Lyrics
+
+```

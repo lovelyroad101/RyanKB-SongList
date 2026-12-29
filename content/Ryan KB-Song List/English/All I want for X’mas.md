@@ -9,6 +9,8 @@ tags:
 org_artist:
   - Mariah Carey
 yt_link: https://music.youtube.com/watch?v=fRyhqobl0sk&si=1viW19XCPovoa81p
+cssclasses:
+  - two-col
 ---
 > [!info] 
 > -  原唱： <a href="/tags/Mariah_Carey.html">Mariah Carey</a> (原 Key: G) &nbsp; [🎧 原曲聆聽](https://music.youtube.com/watch?v=fRyhqobl0sk&si=1viW19XCPovoa81p)
@@ -22,14 +24,19 @@ yt_link: https://music.youtube.com/watch?v=fRyhqobl0sk&si=1viW19XCPovoa81p
 > 
 > - 🥁 OrganSwgMed - 64 (BPM: 150)
 
+![[assets/All I want for X’mas.png]]
 
-> [!lyrics]
-> ![[assets/All I want for X’mas.png]]
->
->
-> - Intr ：
-> - Ver. ：
-> - PrC.：
-> - C.    ：
-> - Brg ：
-> - Otr ：
+```Note
+- Intr ：
+- Ver. ：
+- PrC.：
+- C.    ：
+- Brg ：
+- Otr ：
+```
+
+---
+
+```Lyrics
+
+```

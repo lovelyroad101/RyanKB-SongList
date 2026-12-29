@@ -8,6 +8,8 @@ tags:
 org_artist:
   - Radiohead
 yt_link: https://music.youtube.com/watch?v=9RfVp-GhKfs&si=2TksUalCbFSbaXhu
+cssclasses:
+  - two-col
 ---
 > [!info] 
 > -  原唱： <a href="/tags/Radiohead.html">Radiohead</a> (原 Key: G) &nbsp; [🎧 原曲聆聽](https://music.youtube.com/watch?v=9RfVp-GhKfs&si=2TksUalCbFSbaXhu)
@@ -22,14 +24,19 @@ yt_link: https://music.youtube.com/watch?v=9RfVp-GhKfs&si=2TksUalCbFSbaXhu
 > - 48 100 
 > - Funk 0048 100 Ryan (G)
 
+![[assets/Creep.png]]
 
-> [!lyrics]
-> ![[assets/Creep.png]]
->
->
-> - Intr ：
-> - Ver. ：
-> - PrC.：
-> - C.    ：
-> - Brg ：
-> - Otr ：
+```Note
+- Intr ：
+- Ver. ：
+- PrC.：
+- C.    ：
+- Brg ：
+- Otr ：
+```
+
+---
+
+```Lyrics
+
+```

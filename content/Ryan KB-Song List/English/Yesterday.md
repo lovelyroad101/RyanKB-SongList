@@ -7,6 +7,8 @@ tags:
 org_artist:
   - The Beatles
 yt_link: https://music.youtube.com/watch?v=fCV9oqtwyVA&si=-TcMld6CBhbP6c9l
+cssclasses:
+  - two-col
 ---
 > [!info] 
 > -  原唱： <a href="/tags/The_Beatles.html">The Beatles</a> (原 Key: F) &nbsp; [🎧 原曲聆聽](https://music.youtube.com/watch?v=fCV9oqtwyVA&si=-TcMld6CBhbP6c9l)
@@ -19,14 +21,19 @@ yt_link: https://music.youtube.com/watch?v=fCV9oqtwyVA&si=-TcMld6CBhbP6c9l
 > 
 > - 🎹 Piano
 
+![[assets/Yesterday.png]]
 
-> [!lyrics]
-> ![[assets/Yesterday.png]]
->
->
-> - Intr ：
-> - Ver. ：
-> - PrC.：
-> - C.    ：
-> - Brg ：
-> - Otr ：
+```Note
+- Intr ：
+- Ver. ：
+- PrC.：
+- C.    ：
+- Brg ：
+- Otr ：
+```
+
+---
+
+```Lyrics
+
+```

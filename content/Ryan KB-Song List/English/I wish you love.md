@@ -10,6 +10,8 @@ tags:
 org_artist:
   - Lisa Ono
 yt_link: https://music.youtube.com/watch?v=T_8o2oEt2hg&si=YphIdyxRd2c2YA3h
+cssclasses:
+  - two-col
 ---
 > [!info] 
 > -  原唱： <a href="/tags/Lisa_Ono.html">Lisa Ono</a> (原 Key: C) &nbsp; [🎧 原曲聆聽](https://music.youtube.com/watch?v=T_8o2oEt2hg&si=YphIdyxRd2c2YA3h)
@@ -24,14 +26,19 @@ yt_link: https://music.youtube.com/watch?v=T_8o2oEt2hg&si=YphIdyxRd2c2YA3h
 > 
 > - 🥁 Club Bossa - 110 (BPM: 100)
 
+![[assets/I wish you love.png]]
 
-> [!lyrics]
-> ![[assets/I wish you love.png]]
->
->
-> - Intr ：
-> - Ver. ：
-> - PrC.：
-> - C.    ：
-> - Brg ：
-> - Otr ：
+```Note
+- Intr ：
+- Ver. ：
+- PrC.：
+- C.    ：
+- Brg ：
+- Otr ：
+```
+
+---
+
+```Lyrics
+
+```

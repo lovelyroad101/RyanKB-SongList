@@ -9,6 +9,8 @@ tags:
 org_artist:
   - Lady Gaga
 yt_link: https://music.youtube.com/watch?v=Voo86mlxZvA&si=1h8qU796v5nEGvm3
+cssclasses:
+  - two-col
 ---
 > [!info] 
 > -  原唱： <a href="/tags/Lady_Gaga.html">Lady Gaga</a> (原 Key: C) &nbsp; [🎧 原曲聆聽](https://music.youtube.com/watch?v=Voo86mlxZvA&si=1h8qU796v5nEGvm3)
@@ -22,16 +24,21 @@ yt_link: https://music.youtube.com/watch?v=Voo86mlxZvA&si=1h8qU796v5nEGvm3
 > 
 > - 🥁 Acoustic Bld - 50 (BPM: 69
 
+![[assets/Always Remember Us This Way.png]]
 
-> [!lyrics]
-> ![[assets/Always Remember Us This Way.png]]
->
->
-> - Intr ：
-> 6…4…1…5…
-> - Ver. ：
-> - PrC.
-> - C.    ：1-2
-> -
-> - Brg ：7b. 4.  1. 7b.  4.  5….
-> - Otr ：turn 
+```Note
+- Intr ：
+6…4…1…5…
+- Ver. ：
+- PrC.
+- C.    ：1-2
+-
+- Brg ：7b. 4.  1. 7b.  4.  5….
+- Otr ：turn
+```
+
+---
+
+```Lyrics
+
+```

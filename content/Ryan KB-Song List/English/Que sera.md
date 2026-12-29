@@ -9,6 +9,8 @@ tags:
 org_artist:
   - Doris Day
 yt_link: https://music.youtube.com/watch?v=r1C69fzfGBM&si=XNYTfoKmUqDxAF-Q
+cssclasses:
+  - two-col
 ---
 > [!info] 
 > -  原唱： <a href="/tags/Doris_Day.html">Doris Day</a> (原 Key: A) &nbsp; [🎧 原曲聆聽](https://music.youtube.com/watch?v=r1C69fzfGBM&si=XNYTfoKmUqDxAF-Q)
@@ -22,14 +24,19 @@ yt_link: https://music.youtube.com/watch?v=r1C69fzfGBM&si=XNYTfoKmUqDxAF-Q
 > 
 > - 🥁 It Valzer - 274 (BPM: 160)
 
+![[assets/Que sera.png]]
 
-> [!lyrics]
-> ![[assets/Que sera.png]]
->
->
-> - Intr ：
-> - Ver. ：
-> - PrC.：
-> - C.    ：
-> - Brg ：
-> - Otr ：
+```Note
+- Intr ：
+- Ver. ：
+- PrC.：
+- C.    ：
+- Brg ：
+- Otr ：
+```
+
+---
+
+```Lyrics
+
+```

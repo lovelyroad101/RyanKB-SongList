@@ -9,6 +9,8 @@ tags:
 org_artist:
   - Maroon 5
 yt_link: https://music.youtube.com/watch?v=wSOc5jmvF-k&si=9lo6p3eF8mwzcwFb
+cssclasses:
+  - two-col
 ---
 > [!info] 
 > -  原唱： <a href="/tags/Maroon_5.html">Maroon 5</a> (原 Key: Db) &nbsp; [🎧 原曲聆聽](https://music.youtube.com/watch?v=wSOc5jmvF-k&si=9lo6p3eF8mwzcwFb)
@@ -23,14 +25,20 @@ yt_link: https://music.youtube.com/watch?v=wSOc5jmvF-k&si=9lo6p3eF8mwzcwFb
 > - 🥁 Spring Rock - 130 (BPM: 120)
 > - 🥁 Night's Dance - 152 (BPM: 110)
 
+![[assets/Sugar.png]]
 
-> [!lyrics]
-> ![[assets/Sugar.png]]
->
->4…6…2…1…
-> - Intr ：
-> - Ver. ：
-> - PrC.：
-> - C.    ：
-> - Brg ：
-> - Otr ：
+```Note
+4…6…2…1…
+- Intr ：
+- Ver. ：
+- PrC.：
+- C.    ：
+- Brg ：
+- Otr ：
+```
+
+---
+
+```Lyrics
+
+```

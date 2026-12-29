@@ -7,6 +7,8 @@ tags:
 org_artist:
   - Jennifer Lopez
 yt_link: https://music.youtube.com/watch?v=-s-nofeiBs8&si=1FHG_k_rMn6t6qRs
+cssclasses:
+  - two-col
 ---
 > [!info] 
 > -  原唱： <a href="/tags/Jennifer_Lopez.html">Jennifer Lopez</a> (原 Key: Eb) &nbsp; [🎧 原曲聆聽](https://music.youtube.com/watch?v=-s-nofeiBs8&si=1FHG_k_rMn6t6qRs)
@@ -19,22 +21,27 @@ yt_link: https://music.youtube.com/watch?v=-s-nofeiBs8&si=1FHG_k_rMn6t6qRs
 > 
 > - 🥁 Dancin - 163 (BPM: 131)
 
+![[assets/Let's Get Loud.png]]
 
-> [!lyrics]
-> ![[assets/Let's Get Loud.png]]
->
->
-> - Intr ：[1-3]
->   3324237 727216 227
-> - Ver. ：[1]  
-> - PrC.：[2]
-> - Ver. ：[1]  
-> - PrC.：[2]
-> - C.    ：[3]
-> - Solo ：[1]x2 [3]
->   BRDG:  DR only x2
-> - Ver. ：[1]  
-> - PrC.：[2]
-> - C.    ：[3]
->    BRDG: DR only [3] x2 [1]x2
->   C.    ：[3]
+```Note
+- Intr ：[1-3]
+  3324237 727216 227
+- Ver. ：[1]  
+- PrC.：[2]
+- Ver. ：[1]  
+- PrC.：[2]
+- C.    ：[3]
+- Solo ：[1]x2 [3]
+  BRDG:  DR only x2
+- Ver. ：[1]  
+- PrC.：[2]
+- C.    ：[3]
+   BRDG: DR only [3] x2 [1]x2
+  C.    ：[3]
+```
+
+---
+
+```Lyrics
+
+```

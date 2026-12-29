@@ -9,6 +9,8 @@ tags:
 org_artist:
   - Lady Gaga
 yt_link: https://music.youtube.com/watch?v=DPXHMBKY39M&si=zxfxxCrOkl50fa2N
+cssclasses:
+  - two-col
 ---
 > [!info] 
 > -  原唱： <a href="/tags/Lady_Gaga.html">Lady Gaga</a> (原 Key: G) &nbsp; [🎧 原曲聆聽](https://music.youtube.com/watch?v=DPXHMBKY39M&si=zxfxxCrOkl50fa2N)
@@ -22,14 +24,19 @@ yt_link: https://music.youtube.com/watch?v=DPXHMBKY39M&si=zxfxxCrOkl50fa2N
 > 
 > - 🎹 Piano
 
+![[assets/Shallow.png]]
 
-> [!lyrics]
-> ![[assets/Shallow.png]]
->
->
-> - Intr ：
-> - Ver. ：
-> - PrC.：
-> - C.    ：
-> - Brg ：
-> - Otr ：
+```Note
+- Intr ：
+- Ver. ：
+- PrC.：
+- C.    ：
+- Brg ：
+- Otr ：
+```
+
+---
+
+```Lyrics
+
+```

@@ -8,6 +8,8 @@ tags:
 org_artist:
   - Maroon 5
 yt_link: https://music.youtube.com/watch?v=LHBbWBX_azA&si=r_di2SGdKAgG1b0u
+cssclasses:
+  - two-col
 ---
 > [!info] 
 > -  原唱： <a href="/tags/Maroon_5.html">Maroon 5</a> (原 Key: Eb) &nbsp; [🎧 原曲聆聽](https://music.youtube.com/watch?v=LHBbWBX_azA&si=r_di2SGdKAgG1b0u)
@@ -20,14 +22,19 @@ yt_link: https://music.youtube.com/watch?v=LHBbWBX_azA&si=r_di2SGdKAgG1b0u
 > 
 > - 🥁 8Bt GtrBand - 2 (BPM: 100)
 
+![[assets/She will be loved.png]]
 
-> [!lyrics]
-> ![[assets/She will be loved.png]]
->
->
-> - Intr ：
-> - Ver. ：
-> - PrC.：
-> - C.    ：
-> - Brg ：
-> - Otr ：
+```Note
+- Intr ：
+- Ver. ：
+- PrC.：
+- C.    ：
+- Brg ：
+- Otr ：
+```
+
+---
+
+```Lyrics
+
+```

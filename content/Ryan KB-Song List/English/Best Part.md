@@ -9,6 +9,8 @@ tags:
 org_artist:
   - Daniel Caesar
 yt_link: https://music.youtube.com/watch?v=zNhtz0Lygik&si=66q3MZVzuZq1kteI
+cssclasses:
+  - two-col
 ---
 > [!info] 
 > -  原唱： <a href="/tags/Daniel_Caesar.html">Daniel Caesar</a> (原 Key: D) &nbsp; [🎧 原曲聆聽](https://music.youtube.com/watch?v=zNhtz0Lygik&si=66q3MZVzuZq1kteI)
@@ -25,14 +27,19 @@ yt_link: https://music.youtube.com/watch?v=zNhtz0Lygik&si=66q3MZVzuZq1kteI
 > - 🎹 Piano
 > - 0053 70
 
+![[assets/Best Part.png]]
 
-> [!lyrics]
-> ![[assets/Best Part.png]]
->
->
-> - Intr ：
-> - Ver. ：
-> - PrC.：
-> - C.    ：
-> - Brg ：
-> - Otr ：
+```Note
+- Intr ：
+- Ver. ：
+- PrC.：
+- C.    ：
+- Brg ：
+- Otr ：
+```
+
+---
+
+```Lyrics
+
+```

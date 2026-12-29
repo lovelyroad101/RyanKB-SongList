@@ -9,6 +9,8 @@ tags:
 org_artist:
   - Nat King Cole
 yt_link: https://music.youtube.com/watch?v=YVedK1VUfLM&si=_O9cDDv-PLJ6gA47
+cssclasses:
+  - two-col
 ---
 > [!info] 
 > -  原唱： <a href="/tags/Nat_King_Cole.html">Nat King Cole</a> (原 Key: F) &nbsp; [🎧 原曲聆聽](https://music.youtube.com/watch?v=YVedK1VUfLM&si=_O9cDDv-PLJ6gA47)
@@ -22,14 +24,19 @@ yt_link: https://music.youtube.com/watch?v=YVedK1VUfLM&si=_O9cDDv-PLJ6gA47
 > 
 > - 🥁 MidniteSl5wg - 68 (BPM: 81)
 
+![[assets/Autumn leaves.png]]
 
-> [!lyrics]
-> ![[assets/Autumn leaves.png]]
->
->
-> - Intr ：
-> - Ver. ：
-> - PrC.：
-> - C.    ：
-> - Brg ：
-> - Otr ：
+```Note
+- Intr ：
+- Ver. ：
+- PrC.：
+- C.    ：
+- Brg ：
+- Otr ：
+```
+
+---
+
+```Lyrics
+
+```

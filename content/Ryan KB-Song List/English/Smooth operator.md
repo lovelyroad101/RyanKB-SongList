@@ -9,6 +9,8 @@ tags:
 org_artist:
   - Sade
 yt_link: https://music.youtube.com/watch?v=4TYv2PhG89A&si=wPkzB7rdtM0NQKGW
+cssclasses:
+  - two-col
 ---
 > [!info] 
 > -  原唱： <a href="/tags/Sade.html">Sade</a> (原 Key: F) &nbsp; [🎧 原曲聆聽](https://music.youtube.com/watch?v=4TYv2PhG89A&si=wPkzB7rdtM0NQKGW)
@@ -22,17 +24,23 @@ yt_link: https://music.youtube.com/watch?v=4TYv2PhG89A&si=wPkzB7rdtM0NQKGW
 > 
 > - 🥁 Orch Bossa - 108 (BPM: 120)
 
+![[assets/Smooth operator.png]]
 
-> [!lyrics]
-> ![[assets/Smooth operator.png]]
->
->671235671756
->6323
->236
->236356
-> - Intr ：
-> - Ver. ：
-> - PrC.：
-> - C.    ：
-> - Brg ：
-> - Otr ：
+```Note
+671235671756
+6323
+236
+236356
+- Intr ：
+- Ver. ：
+- PrC.：
+- C.    ：
+- Brg ：
+- Otr ：
+```
+
+---
+
+```Lyrics
+
+```

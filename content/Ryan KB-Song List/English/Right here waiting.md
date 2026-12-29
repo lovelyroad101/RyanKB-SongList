@@ -8,6 +8,8 @@ tags:
 org_artist:
   - Richard Marx
 yt_link: https://music.youtube.com/watch?v=lyGQD1cH4xI&si=e4HJ__jlG6CVFSED
+cssclasses:
+  - two-col
 ---
 > [!info] 
 > -  原唱： <a href="/tags/Richard_Marx.html">Richard Marx</a> (原 Key: C) &nbsp; [🎧 原曲聆聽](https://music.youtube.com/watch?v=lyGQD1cH4xI&si=e4HJ__jlG6CVFSED)
@@ -20,14 +22,19 @@ yt_link: https://music.youtube.com/watch?v=lyGQD1cH4xI&si=e4HJ__jlG6CVFSED
 > 
 > - 🎹 Piano
 
+![[assets/Right here waiting.png]]
 
-> [!lyrics]
-> ![[assets/Right here waiting.png]]
->
->
-> - Intr ：
-> - Ver. ：
-> - PrC.：
-> - C.    ：
-> - Brg ：
-> - Otr ：
+```Note
+- Intr ：
+- Ver. ：
+- PrC.：
+- C.    ：
+- Brg ：
+- Otr ：
+```
+
+---
+
+```Lyrics
+
+```

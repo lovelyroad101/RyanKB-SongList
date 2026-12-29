@@ -10,6 +10,8 @@ tags:
 org_artist:
   - Édith Piaf
 yt_link: https://music.youtube.com/watch?v=qPU8mENUBXk&si=zS30Fh_ebNEIftIe
+cssclasses:
+  - two-col
 ---
 > [!info] 
 > -  原唱： <a href="/tags/Édith_Piaf.html">Édith Piaf</a> (原 Key: Ab) &nbsp; [🎧 原曲聆聽](https://music.youtube.com/watch?v=qPU8mENUBXk&si=zS30Fh_ebNEIftIe)
@@ -24,14 +26,19 @@ yt_link: https://music.youtube.com/watch?v=qPU8mENUBXk&si=zS30Fh_ebNEIftIe
 > 
 > - 🥁 MidniteSl5wg - 68 (BPM: 75)
 
+![[assets/La Vien Rose.png]]
 
-> [!lyrics]
-> ![[assets/La Vien Rose.png]]
->
->
-> - Intr ：
-> - Ver. ：
-> - PrC.：
-> - C.    ：
-> - Brg ：
-> - Otr ：
+```Note
+- Intr ：
+- Ver. ：
+- PrC.：
+- C.    ：
+- Brg ：
+- Otr ：
+```
+
+---
+
+```Lyrics
+
+```

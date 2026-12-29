@@ -8,6 +8,8 @@ tags:
 org_artist:
   - 張惠妹
 yt_link: https://music.youtube.com/watch?v=ewkB-qZKIZs&si=2DzlSeeCZr6H2j9F
+cssclasses:
+  - two-col
 ---
 > [!info] 
 > -  原唱： <a href="/tags/張惠妹.html">張惠妹</a> (原 Key: C) &nbsp; [🎧 原曲聆聽](https://music.youtube.com/watch?v=ewkB-qZKIZs&si=2DzlSeeCZr6H2j9F)
@@ -20,14 +22,19 @@ yt_link: https://music.youtube.com/watch?v=ewkB-qZKIZs&si=2DzlSeeCZr6H2j9F
 > 
 > - 🥁 OrchSlwBossa - 105 (BPM: 128)
 
+![[assets/Don’t Sail Away.png]]
 
-> [!lyrics]
-> ![[assets/Don’t Sail Away.png]]
->
->
-> - Intr ：
-> - Ver. ：
-> - PrC.：
-> - C.    ：
-> - Brg ：
-> - Otr ：
+```Note
+- Intr ：
+- Ver. ：
+- PrC.：
+- C.    ：
+- Brg ：
+- Otr ：
+```
+
+---
+
+```Lyrics
+
+```

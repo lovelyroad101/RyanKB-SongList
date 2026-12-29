@@ -7,6 +7,8 @@ tags:
 org_artist:
   - Teddy Swims
 yt_link: https://music.youtube.com/watch?v=AeedWEyMYYo
+cssclasses:
+  - two-col
 ---
 > [!info] 
 > -  原唱： <a href="/tags/Teddy_Swims.html">Teddy Swims</a> (原 Key: A) &nbsp; [🎧 原曲聆聽](https://music.youtube.com/watch?v=AeedWEyMYYo)
@@ -19,15 +21,20 @@ yt_link: https://music.youtube.com/watch?v=AeedWEyMYYo
 > 
 > - 🥁 6.8 Ballad - 45 (BPM: 80)
 
+![[assets/Lose control.png]]
 
-> [!lyrics]
-> ![[assets/Lose control.png]]
->
->
-> - Intr ：6.....6.....6.....6.....
->   V[1]-C[3]-V[2]-C[3]-SOLO[4]-C[1],[4] - [END1]
-> - Ver. ：6....
-> - PrC.：
-> - C.    ：
-> - Brg ：
-> - Otr ：
+```Note
+- Intr ：6.....6.....6.....6.....
+  V[1]-C[3]-V[2]-C[3]-SOLO[4]-C[1],[4] - [END1]
+- Ver. ：6....
+- PrC.：
+- C.    ：
+- Brg ：
+- Otr ：
+```
+
+---
+
+```Lyrics
+
+```

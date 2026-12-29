@@ -8,6 +8,8 @@ tags:
 org_artist:
   - Nat King Cole
 yt_link: https://music.youtube.com/watch?v=HcRQiNHrsoQ&si=o1BGeAgnAab_Vaxd
+cssclasses:
+  - two-col
 ---
 > [!info] 
 > -  原唱： <a href="/tags/Nat_King_Cole.html">Nat King Cole</a> (原 Key: F) &nbsp; [🎧 原曲聆聽](https://music.youtube.com/watch?v=HcRQiNHrsoQ&si=o1BGeAgnAab_Vaxd)
@@ -20,14 +22,19 @@ yt_link: https://music.youtube.com/watch?v=HcRQiNHrsoQ&si=o1BGeAgnAab_Vaxd
 > 
 > - 🥁 MidniteSl5wg - 68 (BPM: 60)
 
+![[assets/The very thought of you.png]]
 
-> [!lyrics]
-> ![[assets/The very thought of you.png]]
->
->
-> - Intr ：
-> - Ver. ：
-> - PrC.：
-> - C.    ：
-> - Brg ：
-> - Otr ：
+```Note
+- Intr ：
+- Ver. ：
+- PrC.：
+- C.    ：
+- Brg ：
+- Otr ：
+```
+
+---
+
+```Lyrics
+
+```

@@ -8,6 +8,8 @@ tags:
 org_artist:
   - Coldplay
 yt_link: https://music.youtube.com/watch?v=KWuyx6yZ21U&si=-xl4fQsNzA-zoetw
+cssclasses:
+  - two-col
 ---
 > [!info] 
 > -  原唱： <a href="/tags/Coldplay.html">Coldplay</a> (原 Key: Gb) &nbsp; [🎧 原曲聆聽](https://music.youtube.com/watch?v=KWuyx6yZ21U&si=-xl4fQsNzA-zoetw)
@@ -20,16 +22,22 @@ yt_link: https://music.youtube.com/watch?v=KWuyx6yZ21U&si=-xl4fQsNzA-zoetw
 > 
 > - 🥁 CrosovrDance - 141 (BPM: 128)
 
+![[assets/Sky Full Of Stars.png]]
 
-> [!lyrics]
-> ![[assets/Sky Full Of Stars.png]]
->
->6…4…1…5…
+```Note
+6…4…1…5…
 After last drop
 4…5…6…3…
-> - Intr ：
-> - Ver. ：
-> - PrC.：
-> - C.    ：
-> - Brg ：
-> - Otr ：
+- Intr ：
+- Ver. ：
+- PrC.：
+- C.    ：
+- Brg ：
+- Otr ：
+```
+
+---
+
+```Lyrics
+
+```

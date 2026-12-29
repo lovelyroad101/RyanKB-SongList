@@ -8,6 +8,8 @@ tags:
 org_artist:
   - Frank Sinatra
 yt_link: https://music.youtube.com/watch?v=APAhPg_CHRA&si=5VoiT-1uDGSFReM0
+cssclasses:
+  - two-col
 ---
 > [!info] 
 > -  原唱： <a href="/tags/Frank_Sinatra.html">Frank Sinatra</a> (原 Key: D) &nbsp; [🎧 原曲聆聽](https://music.youtube.com/watch?v=APAhPg_CHRA&si=5VoiT-1uDGSFReM0)
@@ -20,14 +22,19 @@ yt_link: https://music.youtube.com/watch?v=APAhPg_CHRA&si=5VoiT-1uDGSFReM0
 > 
 > - 🥁 Swingin - 81 (BPM: 75)
 
+![[assets/Our love is here to stay.png]]
 
-> [!lyrics]
-> ![[assets/Our love is here to stay.png]]
->
->
-> - Intr ：
-> - Ver. ：
-> - PrC.：
-> - C.    ：
-> - Brg ：
-> - Otr ：
+```Note
+- Intr ：
+- Ver. ：
+- PrC.：
+- C.    ：
+- Brg ：
+- Otr ：
+```
+
+---
+
+```Lyrics
+
+```

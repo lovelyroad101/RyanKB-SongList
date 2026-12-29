@@ -9,6 +9,8 @@ tags:
 org_artist:
   - Maroon 5
 yt_link: https://music.youtube.com/watch?v=D2mlCmROm2M&si=mcuSKsC5Esm1kYs6
+cssclasses:
+  - two-col
 ---
 > [!info] 
 > -  原唱： <a href="/tags/Maroon_5.html">Maroon 5</a> (原 Key: C) &nbsp; [🎧 原曲聆聽](https://music.youtube.com/watch?v=D2mlCmROm2M&si=mcuSKsC5Esm1kYs6)
@@ -22,14 +24,19 @@ yt_link: https://music.youtube.com/watch?v=D2mlCmROm2M&si=mcuSKsC5Esm1kYs6
 > - 🎹 Piano
 > - 🥁 UK Shuffle - 42 (BPM: 118)
 
+![[assets/Girls Like you.png]]
 
-> [!lyrics]
-> ![[assets/Girls Like you.png]]
->
->
-> - Intr ：
-> - Ver. ：
-> - PrC.：
-> - C.    ：
-> - Brg ：
-> - Otr ：
+```Note
+- Intr ：
+- Ver. ：
+- PrC.：
+- C.    ：
+- Brg ：
+- Otr ：
+```
+
+---
+
+```Lyrics
+
+```

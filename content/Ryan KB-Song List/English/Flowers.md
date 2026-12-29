@@ -9,6 +9,8 @@ tags:
 org_artist:
   - Miley Cyrus
 yt_link: https://music.youtube.com/watch?v=BkSSOGNeWTM&si=LfJNGkhSiw9GPyhp
+cssclasses:
+  - two-col
 ---
 > [!info] 
 > -  原唱： <a href="/tags/Miley_Cyrus.html">Miley Cyrus</a> (原 Key: C) &nbsp; [🎧 原曲聆聽](https://music.youtube.com/watch?v=BkSSOGNeWTM&si=LfJNGkhSiw9GPyhp)
@@ -22,17 +24,23 @@ yt_link: https://music.youtube.com/watch?v=BkSSOGNeWTM&si=LfJNGkhSiw9GPyhp
 > 
 > - 🥁 Radio Pop - 34 (BPM: 118)
 
+![[assets/Flowers.png]]
 
-> [!lyrics]
-> ![[assets/Flowers.png]]
->
+```Note
 6…
 2…
 5…
 1.7.
-> - Intr ：
-> - Ver. ：
-> - PrC.：
-> - C.    ：
-> - Brg ：
-> - Otr ：
+- Intr ：
+- Ver. ：
+- PrC.：
+- C.    ：
+- Brg ：
+- Otr ：
+```
+
+---
+
+```Lyrics
+
+```

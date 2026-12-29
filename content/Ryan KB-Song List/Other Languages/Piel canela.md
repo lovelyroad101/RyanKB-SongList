@@ -7,6 +7,8 @@ tags:
 org_artist:
   - Cuco
 yt_link: https://music.youtube.com/watch?v=oMj0RQen1U0&si=krzwrFOIr-L5Q_uy
+cssclasses:
+  - two-col
 ---
 > [!info] 
 > -  原唱： <a href="/tags/Cuco.html">Cuco</a> (原 Key: G) &nbsp; [🎧 原曲聆聽](https://music.youtube.com/watch?v=oMj0RQen1U0&si=krzwrFOIr-L5Q_uy)
@@ -19,35 +21,40 @@ yt_link: https://music.youtube.com/watch?v=oMj0RQen1U0&si=krzwrFOIr-L5Q_uy
 > 
 > - 🥁 Bachata - 202 (BPM: 116)
 
+![[assets/Piel canela.png]]
 
-> [!lyrics]
-> ![[assets/Piel canela.png]]
->
->
-> 555 5# 6 4 7
-> 555 5# 6 4 7
-> 555 5# 6 3 7
-> 555 5# 6 3 7
-> In
-> 2.5.2.5.
-> 1.5.1.5.
-> 2.5.2.5.
-> 1…111
-> 2.5.1…
-> 2.5.1…
-> 7.3.6…
-> 2...5…
-> 2.5.1…
-> 2.5.1…
-> 7.3.6…
-> 2...5…
-> 2…….
-> 1…….
-> 2…5…
-> 1…….
-> - Intr ：
-> - Ver. ：
-> - PrC.：
-> - C.    ：
-> - Brg ：
-> - Otr ：
+```Note
+555 5# 6 4 7
+555 5# 6 4 7
+555 5# 6 3 7
+555 5# 6 3 7
+In
+2.5.2.5.
+1.5.1.5.
+2.5.2.5.
+1…111
+2.5.1…
+2.5.1…
+7.3.6…
+2...5…
+2.5.1…
+2.5.1…
+7.3.6…
+2...5…
+2…….
+1…….
+2…5…
+1…….
+- Intr ：
+- Ver. ：
+- PrC.：
+- C.    ：
+- Brg ：
+- Otr ：
+```
+
+---
+
+```Lyrics
+
+```

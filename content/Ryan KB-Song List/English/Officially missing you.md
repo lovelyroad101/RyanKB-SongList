@@ -8,6 +8,8 @@ tags:
 org_artist:
   - Tamia
 yt_link: https://music.youtube.com/watch?v=CriSEcU_3fo&si=T7TpfuvyZxYPFnrQ
+cssclasses:
+  - two-col
 ---
 > [!info] 
 > -  原唱： <a href="/tags/Tamia.html">Tamia</a> (原 Key: G) &nbsp; [🎧 原曲聆聽](https://music.youtube.com/watch?v=CriSEcU_3fo&si=T7TpfuvyZxYPFnrQ)
@@ -20,14 +22,19 @@ yt_link: https://music.youtube.com/watch?v=CriSEcU_3fo&si=T7TpfuvyZxYPFnrQ
 > 
 > - 🥁 UnpluggedBld - 53 (BPM: 95)
 
+![[assets/Officially missing you.png]]
 
-> [!lyrics]
-> ![[assets/Officially missing you.png]]
->
->
-> - Intr ：
-> - Ver. ：
-> - PrC.：
-> - C.    ：
-> - Brg ：
-> - Otr ：
+```Note
+- Intr ：
+- Ver. ：
+- PrC.：
+- C.    ：
+- Brg ：
+- Otr ：
+```
+
+---
+
+```Lyrics
+
+```

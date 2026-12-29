@@ -10,6 +10,8 @@ tags:
 org_artist:
   - The Carpenters
 yt_link: https://music.youtube.com/watch?v=HYnV_pkO-Rw&si=Nfp2WsTGfNW-mtAZ
+cssclasses:
+  - two-col
 ---
 > [!info] 
 > -  原唱： <a href="/tags/The_Carpenters.html">The Carpenters</a> (原 Key: G) &nbsp; [🎧 原曲聆聽](https://music.youtube.com/watch?v=HYnV_pkO-Rw&si=Nfp2WsTGfNW-mtAZ)
@@ -24,14 +26,19 @@ yt_link: https://music.youtube.com/watch?v=HYnV_pkO-Rw&si=Nfp2WsTGfNW-mtAZ
 > 
 > - 🥁 OrchSlow.Jazz - 58 (BPM: 90)
 
+![[assets/Close to you.png]]
 
-> [!lyrics]
-> ![[assets/Close to you.png]]
->
->
-> - Intr ：
-> - Ver. ：
-> - PrC.：
-> - C.    ：
-> - Brg ：
-> - Otr ：
+```Note
+- Intr ：
+- Ver. ：
+- PrC.：
+- C.    ：
+- Brg ：
+- Otr ：
+```
+
+---
+
+```Lyrics
+
+```

@@ -10,6 +10,8 @@ tags:
 org_artist:
   - Frank Sinatra
 yt_link: https://music.youtube.com/watch?v=ZEcqHA7dbwM&si=gJIAmdKP-AX_uNGO
+cssclasses:
+  - two-col
 ---
 > [!info] 
 > -  原唱： <a href="/tags/Frank_Sinatra.html">Frank Sinatra</a> (原 Key: C) &nbsp; [🎧 原曲聆聽](https://music.youtube.com/watch?v=ZEcqHA7dbwM&si=gJIAmdKP-AX_uNGO)
@@ -24,14 +26,19 @@ yt_link: https://music.youtube.com/watch?v=ZEcqHA7dbwM&si=gJIAmdKP-AX_uNGO
 > 
 > - 🥁 Big Band Med - 74 (BPM: 125)
 
+![[assets/Fly me to the moon.png]]
 
-> [!lyrics]
-> ![[assets/Fly me to the moon.png]]
->
->
-> - Intr ：
-> - Ver. ：
-> - PrC.：
-> - C.    ：
-> - Brg ：
-> - Otr ：
+```Note
+- Intr ：
+- Ver. ：
+- PrC.：
+- C.    ：
+- Brg ：
+- Otr ：
+```
+
+---
+
+```Lyrics
+
+```

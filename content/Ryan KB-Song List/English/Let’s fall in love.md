@@ -8,6 +8,8 @@ tags:
 org_artist:
   - Ella Fitzgerald
 yt_link: https://music.youtube.com/watch?v=fF6x1ta9j1w&si=uyjMWyiwnge-WEkq
+cssclasses:
+  - two-col
 ---
 > [!info] 
 > -  原唱： <a href="/tags/Ella_Fitzgerald.html">Ella Fitzgerald</a> (原 Key: Ab) &nbsp; [🎧 原曲聆聽](https://music.youtube.com/watch?v=fF6x1ta9j1w&si=uyjMWyiwnge-WEkq)
@@ -20,14 +22,19 @@ yt_link: https://music.youtube.com/watch?v=fF6x1ta9j1w&si=uyjMWyiwnge-WEkq
 > 
 > - 🥁 OrchSlow.Jazz - 58 (BPM: 100)
 
+![[assets/Let’s fall in love.png]]
 
-> [!lyrics]
-> ![[assets/Let’s fall in love.png]]
->
->
-> - Intr ：
-> - Ver. ：
-> - PrC.：
-> - C.    ：
-> - Brg ：
-> - Otr ：
+```Note
+- Intr ：
+- Ver. ：
+- PrC.：
+- C.    ：
+- Brg ：
+- Otr ：
+```
+
+---
+
+```Lyrics
+
+```

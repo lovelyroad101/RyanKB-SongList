@@ -8,6 +8,8 @@ tags:
 org_artist:
   - Jessie J
 yt_link: https://music.youtube.com/watch?v=W_12imke4UQ&si=4W23KTDyDwiYpDfg
+cssclasses:
+  - two-col
 ---
 > [!info] 
 > -  原唱： <a href="/tags/Jessie_J.html">Jessie J</a> (原 Key: F) &nbsp; [🎧 原曲聆聽](https://music.youtube.com/watch?v=W_12imke4UQ&si=4W23KTDyDwiYpDfg)
@@ -20,27 +22,33 @@ yt_link: https://music.youtube.com/watch?v=W_12imke4UQ&si=4W23KTDyDwiYpDfg
 > 
 > - 🥁 Due Beat - 48 (BPM: 88)
 
-> [!lyrics]
-> ![[assets/Price tag.png]]
->
->In:
->1 3 6 4 
->
->V1:
->|1 3 6 4 | x4
->
->C:
->|1 3 6 4 | x4
->
->V2:
->|1 3 6 4 | x4
->
->C:
->|1 3 6 4 | x4
->
->B:
->|1 3 6 4 | x2
->
->C:
->|1 3 6 4 | x4
->
+![[assets/Price tag.png]]
+
+```Note
+In:
+1 3 6 4 
+
+V1:
+|1 3 6 4 | x4
+
+C:
+|1 3 6 4 | x4
+
+V2:
+|1 3 6 4 | x4
+
+C:
+|1 3 6 4 | x4
+
+B:
+|1 3 6 4 | x2
+
+C:
+|1 3 6 4 | x4
+```
+
+---
+
+```Lyrics
+
+```

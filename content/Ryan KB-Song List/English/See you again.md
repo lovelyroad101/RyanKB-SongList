@@ -5,7 +5,10 @@ tags:
   - Singer/Ryan/A
 org_artist: Wiz Khalifa
 yt_link: https://music.youtube.com/watch?v=nugmZqIP0uk
+cssclasses:
+  - two-col
 ---
+```Note
 It's been a long day without you, my friend  
 And I'll tell you all about it when I see you again  
 We've come a long way from where we began  
@@ -62,3 +65,10 @@ When I see you again (yup, uh)
 See you again (oh, yeah), yeah-yeah (oh, yeah), oh-oh (yeah)  
 Ooh (uh-huh)  
 When I see you again (yup)
+```
+
+---
+
+```Lyrics
+
+```

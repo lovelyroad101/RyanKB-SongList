@@ -8,6 +8,8 @@ tags:
 org_artist:
   - Nat King Cole
 yt_link: https://music.youtube.com/watch?v=QhRaMwEmlCw&si=qIfSNnpHt8WnyLBl
+cssclasses:
+  - two-col
 ---
 > [!info] 
 > -  原唱： <a href="/tags/Nat_King_Cole.html">Nat King Cole</a> (原 Key: Db) &nbsp; [🎧 原曲聆聽](https://music.youtube.com/watch?v=QhRaMwEmlCw&si=qIfSNnpHt8WnyLBl)
@@ -20,14 +22,19 @@ yt_link: https://music.youtube.com/watch?v=QhRaMwEmlCw&si=qIfSNnpHt8WnyLBl
 > 
 > - 🎹 Piano
 
+![[assets/When I fall in love.png]]
 
-> [!lyrics]
-> ![[assets/When I fall in love.png]]
->
->
-> - Intr ：
-> - Ver. ：
-> - PrC.：
-> - C.    ：
-> - Brg ：
-> - Otr ：
+```Note
+- Intr ：
+- Ver. ：
+- PrC.：
+- C.    ：
+- Brg ：
+- Otr ：
+```
+
+---
+
+```Lyrics
+
+```

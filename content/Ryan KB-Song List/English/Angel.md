@@ -8,6 +8,8 @@ tags:
 org_artist:
   - Sarah Mclachlan
 yt_link: https://music.youtube.com/watch?v=gGkwSro5Ti8&si=yQ87dUmaX6rzv69d
+cssclasses:
+  - two-col
 ---
 > [!info] 
 > -  原唱： <a href="/tags/Sarah_Mclachlan.html">Sarah Mclachlan</a> (原 Key: Db) &nbsp; [🎧 原曲聆聽](https://music.youtube.com/watch?v=gGkwSro5Ti8&si=yQ87dUmaX6rzv69d)
@@ -20,14 +22,19 @@ yt_link: https://music.youtube.com/watch?v=gGkwSro5Ti8&si=yQ87dUmaX6rzv69d
 > 
 > - 🎹 Piano
 
+![[assets/Angel.png]]
 
-> [!lyrics]
-> ![[assets/Angel.png]]
->
->
-> - Intr ：
-> - Ver. ：
-> - PrC.：
-> - C.    ：
-> - Brg ：
-> - Otr ：
+```Note
+- Intr ：
+- Ver. ：
+- PrC.：
+- C.    ：
+- Brg ：
+- Otr ：
+```
+
+---
+
+```Lyrics
+
+```

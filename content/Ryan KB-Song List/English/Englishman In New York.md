@@ -8,6 +8,8 @@ tags:
 org_artist:
   - Sting
 yt_link: https://music.youtube.com/watch?v=hgGlDovNMog&si=KNotIRT71mBlH7gN
+cssclasses:
+  - two-col
 ---
 > [!info] 
 > -  原唱： <a href="/tags/Sting.html">Sting</a> (原 Key: D) &nbsp; [🎧 原曲聆聽](https://music.youtube.com/watch?v=hgGlDovNMog&si=KNotIRT71mBlH7gN)
@@ -20,14 +22,19 @@ yt_link: https://music.youtube.com/watch?v=hgGlDovNMog&si=KNotIRT71mBlH7gN
 > 
 > - 🥁 Swingin - 81 (BPM: 200)
 
+![[assets/Englishman In New York.png]]
 
-> [!lyrics]
-> ![[assets/Englishman In New York.png]]
->
->
-> - Intr ：
-> - Ver. ：
-> - PrC.：
-> - C.    ：
-> - Brg ：
-> - Otr ：
+```Note
+- Intr ：
+- Ver. ：
+- PrC.：
+- C.    ：
+- Brg ：
+- Otr ：
+```
+
+---
+
+```Lyrics
+
+```

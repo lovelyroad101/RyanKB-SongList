@@ -20,10 +20,13 @@ yt_link:
 > 
 > - 🥁 Style - (BPM: )
 
+```Note
 [Lyrics]
+```
 
 ---
 
+```Lyrics
 ```text
 [in]
 |||||
@@ -35,4 +38,5 @@ yt_link:
 [C]
 |||||
 |||||
+```
 ```

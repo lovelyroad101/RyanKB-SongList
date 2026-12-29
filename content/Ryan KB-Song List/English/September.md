@@ -8,6 +8,8 @@ tags:
 org_artist:
   - Earth, Wind & Fire
 yt_link: https://music.youtube.com/watch?v=B2mmDEv0OEk&si=2fMd8rKzbzzDwpwy
+cssclasses:
+  - two-col
 ---
 > [!info] 
 > -  原唱： <a href="/tags/Earth,_Wind_&_Fire.html">Earth, Wind & Fire</a> (原 Key: A) &nbsp; [🎧 原曲聆聽](https://music.youtube.com/watch?v=B2mmDEv0OEk&si=2fMd8rKzbzzDwpwy)
@@ -21,14 +23,19 @@ yt_link: https://music.youtube.com/watch?v=B2mmDEv0OEk&si=2fMd8rKzbzzDwpwy
 > - 🥁 Smooth Funk - 89 (BPM: 128)
 > - 0157 128
 
+![[assets/September.png]]
 
-> [!lyrics]
-> ![[assets/September.png]]
->
->
-> - Intr ：
-> - Ver. ：
-> - PrC.：
-> - C.    ：
-> - Brg ：
-> - Otr ：
+```Note
+- Intr ：
+- Ver. ：
+- PrC.：
+- C.    ：
+- Brg ：
+- Otr ：
+```
+
+---
+
+```Lyrics
+
+```

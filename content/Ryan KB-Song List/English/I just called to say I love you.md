@@ -9,6 +9,8 @@ tags:
 org_artist:
   - Stevie Wonder
 yt_link: https://music.youtube.com/watch?v=58RgLQ_0Ars&si=NvFXlzEJzAuG7a3D
+cssclasses:
+  - two-col
 ---
 > [!info] 
 > -  原唱： <a href="/tags/Stevie_Wonder.html">Stevie Wonder</a> (原 Key: Db) &nbsp; [🎧 原曲聆聽](https://music.youtube.com/watch?v=58RgLQ_0Ars&si=NvFXlzEJzAuG7a3D)
@@ -22,14 +24,19 @@ yt_link: https://music.youtube.com/watch?v=58RgLQ_0Ars&si=NvFXlzEJzAuG7a3D
 > 
 > - 🥁 Sunshine Pop - 32 (BPM: 115)
 
+![[assets/I just called to say I love you.png]]
 
-> [!lyrics]
-> ![[assets/I just called to say I love you.png]]
->
->
-> - Intr ：
-> - Ver. ：
-> - PrC.：
-> - C.    ：
-> - Brg ：
-> - Otr ：
+```Note
+- Intr ：
+- Ver. ：
+- PrC.：
+- C.    ：
+- Brg ：
+- Otr ：
+```
+
+---
+
+```Lyrics
+
+```

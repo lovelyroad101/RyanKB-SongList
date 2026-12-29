@@ -1,3 +1,11 @@
+---
+title: Nothing on you
+cssclasses:
+  - two-col
+tags:
+  - Style/56/104
+---
+```Note
 0056 104 G 
 
 原Bb
@@ -63,3 +71,10 @@ Na-na-na-nothin' on you, baby, na-nothin' on you
 Yeah, and that's just how we do it  
 And I'ma let this ride  
 B.o.B and Bruno Mars
+```
+
+---
+
+```Lyrics
+
+```

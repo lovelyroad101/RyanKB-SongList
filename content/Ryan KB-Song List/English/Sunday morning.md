@@ -9,6 +9,8 @@ tags:
 org_artist:
   - Maroon 5
 yt_link: https://music.youtube.com/watch?v=U9-f4Mosb_A&si=hF2sIViFxPiBniiZ
+cssclasses:
+  - two-col
 ---
 > [!info] 
 > -  原唱： <a href="/tags/Maroon_5.html">Maroon 5</a> (原 Key: C) &nbsp; [🎧 原曲聆聽](https://music.youtube.com/watch?v=U9-f4Mosb_A&si=hF2sIViFxPiBniiZ)
@@ -22,14 +24,19 @@ yt_link: https://music.youtube.com/watch?v=U9-f4Mosb_A&si=hF2sIViFxPiBniiZ
 > 
 > - 🥁 Acoustic Bld - 50 (BPM: 88)
 
+![[assets/Sunday morning.png]]
 
-> [!lyrics]
-> ![[assets/Sunday morning.png]]
->
->
-> - Intr ：
-> - Ver. ：
-> - PrC.：
-> - C.    ：
-> - Brg ：
-> - Otr ：
+```Note
+- Intr ：
+- Ver. ：
+- PrC.：
+- C.    ：
+- Brg ：
+- Otr ：
+```
+
+---
+
+```Lyrics
+
+```

@@ -8,6 +8,8 @@ tags:
 org_artist:
   - LISA
 yt_link: https://music.youtube.com/watch?v=bUJDs5eN5lc&si=XwKrJAHS5tYyx7no
+cssclasses:
+  - two-col
 ---
 > [!info] 
 > -  原唱： <a href="/tags/LISA.html">LISA</a> (原 Key: Eb) &nbsp; [🎧 原曲聆聽](https://music.youtube.com/watch?v=bUJDs5eN5lc&si=XwKrJAHS5tYyx7no)
@@ -20,14 +22,22 @@ yt_link: https://music.youtube.com/watch?v=bUJDs5eN5lc&si=XwKrJAHS5tYyx7no
 > 
 > - 🥁 Ladies Dance - 159 (BPM: 112)
 
+![[assets/Moonlit floor.png]]
+
+```Note
 1…1….2…4m…
-> [!lyrics]
-> ![[assets/Moonlit floor.png]]
->
->
-> - Intr ：
-> - Ver. ：
-> - PrC.：
-> - C.    ：
-> - Brg ：
-> - Otr ：
+
+
+- Intr ：
+- Ver. ：
+- PrC.：
+- C.    ：
+- Brg ：
+- Otr ：
+```
+
+---
+
+```Lyrics
+
+```

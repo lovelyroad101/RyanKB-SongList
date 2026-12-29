@@ -2,7 +2,7 @@
 title: 🎹 Ryan's Song List
 ---
 
-> 🕒 **網站最後更新**：2026-12-29 17:37
+> 🕒 **網站最後更新**：2026-12-28 16:48
 
 > [!tip] 🚀 快速使用指南
 > - 📱 **手機用戶**：點畫面上方的 **🔍 Search** 直接輸入歌名搜尋，或點 **左上角 `☰` 選單圖示** 展開所有歌單資料夾（展開後可上下滑動）。
@@ -17,4 +17,3 @@ title: 🎹 Ryan's Song List
 - [[Ryan KB-Song List/English/index|🇺🇸 English]]
 - [[Ryan KB-Song List/Other Languages|🌍 Other Languages]]
 - [[Ryan KB-Song List/Special Holidays|🎄 Special Holidays]]
-- [[Ryan KB-Song List/1204中壢|🎤 1204 中壢]]

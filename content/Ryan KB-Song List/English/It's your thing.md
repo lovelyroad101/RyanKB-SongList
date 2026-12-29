@@ -8,6 +8,8 @@ tags:
 org_artist:
   - The Isley Brothers
 yt_link: https://music.youtube.com/watch?v=Tqc_EhmL8-E&si=0FTo0_UjebTuJP9M
+cssclasses:
+  - two-col
 ---
 > [!info] 
 > -  原唱： <a href="/tags/The_Isley_Brothers.html">The Isley Brothers</a> (原 Key: F) &nbsp; [🎧 原曲聆聽](https://music.youtube.com/watch?v=Tqc_EhmL8-E&si=0FTo0_UjebTuJP9M)
@@ -20,14 +22,19 @@ yt_link: https://music.youtube.com/watch?v=Tqc_EhmL8-E&si=0FTo0_UjebTuJP9M
 > 
 > - 🥁 DowntownFunk - 174 (BPM: 90)
 
+![[assets/It's your thing.png]]
 
-> [!lyrics]
-> ![[assets/It's your thing.png]]
->
->
-> - Intr ：
-> - Ver. ：
-> - PrC.：
-> - C.    ：
-> - Brg ：
-> - Otr ：
+```Note
+- Intr ：
+- Ver. ：
+- PrC.：
+- C.    ：
+- Brg ：
+- Otr ：
+```
+
+---
+
+```Lyrics
+
+```

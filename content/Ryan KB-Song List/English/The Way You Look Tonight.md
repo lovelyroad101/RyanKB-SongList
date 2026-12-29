@@ -10,6 +10,8 @@ tags:
 org_artist:
   - Frank Sinatra
 yt_link: https://music.youtube.com/watch?v=YFham2Xu6nA&si=im4V-LMl4gJ-aj1i
+cssclasses:
+  - two-col
 ---
 > [!info] 
 > -  原唱： <a href="/tags/Frank_Sinatra.html">Frank Sinatra</a> (原 Key: Eb) &nbsp; [🎧 原曲聆聽](https://music.youtube.com/watch?v=YFham2Xu6nA&si=im4V-LMl4gJ-aj1i)
@@ -24,7 +26,11 @@ yt_link: https://music.youtube.com/watch?v=YFham2Xu6nA&si=im4V-LMl4gJ-aj1i
 > 
 > - 🥁 Jazz Bossa - 109 (BPM: 110)
 
-
-> [!lyrics]
-> ![[assets/The Way You Look Tonight.png]]
+![[assets/The Way You Look Tonight.png]]
 ![[99 System/Assets/螢幕擷取畫面 2026-06-18 185903.png|604x1029]]
+
+---
+
+```Lyrics
+
+```

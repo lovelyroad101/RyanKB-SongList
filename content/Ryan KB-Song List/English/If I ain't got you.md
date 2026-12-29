@@ -10,6 +10,8 @@ tags:
 org_artist:
   - Alicia Keys
 yt_link: https://music.youtube.com/watch?v=-mAGQUsV6Nw&si=PTuk3uRyRKAiH8Hr
+cssclasses:
+  - two-col
 ---
 > [!info] 
 > -  原唱： <a href="/tags/Alicia_Keys.html">Alicia Keys</a> (原 Key: G) &nbsp; [🎧 原曲聆聽](https://music.youtube.com/watch?v=-mAGQUsV6Nw&si=PTuk3uRyRKAiH8Hr)
@@ -26,14 +28,19 @@ yt_link: https://music.youtube.com/watch?v=-mAGQUsV6Nw&si=PTuk3uRyRKAiH8Hr
 > - 🎹 Piano
 > - 0052 60
 
+![[assets/If I ain't got you.png]]
 
-> [!lyrics]
-> ![[assets/If I ain't got you.png]]
->
->
-> - Intr ：
-> - Ver. ：
-> - PrC.：
-> - C.    ：
-> - Brg ：
-> - Otr ：
+```Note
+- Intr ：
+- Ver. ：
+- PrC.：
+- C.    ：
+- Brg ：
+- Otr ：
+```
+
+---
+
+```Lyrics
+
+```

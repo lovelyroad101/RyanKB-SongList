@@ -8,6 +8,8 @@ tags:
 org_artist:
   - Bill Withers
 yt_link: https://music.youtube.com/watch?v=8jjbhrR15Y8&si=SEuiSDPjCKIl95Ao
+cssclasses:
+  - two-col
 ---
 > [!info] 
 > -  原唱： <a href="/tags/Bill_Withers.html">Bill Withers</a> (原 Key: C) &nbsp; [🎧 原曲聆聽](https://music.youtube.com/watch?v=8jjbhrR15Y8&si=SEuiSDPjCKIl95Ao)
@@ -20,14 +22,19 @@ yt_link: https://music.youtube.com/watch?v=8jjbhrR15Y8&si=SEuiSDPjCKIl95Ao
 > 
 > - 🥁 Pop Gospel - 231 (BPM: 76)
 
+![[assets/Ain’t no sunshine.png]]
 
-> [!lyrics]
-> ![[assets/Ain’t no sunshine.png]]
->
->
-> - Intr ：
-> - Ver. ：
-> - PrC.：
-> - C.    ：
-> - Brg ：
-> - Otr ：
+```Note
+- Intr ：
+- Ver. ：
+- PrC.：
+- C.    ：
+- Brg ：
+- Otr ：
+```
+
+---
+
+```Lyrics
+
+```

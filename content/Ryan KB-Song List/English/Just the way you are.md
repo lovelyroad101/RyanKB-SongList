@@ -12,6 +12,8 @@ tags:
 org_artist:
   - Bruno Mars
 yt_link: https://music.youtube.com/watch?v=E-UJTGXof6Q&si=28GuxEqt1pcOy5xH
+cssclasses:
+  - two-col
 ---
 > [!info] 
 > -  原唱： <a href="/tags/Bruno_Mars.html">Bruno Mars</a> (原 Key: F) &nbsp; [🎧 原曲聆聽](https://music.youtube.com/watch?v=E-UJTGXof6Q&si=28GuxEqt1pcOy5xH)
@@ -28,10 +30,10 @@ yt_link: https://music.youtube.com/watch?v=E-UJTGXof6Q&si=28GuxEqt1pcOy5xH
 > - 🥁 Slow Disco - 157 (BPM: 110)
 > - 🥁 Jazz Bossa - 109 (BPM: 110)
 
-> [!lyrics]
-> ![[assets/Just the way you are.png]]
->
->
+![[assets/Just the way you are.png]]
 
+---
 
+```Lyrics
 
+```

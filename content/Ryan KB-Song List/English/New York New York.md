@@ -9,6 +9,8 @@ tags:
 org_artist:
   - Frank Sinatra
 yt_link: https://music.youtube.com/watch?v=NogjmRMj_co&si=ceAKS9-AIRLuYoyk
+cssclasses:
+  - two-col
 ---
 > [!info] 
 > -  原唱： <a href="/tags/Frank_Sinatra.html">Frank Sinatra</a> (原 Key: D) &nbsp; [🎧 原曲聆聽](https://music.youtube.com/watch?v=NogjmRMj_co&si=ceAKS9-AIRLuYoyk)
@@ -22,14 +24,19 @@ yt_link: https://music.youtube.com/watch?v=NogjmRMj_co&si=ceAKS9-AIRLuYoyk
 > 
 > - 🎹 Piano
 
+![[assets/New York New York.png]]
 
-> [!lyrics]
-> ![[assets/New York New York.png]]
->
->
-> - Intr ：
-> - Ver. ：
-> - PrC.：
-> - C.    ：
-> - Brg ：
-> - Otr ：
+```Note
+- Intr ：
+- Ver. ：
+- PrC.：
+- C.    ：
+- Brg ：
+- Otr ：
+```
+
+---
+
+```Lyrics
+
+```

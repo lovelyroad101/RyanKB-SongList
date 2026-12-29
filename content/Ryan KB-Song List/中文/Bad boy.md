@@ -1,3 +1,11 @@
+---
+title: Bad boy
+cssclasses:
+  - two-col
+tags:
+  - 原Key/G
+---
+```Note
 OG(G)
 
 
@@ -41,4 +49,10 @@ Solo.
 6.4.5.6.6.2.3M.6.
 6.4.5.6.6.2.3M.6.
 6.4.5.6.6.2.3M.6
+```
 
+---
+
+```Lyrics
+
+```

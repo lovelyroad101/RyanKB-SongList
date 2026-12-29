@@ -8,6 +8,8 @@ tags:
 org_artist:
   - Etta James
 yt_link: https://music.youtube.com/watch?v=J0F1lj4OKig&si=BkZPLHQCD6aO4zKO
+cssclasses:
+  - two-col
 ---
 > [!info] 
 > -  原唱： <a href="/tags/Etta_James.html">Etta James</a> (原 Key: F) &nbsp; [🎧 原曲聆聽](https://music.youtube.com/watch?v=J0F1lj4OKig&si=BkZPLHQCD6aO4zKO)
@@ -20,14 +22,19 @@ yt_link: https://music.youtube.com/watch?v=J0F1lj4OKig&si=BkZPLHQCD6aO4zKO
 > 
 > - 🥁 Cool Blues - 87 (BPM: 58)
 
+![[assets/At last.png]]
 
-> [!lyrics]
-> ![[assets/At last.png]]
->
->
-> - Intr ：
-> - Ver. ：
-> - PrC.：
-> - C.    ：
-> - Brg ：
-> - Otr ：
+```Note
+- Intr ：
+- Ver. ：
+- PrC.：
+- C.    ：
+- Brg ：
+- Otr ：
+```
+
+---
+
+```Lyrics
+
+```

@@ -9,6 +9,8 @@ tags:
 org_artist:
   - Amy Winehouse
 yt_link: https://music.youtube.com/watch?v=-WrSLR5oEao&si=_SoyHz4as_c2UTuz
+cssclasses:
+  - two-col
 ---
 > [!info] 
 > -  原唱： <a href="/tags/Amy_Winehouse.html">Amy Winehouse</a> (原 Key: Eb) &nbsp; [🎧 原曲聆聽](https://music.youtube.com/watch?v=-WrSLR5oEao&si=_SoyHz4as_c2UTuz)
@@ -22,14 +24,19 @@ yt_link: https://music.youtube.com/watch?v=-WrSLR5oEao&si=_SoyHz4as_c2UTuz
 > - 🥁 CountryFlyer - 237 (BPM: 105)
 > - 🥁 Unplugged Pop - 56 (BPM: 95)
 
+![[assets/Valerie.png]]
 
-> [!lyrics]
-> ![[assets/Valerie.png]]
->
->
-> - Intr ：
-> - Ver. ：
-> - PrC.：
-> - C.    ：
-> - Brg ：
-> - Otr ：
+```Note
+- Intr ：
+- Ver. ：
+- PrC.：
+- C.    ：
+- Brg ：
+- Otr ：
+```
+
+---
+
+```Lyrics
+
+```

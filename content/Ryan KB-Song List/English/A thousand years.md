@@ -10,6 +10,8 @@ tags:
 org_artist:
   - Christina Perri
 yt_link: https://music.youtube.com/watch?v=TA1W-pHNKl8&si=sLv1AxMHKL82sEQn
+cssclasses:
+  - two-col
 ---
 > [!info] 
 > -  原唱： <a href="/tags/Christina_Perri.html">Christina Perri</a> (原 Key: Bb) &nbsp; [🎧 原曲聆聽](https://music.youtube.com/watch?v=TA1W-pHNKl8&si=sLv1AxMHKL82sEQn)
@@ -24,14 +26,19 @@ yt_link: https://music.youtube.com/watch?v=TA1W-pHNKl8&si=sLv1AxMHKL82sEQn
 > 
 > - 🎹 Piano
 
+![[assets/A thousand years.png]]
 
-> [!lyrics]
-> ![[assets/A thousand years.png]]
->
->
-> - Intr ：
-> - Ver. ：
-> - PrC.：
-> - C.    ：
-> - Brg ：
-> - Otr ：
+```Note
+- Intr ：
+- Ver. ：
+- PrC.：
+- C.    ：
+- Brg ：
+- Otr ：
+```
+
+---
+
+```Lyrics
+
+```

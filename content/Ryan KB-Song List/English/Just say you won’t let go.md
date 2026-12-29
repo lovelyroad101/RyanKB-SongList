@@ -9,6 +9,8 @@ tags:
 org_artist:
   - James Arthur
 yt_link: https://music.youtube.com/watch?v=TUnEJM6W-Fw&si=mx-GlZQ2fwOrVuwr
+cssclasses:
+  - two-col
 ---
 > [!info] 
 > -  原唱： <a href="/tags/James_Arthur.html">James Arthur</a> (原 Key: Bb) &nbsp; [🎧 原曲聆聽](https://music.youtube.com/watch?v=TUnEJM6W-Fw&si=mx-GlZQ2fwOrVuwr)
@@ -22,14 +24,19 @@ yt_link: https://music.youtube.com/watch?v=TUnEJM6W-Fw&si=mx-GlZQ2fwOrVuwr
 > - 🎹 Piano
 > - 🥁 UnpluggedBld - 53 (BPM: 90)
 
+![[assets/Just say you won’t let go.png]]
 
-> [!lyrics]
-> ![[assets/Just say you won’t let go.png]]
->
->
-> - Intr ：
-> - Ver. ：
-> - PrC.：
-> - C.    ：
-> - Brg ：
-> - Otr ：
+```Note
+- Intr ：
+- Ver. ：
+- PrC.：
+- C.    ：
+- Brg ：
+- Otr ：
+```
+
+---
+
+```Lyrics
+
+```

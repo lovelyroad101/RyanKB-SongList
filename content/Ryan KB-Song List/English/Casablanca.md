@@ -10,6 +10,8 @@ tags:
 org_artist:
   - Bertie Higgins
 yt_link: https://music.youtube.com/watch?v=zPl2IJVf_tY&si=iKC0KKCI19Fj3-lH
+cssclasses:
+  - two-col
 ---
 > [!info] 
 > -  原唱： <a href="/tags/Bertie_Higgins.html">Bertie Higgins</a> (原 Key: Db) &nbsp; [🎧 原曲聆聽](https://music.youtube.com/watch?v=zPl2IJVf_tY&si=iKC0KKCI19Fj3-lH)
@@ -24,14 +26,20 @@ yt_link: https://music.youtube.com/watch?v=zPl2IJVf_tY&si=iKC0KKCI19Fj3-lH
 > 
 > - 🥁 Gold Bossa - 302 (BPM: 126)
 
+![[assets/Casablanca.png]]
 
-> [!lyrics]
-> ![[assets/Casablanca.png]]
->
->**In 23613 7213**
-> - Intr ：
-> - Ver. ：
-> - PrC.：
-> - C.    ：
-> - Brg ：
-> - Otr ：
+```Note
+**In 23613 7213**
+- Intr ：
+- Ver. ：
+- PrC.：
+- C.    ：
+- Brg ：
+- Otr ：
+```
+
+---
+
+```Lyrics
+
+```

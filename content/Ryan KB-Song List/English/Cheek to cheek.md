@@ -11,6 +11,8 @@ tags:
 org_artist:
   - Ella Fitzgerald
 yt_link: https://music.youtube.com/watch?v=lGfeCe0DHtI&si=u4HhuuRD18vCkaR_
+cssclasses:
+  - two-col
 ---
 > [!info] 
 > -  原唱： <a href="/tags/Ella_Fitzgerald.html">Ella Fitzgerald</a> (原 Key: Ab) &nbsp; [🎧 原曲聆聽](https://music.youtube.com/watch?v=lGfeCe0DHtI&si=u4HhuuRD18vCkaR_)
@@ -26,14 +28,11 @@ yt_link: https://music.youtube.com/watch?v=lGfeCe0DHtI&si=u4HhuuRD18vCkaR_
 > 
 > - 🥁 Cool BigBand - 76 (BPM: 170)
 
+![[assets/Cheek to cheek.png]]
+![[assets/Cheek to cheek.jpg]]
 
+---
 
+```Lyrics
 
-> [!lyrics]
-> ![[assets/Cheek to cheek.png]]
->
->![[assets/Cheek to cheek.jpg]]
-
-
-
-
+```

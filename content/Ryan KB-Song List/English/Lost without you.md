@@ -8,6 +8,8 @@ tags:
 org_artist:
   - Robin Thicke
 yt_link: https://music.youtube.com/watch?v=JvZiZEcsOJY&si=qji4v41kXZYIMI9H
+cssclasses:
+  - two-col
 ---
 > [!info] 
 > -  原唱： <a href="/tags/Robin_Thicke.html">Robin Thicke</a> (原 Key: C) &nbsp; [🎧 原曲聆聽](https://music.youtube.com/watch?v=JvZiZEcsOJY&si=qji4v41kXZYIMI9H)
@@ -20,14 +22,19 @@ yt_link: https://music.youtube.com/watch?v=JvZiZEcsOJY&si=qji4v41kXZYIMI9H
 > 
 > - 🥁 CoolMerengue - 205 (BPM: 80)
 
+![[assets/Lost without you.png]]
 
-> [!lyrics]
-> ![[assets/Lost without you.png]]
->
->
-> - Intr ：
-> - Ver. ：
-> - PrC.：
-> - C.    ：
-> - Brg ：
-> - Otr ：
+```Note
+- Intr ：
+- Ver. ：
+- PrC.：
+- C.    ：
+- Brg ：
+- Otr ：
+```
+
+---
+
+```Lyrics
+
+```

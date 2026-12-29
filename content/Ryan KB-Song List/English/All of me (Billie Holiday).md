@@ -9,6 +9,8 @@ tags:
 org_artist:
   - Billie Holiday
 yt_link: https://music.youtube.com/watch?v=e5oP75OKAdE&si=VceTaMduhYPItA9R
+cssclasses:
+  - two-col
 ---
 > [!info] 
 > -  原唱： <a href="/tags/Billie_Holiday.html">Billie Holiday</a> (原 Key: 未設定) &nbsp; [🎧 原曲聆聽](https://music.youtube.com/watch?v=e5oP75OKAdE&si=VceTaMduhYPItA9R)
@@ -23,14 +25,19 @@ yt_link: https://music.youtube.com/watch?v=e5oP75OKAdE&si=VceTaMduhYPItA9R
 > 
 > - 🥁 Big Band Med - 74 (BPM: 120)
 
+![[assets/All of me (Billie Holiday).png]]
 
-> [!lyrics]
-> ![[assets/All of me (Billie Holiday).png]]
->
->
-> - Intr ：
-> - Ver. ：
-> - PrC.：
-> - C.    ：
-> - Brg ：
-> - Otr ：
+```Note
+- Intr ：
+- Ver. ：
+- PrC.：
+- C.    ：
+- Brg ：
+- Otr ：
+```
+
+---
+
+```Lyrics
+
+```

@@ -9,6 +9,8 @@ tags:
 org_artist:
   - Engelbert Humperdinck
 yt_link: https://music.youtube.com/watch?v=jQWp1azgPXs&si=KTmHgijad5-VK-i4
+cssclasses:
+  - two-col
 ---
 > [!info] 
 > -  原唱： <a href="/tags/Engelbert_Humperdinck.html">Engelbert Humperdinck</a> (原 Key: C) &nbsp; [🎧 原曲聆聽](https://music.youtube.com/watch?v=jQWp1azgPXs&si=KTmHgijad5-VK-i4)
@@ -23,14 +25,19 @@ yt_link: https://music.youtube.com/watch?v=jQWp1azgPXs&si=KTmHgijad5-VK-i4
 > - 🥁 Volare Gipsy - 151 (BPM: 100)
 > -   soft mambo - 201 80
 
+![[assets/Quanto Quanto Quanto.png]]
 
-> [!lyrics]
-> ![[assets/Quanto Quanto Quanto.png]]
->
->
-> - Intr ：
-> - Ver. ：
-> - PrC.：
-> - C.    ：
-> - Brg ：
-> - Otr ：
+```Note
+- Intr ：
+- Ver. ：
+- PrC.：
+- C.    ：
+- Brg ：
+- Otr ：
+```
+
+---
+
+```Lyrics
+
+```

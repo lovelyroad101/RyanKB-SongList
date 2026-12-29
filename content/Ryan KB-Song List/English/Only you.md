@@ -7,6 +7,8 @@ tags:
 org_artist:
   - The Platters
 yt_link: https://music.youtube.com/watch?v=tqw4yHAK5J4&si=gib6DZx3D_theFq2
+cssclasses:
+  - two-col
 ---
 > [!info] 
 > -  原唱： <a href="/tags/The_Platters.html">The Platters</a> (原 Key: Eb) &nbsp; [🎧 原曲聆聽](https://music.youtube.com/watch?v=tqw4yHAK5J4&si=gib6DZx3D_theFq2)
@@ -19,14 +21,19 @@ yt_link: https://music.youtube.com/watch?v=tqw4yHAK5J4&si=gib6DZx3D_theFq2
 > 
 > - 🥁 Pop Gospel - 231 (BPM: 80)
 
+![[assets/Only you.png]]
 
-> [!lyrics]
-> ![[assets/Only you.png]]
->
->
-> - Intr ：
-> - Ver. ：
-> - PrC.：
-> - C.    ：
-> - Brg ：
-> - Otr ：
+```Note
+- Intr ：
+- Ver. ：
+- PrC.：
+- C.    ：
+- Brg ：
+- Otr ：
+```
+
+---
+
+```Lyrics
+
+```

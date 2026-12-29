@@ -7,6 +7,8 @@ tags:
 org_artist:
   - Van Morrison
 yt_link: https://music.youtube.com/watch?v=nEQmbFWnQeE&si=n4uBVKxLMxknUEG-
+cssclasses:
+  - two-col
 ---
 > [!info] 
 > -  原唱： <a href="/tags/Van_Morrison.html">Van Morrison</a> (原 Key: G) &nbsp; [🎧 原曲聆聽](https://music.youtube.com/watch?v=nEQmbFWnQeE&si=n4uBVKxLMxknUEG-)
@@ -19,14 +21,19 @@ yt_link: https://music.youtube.com/watch?v=nEQmbFWnQeE&si=n4uBVKxLMxknUEG-
 > 
 > - 🥁 8Bt GtrBand - 2 (BPM: 150)
 
+![[assets/Brown Eyed Girl.png]]
 
-> [!lyrics]
-> ![[assets/Brown Eyed Girl.png]]
->
->
-> - Intr ：
-> - Ver. ：
-> - PrC.：
-> - C.    ：
-> - Brg ：
-> - Otr ：
+```Note
+- Intr ：
+- Ver. ：
+- PrC.：
+- C.    ：
+- Brg ：
+- Otr ：
+```
+
+---
+
+```Lyrics
+
+```

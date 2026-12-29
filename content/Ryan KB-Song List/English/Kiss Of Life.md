@@ -8,6 +8,8 @@ tags:
 org_artist:
   - Sade
 yt_link: https://music.youtube.com/watch?v=4MOzk7-6j-I&si=TSF9L3Vc1dDpqtNv
+cssclasses:
+  - two-col
 ---
 > [!info] 
 > -  原唱： <a href="/tags/Sade.html">Sade</a> (原 Key: A) &nbsp; [🎧 原曲聆聽](https://music.youtube.com/watch?v=4MOzk7-6j-I&si=TSF9L3Vc1dDpqtNv)
@@ -20,15 +22,21 @@ yt_link: https://music.youtube.com/watch?v=4MOzk7-6j-I&si=TSF9L3Vc1dDpqtNv
 > 
 > - 🥁 Sky Beat - 21 (BPM: 98)
 
+![[assets/Kiss Of Life.png]]
 
-> [!lyrics]
-> ![[assets/Kiss Of Life.png]]
->
->1…1…6…6…4.3.2…6….
->2…6….2….6….
-> - Intr ：
-> - Ver. ：
-> - PrC.：
-> - C.    ：
-> - Brg ：
-> - Otr ：
+```Note
+1…1…6…6…4.3.2…6….
+2…6….2….6….
+- Intr ：
+- Ver. ：
+- PrC.：
+- C.    ：
+- Brg ：
+- Otr ：
+```
+
+---
+
+```Lyrics
+
+```

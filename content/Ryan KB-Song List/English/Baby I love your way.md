@@ -7,6 +7,8 @@ tags:
 org_artist:
   - Big Mountain
 yt_link: https://music.youtube.com/watch?v=OIgq9spZnhk&si=-Hbqfsi5ZdQ-IwEr
+cssclasses:
+  - two-col
 ---
 > [!info] 
 > -  原唱： <a href="/tags/Big_Mountain.html">Big Mountain</a> (原 Key: E) &nbsp; [🎧 原曲聆聽](https://music.youtube.com/watch?v=OIgq9spZnhk&si=-Hbqfsi5ZdQ-IwEr)
@@ -19,14 +21,19 @@ yt_link: https://music.youtube.com/watch?v=OIgq9spZnhk&si=-Hbqfsi5ZdQ-IwEr
 > 
 > - 🥁 Reggae - 229 (BPM: 75)
 
+![[assets/Baby I love your way.png]]
 
-> [!lyrics]
-> ![[assets/Baby I love your way.png]]
->
->
-> - Intr ：
-> - Ver. ：
-> - PrC.：
-> - C.    ：
-> - Brg ：
-> - Otr ：
+```Note
+- Intr ：
+- Ver. ：
+- PrC.：
+- C.    ：
+- Brg ：
+- Otr ：
+```
+
+---
+
+```Lyrics
+
+```

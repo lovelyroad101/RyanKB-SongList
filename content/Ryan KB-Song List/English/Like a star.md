@@ -8,6 +8,8 @@ tags:
 org_artist:
   - Corinne Bailey Rae
 yt_link: https://music.youtube.com/watch?v=yc8PVUEQ3QE&si=JCGWBL_neJr0KI84
+cssclasses:
+  - two-col
 ---
 > [!info] 
 > -  原唱： <a href="/tags/Corinne_Bailey_Rae.html">Corinne Bailey Rae</a> (原 Key: C) &nbsp; [🎧 原曲聆聽](https://music.youtube.com/watch?v=yc8PVUEQ3QE&si=JCGWBL_neJr0KI84)
@@ -20,14 +22,19 @@ yt_link: https://music.youtube.com/watch?v=yc8PVUEQ3QE&si=JCGWBL_neJr0KI84
 > 
 > - 🥁 RomanticBeat - 22 (BPM: 65)
 
+![[assets/Like a star.png]]
 
-> [!lyrics]
-> ![[assets/Like a star.png]]
->
->
-> - Intr ：
-> - Ver. ：
-> - PrC.：
-> - C.    ：
-> - Brg ：
-> - Otr ：
+```Note
+- Intr ：
+- Ver. ：
+- PrC.：
+- C.    ：
+- Brg ：
+- Otr ：
+```
+
+---
+
+```Lyrics
+
+```

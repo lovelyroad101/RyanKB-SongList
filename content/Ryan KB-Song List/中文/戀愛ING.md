@@ -1,4 +1,13 @@
- OG(C)
+---
+title: 戀愛ING
+cssclasses:
+  - two-col
+tags:
+  - 原Key/C
+  - Style/130/196
+---
+```Note
+OG(C)
 
 Celin-(E)
 [0130/196]
@@ -33,3 +42,10 @@ Celin-(E)
 |4...|3...|2...|5...|
 [out]
 |1...|4...|5...|1...|
+```
+
+---
+
+```Lyrics
+
+```

@@ -11,6 +11,8 @@ tags:
 org_artist:
   - Minnie Riperton
 yt_link: https://music.youtube.com/watch?v=KhaUnHJjS8A&si=TMb0cKE6B2EI5DAx
+cssclasses:
+  - two-col
 ---
 > [!info] 
 > -  原唱： <a href="/tags/Minnie_Riperton.html">Minnie Riperton</a> (原 Key: A) &nbsp; [🎧 原曲聆聽](https://music.youtube.com/watch?v=KhaUnHJjS8A&si=TMb0cKE6B2EI5DAx)
@@ -26,14 +28,19 @@ yt_link: https://music.youtube.com/watch?v=KhaUnHJjS8A&si=TMb0cKE6B2EI5DAx
 > - 🎹 Piano
 > - 🥁 Jazz Bossa - 109 (BPM: 100)
 
+![[assets/Loving you.png]]
 
-> [!lyrics]
-> ![[assets/Loving you.png]]
->
->
-> - Intr ：
-> - Ver. ：
-> - PrC.：
-> - C.    ：
-> - Brg ：
-> - Otr ：
+```Note
+- Intr ：
+- Ver. ：
+- PrC.：
+- C.    ：
+- Brg ：
+- Otr ：
+```
+
+---
+
+```Lyrics
+
+```

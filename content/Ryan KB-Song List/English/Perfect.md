@@ -10,6 +10,8 @@ tags:
 org_artist:
   - Ed Sheeran
 yt_link: https://music.youtube.com/watch?v=ORrFJ63nlcA&si=GRvnRyR_jRdlBfYu
+cssclasses:
+  - two-col
 ---
 > [!info] 
 > -  原唱： <a href="/tags/Ed_Sheeran.html">Ed Sheeran</a> (原 Key: Ab) &nbsp; [🎧 原曲聆聽](https://music.youtube.com/watch?v=ORrFJ63nlcA&si=GRvnRyR_jRdlBfYu)
@@ -27,14 +29,19 @@ yt_link: https://music.youtube.com/watch?v=ORrFJ63nlcA&si=GRvnRyR_jRdlBfYu
 > - Sync Start
 >   V 1/2 [V1] UNMUTE DR BA
 
+![[assets/Perfect.png]]
 
-> [!lyrics]
-> ![[assets/Perfect.png]]
->
->
-> - Intr ：
-> - Ver. ：
-> - PrC.：
-> - C.    ：
-> - Brg ：
-> - Otr ：
+```Note
+- Intr ：
+- Ver. ：
+- PrC.：
+- C.    ：
+- Brg ：
+- Otr ：
+```
+
+---
+
+```Lyrics
+
+```

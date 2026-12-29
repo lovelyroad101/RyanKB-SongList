@@ -11,6 +11,8 @@ tags:
 org_artist:
   - George Benson
 yt_link: https://music.youtube.com/watch?v=f1De87ETXwo&si=YjW4rBH1L6Dp4oEk
+cssclasses:
+  - two-col
 ---
 > [!info] 
 > -  原唱： <a href="/tags/George_Benson.html">George Benson</a> (原 Key: Db) &nbsp; [🎧 原曲聆聽](https://music.youtube.com/watch?v=f1De87ETXwo&si=YjW4rBH1L6Dp4oEk)
@@ -26,14 +28,19 @@ yt_link: https://music.youtube.com/watch?v=f1De87ETXwo&si=YjW4rBH1L6Dp4oEk
 > - 🥁 RomanticBeat - 22 (BPM: 66)
 > - 🥁 Easy Ballad - 15 (BPM: 66)
 
+![[assets/Nothing's gonna change my love.png]]
 
-> [!lyrics]
-> ![[assets/Nothing's gonna change my love.png]]
->
->
-> - Intr ：
-> - Ver. ：
-> - PrC.：
-> - C.    ：
-> - Brg ：
-> - Otr ：
+```Note
+- Intr ：
+- Ver. ：
+- PrC.：
+- C.    ：
+- Brg ：
+- Otr ：
+```
+
+---
+
+```Lyrics
+
+```

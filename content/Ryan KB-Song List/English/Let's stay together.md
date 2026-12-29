@@ -8,6 +8,8 @@ tags:
 org_artist:
   - Al Green
 yt_link: https://music.youtube.com/watch?v=EKOcfZtKvYQ&si=3iMjtruJgK5Jf7oT
+cssclasses:
+  - two-col
 ---
 > [!info] 
 > -  原唱： <a href="/tags/Al_Green.html">Al Green</a> (原 Key: F) &nbsp; [🎧 原曲聆聽](https://music.youtube.com/watch?v=EKOcfZtKvYQ&si=3iMjtruJgK5Jf7oT)
@@ -20,14 +22,19 @@ yt_link: https://music.youtube.com/watch?v=EKOcfZtKvYQ&si=3iMjtruJgK5Jf7oT
 > 
 > - 🥁 Unplugged Pop - 56 (BPM: 100)
 
+![[assets/Let's stay together.png]]
 
-> [!lyrics]
-> ![[assets/Let's stay together.png]]
->
->
-> - Intr ：
-> - Ver. ：
-> - PrC.：
-> - C.    ：
-> - Brg ：
-> - Otr ：
+```Note
+- Intr ：
+- Ver. ：
+- PrC.：
+- C.    ：
+- Brg ：
+- Otr ：
+```
+
+---
+
+```Lyrics
+
+```

@@ -8,6 +8,8 @@ tags:
 org_artist:
   - Wham!
 yt_link: https://music.youtube.com/watch?v=GJvGf_ifiKw&si=5fSmXxxOQR7TvRGm
+cssclasses:
+  - two-col
 ---
 > [!info] 
 > -  原唱： <a href="/tags/Wham!.html">Wham!</a> (原 Key: D) &nbsp; [🎧 原曲聆聽](https://music.youtube.com/watch?v=GJvGf_ifiKw&si=5fSmXxxOQR7TvRGm)
@@ -20,14 +22,19 @@ yt_link: https://music.youtube.com/watch?v=GJvGf_ifiKw&si=5fSmXxxOQR7TvRGm
 > 
 > - 🥁 UK Rock'N - 93 (BPM: 108)
 
+![[assets/Last Christmas.png]]
 
-> [!lyrics]
-> ![[assets/Last Christmas.png]]
->
->
-> - Intr ：
-> - Ver. ：
-> - PrC.：
-> - C.    ：
-> - Brg ：
-> - Otr ：
+```Note
+- Intr ：
+- Ver. ：
+- PrC.：
+- C.    ：
+- Brg ：
+- Otr ：
+```
+
+---
+
+```Lyrics
+
+```

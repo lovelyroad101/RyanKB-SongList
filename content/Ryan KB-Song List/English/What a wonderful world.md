@@ -12,6 +12,8 @@ tags:
 org_artist:
   - Louis Armstrong
 yt_link: https://music.youtube.com/watch?v=fnyMzZiKfkY&si=QXuUFituhliSC9_f
+cssclasses:
+  - two-col
 ---
 > [!info] 
 > -  原唱： <a href="/tags/Louis_Armstrong.html">Louis Armstrong</a> (原 Key: F) &nbsp; [🎧 原曲聆聽](https://music.youtube.com/watch?v=fnyMzZiKfkY&si=QXuUFituhliSC9_f)
@@ -28,13 +30,19 @@ yt_link: https://music.youtube.com/watch?v=fnyMzZiKfkY&si=QXuUFituhliSC9_f
 > - 🥁 RomanticBeat - 22 (BPM: 60)
 > - 🥁 Jazz Bossa - 109 (BPM: 110)
 
-> [!lyrics]
-> ![[assets/What a wonderful world.png]]
->
->
-> - Intr ：
-> - Ver. ：
-> - PrC.：
-> - C.    ：
-> - Brg ：
-> - Otr ：
+![[assets/What a wonderful world.png]]
+
+```Note
+- Intr ：
+- Ver. ：
+- PrC.：
+- C.    ：
+- Brg ：
+- Otr ：
+```
+
+---
+
+```Lyrics
+
+```

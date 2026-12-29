@@ -11,6 +11,8 @@ tags:
 org_artist:
   - Coldplay
 yt_link: https://music.youtube.com/watch?v=9qnqYL0eNNI&si=qBhkgcWJFumImBTX
+cssclasses:
+  - two-col
 ---
 > [!info] 
 > -  原唱： <a href="/tags/Coldplay.html">Coldplay</a> (原 Key: B) &nbsp; [🎧 原曲聆聽](https://music.youtube.com/watch?v=9qnqYL0eNNI&si=qBhkgcWJFumImBTX)
@@ -26,14 +28,19 @@ yt_link: https://music.youtube.com/watch?v=9qnqYL0eNNI&si=qBhkgcWJFumImBTX
 > - 🎹 Piano
 > - 🥁 16BtPopRock1 - 118 (BPM: 85)
 
+![[assets/Yellow.png]]
 
-> [!lyrics]
-> ![[assets/Yellow.png]]
->
->
-> - Intr ：
-> - Ver. ：
-> - PrC.：
-> - C.    ：
-> - Brg ：
-> - Otr ：
+```Note
+- Intr ：
+- Ver. ：
+- PrC.：
+- C.    ：
+- Brg ：
+- Otr ：
+```
+
+---
+
+```Lyrics
+
+```

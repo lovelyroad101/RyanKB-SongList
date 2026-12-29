@@ -8,6 +8,8 @@ tags:
 org_artist:
   - Taylor Swift
 yt_link: https://music.youtube.com/watch?v=sWMk8dwljFU&si=2xJ0noTBfLSoFgZ6
+cssclasses:
+  - two-col
 ---
 > [!info] 
 > -  原唱： <a href="/tags/Taylor_Swift.html">Taylor Swift</a> (原 Key: Ab) &nbsp; [🎧 原曲聆聽](https://music.youtube.com/watch?v=sWMk8dwljFU&si=2xJ0noTBfLSoFgZ6)
@@ -20,14 +22,19 @@ yt_link: https://music.youtube.com/watch?v=sWMk8dwljFU&si=2xJ0noTBfLSoFgZ6
 > 
 > - 🥁 Big Band Med - 74 (BPM: 111)
 
+![[assets/Shake it off.png]]
 
-> [!lyrics]
-> ![[assets/Shake it off.png]]
->
->
-> - Intr ：
-> - Ver. ：
-> - PrC.：
-> - C.    ：
-> - Brg ：
-> - Otr ：
+```Note
+- Intr ：
+- Ver. ：
+- PrC.：
+- C.    ：
+- Brg ：
+- Otr ：
+```
+
+---
+
+```Lyrics
+
+```

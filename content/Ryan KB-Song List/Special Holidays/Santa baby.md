@@ -1,8 +1,19 @@
 ---
+title: Santa baby
 tags:
   - Steph
   - １
 style: "[0080]"
 bpm: "90"
+cssclasses:
+  - two-col
 ---
-<img src="assets/Santa baby.png" style="width: 100%;" ...>
+```Note
+
+```
+
+---
+
+```Lyrics
+
+```

@@ -8,6 +8,8 @@ tags:
 org_artist:
   - Eagles
 yt_link: https://music.youtube.com/watch?v=BciS5krYL80&si=ximEt_de1QN5z1AG
+cssclasses:
+  - two-col
 ---
 > [!info] 
 > -  原唱： <a href="/tags/Eagles.html">Eagles</a> (原 Key: D) &nbsp; [🎧 原曲聆聽](https://music.youtube.com/watch?v=BciS5krYL80&si=ximEt_de1QN5z1AG)
@@ -20,14 +22,19 @@ yt_link: https://music.youtube.com/watch?v=BciS5krYL80&si=ximEt_de1QN5z1AG
 > 
 > - 🥁 Night Ballad - 47 (BPM: 75)
 
+![[assets/Hotel California.png]]
 
-> [!lyrics]
-> ![[assets/Hotel California.png]]
->
->
-> - Intr ：
-> - Ver. ：
-> - PrC.：
-> - C.    ：
-> - Brg ：
-> - Otr ：
+```Note
+- Intr ：
+- Ver. ：
+- PrC.：
+- C.    ：
+- Brg ：
+- Otr ：
+```
+
+---
+
+```Lyrics
+
+```

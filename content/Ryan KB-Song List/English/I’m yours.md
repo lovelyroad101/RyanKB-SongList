@@ -11,6 +11,8 @@ tags:
 org_artist:
   - Jason Mraz
 yt_link: https://music.youtube.com/watch?v=A93OQy81TYs&si=sp6KD-IBfNk1-V5M
+cssclasses:
+  - two-col
 ---
 > [!info] 
 > -  原唱： <a href="/tags/Jason_Mraz.html">Jason Mraz</a> (原 Key: B) &nbsp; [🎧 原曲聆聽](https://music.youtube.com/watch?v=A93OQy81TYs&si=sp6KD-IBfNk1-V5M)
@@ -26,14 +28,19 @@ yt_link: https://music.youtube.com/watch?v=A93OQy81TYs&si=sp6KD-IBfNk1-V5M
 > - 🥁 Lazy Reggae - 227 (BPM: 75)
 > - 🥁 That's Mambo - 201 (BPM: 75)
 
+![[assets/I’m yours.png]]
 
-> [!lyrics]
-> ![[assets/I’m yours.png]]
->
->
-> - Intr ：
-> - Ver. ：
-> - PrC.：
-> - C.    ：
-> - Brg ：
-> - Otr ：
+```Note
+- Intr ：
+- Ver. ：
+- PrC.：
+- C.    ：
+- Brg ：
+- Otr ：
+```
+
+---
+
+```Lyrics
+
+```

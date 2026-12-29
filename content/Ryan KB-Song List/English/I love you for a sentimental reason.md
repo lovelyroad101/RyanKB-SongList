@@ -8,6 +8,8 @@ tags:
 org_artist:
   - Nat King Cole
 yt_link: https://music.youtube.com/watch?v=NM7FjLzaKbE&si=MagtJETOB5-e8wnv
+cssclasses:
+  - two-col
 ---
 > [!info] 
 > -  原唱： <a href="/tags/Nat_King_Cole.html">Nat King Cole</a> (原 Key: Db) &nbsp; [🎧 原曲聆聽](https://music.youtube.com/watch?v=NM7FjLzaKbE&si=MagtJETOB5-e8wnv)
@@ -20,14 +22,19 @@ yt_link: https://music.youtube.com/watch?v=NM7FjLzaKbE&si=MagtJETOB5-e8wnv
 > 
 > - 🥁 Breezy Swing - 79 (BPM: 72)
 
+![[assets/I love you for a sentimental reason.png]]
 
-> [!lyrics]
-> ![[assets/I love you for a sentimental reason.png]]
->
->
-> - Intr ：
-> - Ver. ：
-> - PrC.：
-> - C.    ：
-> - Brg ：
-> - Otr ：
+```Note
+- Intr ：
+- Ver. ：
+- PrC.：
+- C.    ：
+- Brg ：
+- Otr ：
+```
+
+---
+
+```Lyrics
+
+```

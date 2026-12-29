@@ -11,6 +11,8 @@ tags:
 org_artist:
   - Andy Williams
 yt_link: https://music.youtube.com/watch?v=ef2om5-E5vI&si=ofwSBBs0eIpNMaOX
+cssclasses:
+  - two-col
 ---
 > [!info] 
 > -  原唱： <a href="/tags/Andy_Williams.html">Andy Williams</a> (原 Key: Db) &nbsp; [🎧 原曲聆聽](https://music.youtube.com/watch?v=ef2om5-E5vI&si=ofwSBBs0eIpNMaOX)
@@ -26,13 +28,19 @@ yt_link: https://music.youtube.com/watch?v=ef2om5-E5vI&si=ofwSBBs0eIpNMaOX
 > 
 > - 🎹 Piano
 
-> [!lyrics]
-> ![[assets/Moon river.png]]
->
->
-> - Intr ：
-> - Ver. ：
-> - PrC.：
-> - C.    ：
-> - Brg ：
-> - Otr ：
+![[assets/Moon river.png]]
+
+```Note
+- Intr ：
+- Ver. ：
+- PrC.：
+- C.    ：
+- Brg ：
+- Otr ：
+```
+
+---
+
+```Lyrics
+
+```

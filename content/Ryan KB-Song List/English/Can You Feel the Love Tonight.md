@@ -9,6 +9,8 @@ tags:
 org_artist:
   - Elton John
 yt_link: https://music.youtube.com/watch?v=whM1ce_NnUg&si=niMw_POIaBzhxqR1
+cssclasses:
+  - two-col
 ---
 > [!info] 
 > -  原唱： <a href="/tags/Elton_John.html">Elton John</a> (原 Key: Bb) &nbsp; [🎧 原曲聆聽](https://music.youtube.com/watch?v=whM1ce_NnUg&si=niMw_POIaBzhxqR1)
@@ -22,17 +24,22 @@ yt_link: https://music.youtube.com/watch?v=whM1ce_NnUg&si=niMw_POIaBzhxqR1
 > 
 > - 🎹 Piano
 
+![[assets/Can You Feel the Love Tonight.png]]
 
-> [!lyrics]
-> ![[assets/Can You Feel the Love Tonight.png]]
->
-> 3    2 5 4      4  3  1  5  6       5 1  5  3 2    3   5
->
->[in]
->[V]
->[C]
->[mid]
->[V]
->[C]
->[turn]
->
+```Note
+3    2 5 4      4  3  1  5  6       5 1  5  3 2    3   5
+
+[in]
+[V]
+[C]
+[mid]
+[V]
+[C]
+[turn]
+```
+
+---
+
+```Lyrics
+
+```

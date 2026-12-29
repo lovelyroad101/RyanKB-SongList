@@ -8,6 +8,8 @@ tags:
 org_artist:
   - Bob Marley
 yt_link: https://music.youtube.com/watch?v=co2FK0WbXX0&si=JL3qY-1PUgdbCMNr
+cssclasses:
+  - two-col
 ---
 > [!info] 
 > -  原唱： <a href="/tags/Bob_Marley.html">Bob Marley</a> (原 Key: A) &nbsp; [🎧 原曲聆聽](https://music.youtube.com/watch?v=co2FK0WbXX0&si=JL3qY-1PUgdbCMNr)
@@ -20,14 +22,20 @@ yt_link: https://music.youtube.com/watch?v=co2FK0WbXX0&si=JL3qY-1PUgdbCMNr
 > 
 > - 🥁 Love Reggae - 228 (BPM: 120)
 
+![[assets/Is this love.png]]
 
-> [!lyrics]
-> ![[assets/Is this love.png]]
->
->6356.16356
-> - Intr ：
-> - Ver. ：
-> - PrC.：
-> - C.    ：
-> - Brg ：
-> - Otr ：
+```Note
+6356.16356
+- Intr ：
+- Ver. ：
+- PrC.：
+- C.    ：
+- Brg ：
+- Otr ：
+```
+
+---
+
+```Lyrics
+
+```

@@ -12,6 +12,8 @@ tags:
 org_artist:
   - Roberta Flack
 yt_link: https://music.youtube.com/watch?v=S_JeuGdXl5o&si=zoNhfU51ZM5PI-1N
+cssclasses:
+  - two-col
 ---
 > [!info] 
 > -  原唱： <a href="/tags/Roberta_Flack.html">Roberta Flack</a> (原 Key: Eb) &nbsp; [🎧 原曲聆聽](https://music.youtube.com/watch?v=S_JeuGdXl5o&si=zoNhfU51ZM5PI-1N)
@@ -27,14 +29,19 @@ yt_link: https://music.youtube.com/watch?v=S_JeuGdXl5o&si=zoNhfU51ZM5PI-1N
 > - 🥁 CibizBoogalo - 48 (BPM: 85)
 > - 🥁 Funky Jazz 1 - 67 (BPM: 85)
 
+![[assets/Feel like making love.png]]
 
-> [!lyrics]
-> ![[assets/Feel like making love.png]]
->
->
-> - Intr ：
-> - Ver. ：
-> - PrC.：
-> - C.    ：
-> - Brg ：
-> - Otr ：
+```Note
+- Intr ：
+- Ver. ：
+- PrC.：
+- C.    ：
+- Brg ：
+- Otr ：
+```
+
+---
+
+```Lyrics
+
+```

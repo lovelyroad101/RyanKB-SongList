@@ -1,4 +1,5 @@
 ---
+title: All I want for X’mas
 tags:
   - Steph
   - ５
@@ -7,8 +8,15 @@ tags:
 style:
   - "[0064]"
 bpm: "150"
+cssclasses:
+  - two-col
+---
+```Note
+
+```
+
 ---
 
-<img src="assets/All I want for X’mas.png" style="width: 100%;" ...>
+```Lyrics
 
-
+```

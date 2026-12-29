@@ -9,6 +9,8 @@ tags:
 org_artist:
   - Ed Sheeran
 yt_link: https://music.youtube.com/watch?v=fdz_cabS9BU&si=JDkwjPH3jatbmy4B
+cssclasses:
+  - two-col
 ---
 > [!info] 
 > -  原唱： <a href="/tags/Ed_Sheeran.html">Ed Sheeran</a> (原 Key: D) &nbsp; [🎧 原曲聆聽](https://music.youtube.com/watch?v=fdz_cabS9BU&si=JDkwjPH3jatbmy4B)
@@ -23,14 +25,19 @@ yt_link: https://music.youtube.com/watch?v=fdz_cabS9BU&si=JDkwjPH3jatbmy4B
 > 
 > - 🥁 UnpluggedBld - 53 (BPM: 80)
 
+![[assets/Thinking out loud.png]]
 
-> [!lyrics]
-> ![[assets/Thinking out loud.png]]
->
->
-> - Intr ：
-> - Ver. ：
-> - PrC.：
-> - C.    ：
-> - Brg ：
-> - Otr ：
+```Note
+- Intr ：
+- Ver. ：
+- PrC.：
+- C.    ：
+- Brg ：
+- Otr ：
+```
+
+---
+
+```Lyrics
+
+```

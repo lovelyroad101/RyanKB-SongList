@@ -7,6 +7,8 @@ tags:
 org_artist:
   - Elvis Presley
 yt_link: https://music.youtube.com/watch?v=i0aSp7C_EyU&si=Kx279ty0vUfso5gs
+cssclasses:
+  - two-col
 ---
 > [!info] 
 > -  原唱： <a href="/tags/Elvis_Presley.html">Elvis Presley</a> (原 Key: D) &nbsp; [🎧 原曲聆聽](https://music.youtube.com/watch?v=i0aSp7C_EyU&si=Kx279ty0vUfso5gs)
@@ -19,14 +21,19 @@ yt_link: https://music.youtube.com/watch?v=i0aSp7C_EyU&si=Kx279ty0vUfso5gs
 > 
 > - 🎹 Piano
 
+![[assets/Love Me Tender.png]]
 
-> [!lyrics]
-> ![[assets/Love Me Tender.png]]
->
->
-> - Intr ：
-> - Ver. ：
-> - PrC.：
-> - C.    ：
-> - Brg ：
-> - Otr ：
+```Note
+- Intr ：
+- Ver. ：
+- PrC.：
+- C.    ：
+- Brg ：
+- Otr ：
+```
+
+---
+
+```Lyrics
+
+```

@@ -8,6 +8,8 @@ tags:
 org_artist:
   - Bruno Major
 yt_link: https://music.youtube.com/watch?v=Nv3bQao8l3I&si=ONQ88vUNA6n5Os2S
+cssclasses:
+  - two-col
 ---
 > [!info] 
 > -  原唱： <a href="/tags/Bruno_Major.html">Bruno Major</a> (原 Key: D) &nbsp; [🎧 原曲聆聽](https://music.youtube.com/watch?v=Nv3bQao8l3I&si=ONQ88vUNA6n5Os2S)
@@ -20,14 +22,19 @@ yt_link: https://music.youtube.com/watch?v=Nv3bQao8l3I&si=ONQ88vUNA6n5Os2S
 > 
 > - 🎹 Piano
 
+![[assets/Nothing.png]]
 
-> [!lyrics]
-> ![[assets/Nothing.png]]
->
->
-> - Intr ：
-> - Ver. ：
-> - PrC.：
-> - C.    ：
-> - Brg ：
-> - Otr ：
+```Note
+- Intr ：
+- Ver. ：
+- PrC.：
+- C.    ：
+- Brg ：
+- Otr ：
+```
+
+---
+
+```Lyrics
+
+```

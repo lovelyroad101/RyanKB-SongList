@@ -7,6 +7,8 @@ tags:
 org_artist:
   - Nat King Cole
 yt_link: https://music.youtube.com/watch?v=bZOnNIVZLY0&si=6alookY_u5zjPNdu
+cssclasses:
+  - two-col
 ---
 > [!info] 
 > -  原唱： <a href="/tags/Nat_King_Cole.html">Nat King Cole</a> (原 Key: F) &nbsp; [🎧 原曲聆聽](https://music.youtube.com/watch?v=bZOnNIVZLY0&si=6alookY_u5zjPNdu)
@@ -19,23 +21,28 @@ yt_link: https://music.youtube.com/watch?v=bZOnNIVZLY0&si=6alookY_u5zjPNdu
 > 
 > - 🥁 Bachata - 202 (BPM: 100)
 
+![[assets/Quizas quizás.png]]
 
-> [!lyrics]
-> ![[assets/Quizas quizás.png]]
->
-> 6…2.3M.
-> 6…2.3M.
-> 6…6.3M.
-> 6….
-> (A)
-> 3M…3M…
-> 6M…6M…
-> 3M…3M…
-> 6M…6M…
-> - Intr ：
-> - Ver. ：
-> - PrC.：
-> - C.    ：
-> - Brg ：
-> - Otr ：
->   
+```Note
+6…2.3M.
+6…2.3M.
+6…6.3M.
+6….
+(A)
+3M…3M…
+6M…6M…
+3M…3M…
+6M…6M…
+- Intr ：
+- Ver. ：
+- PrC.：
+- C.    ：
+- Brg ：
+- Otr ：
+```
+
+---
+
+```Lyrics
+
+```

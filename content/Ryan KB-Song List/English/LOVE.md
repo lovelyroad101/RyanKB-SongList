@@ -10,6 +10,8 @@ tags:
 org_artist:
   - Nat King Cole
 yt_link: https://music.youtube.com/watch?v=gZYtes1RO_w&si=75Cc3kIB2SKGD7_U
+cssclasses:
+  - two-col
 ---
 > [!info] 
 > -  原唱： <a href="/tags/Nat_King_Cole.html">Nat King Cole</a> (原 Key: G) &nbsp; [🎧 原曲聆聽](https://music.youtube.com/watch?v=gZYtes1RO_w&si=75Cc3kIB2SKGD7_U)
@@ -24,14 +26,19 @@ yt_link: https://music.youtube.com/watch?v=gZYtes1RO_w&si=75Cc3kIB2SKGD7_U
 > 
 > - 🥁 Pop Swing - 80 (BPM: 115)
 
+![[assets/LOVE.png]]
 
-> [!lyrics]
-> ![[assets/LOVE.png]]
->
->
-> - Intr ：
-> - Ver. ：
-> - PrC.：
-> - C.    ：
-> - Brg ：
-> - Otr ：
+```Note
+- Intr ：
+- Ver. ：
+- PrC.：
+- C.    ：
+- Brg ：
+- Otr ：
+```
+
+---
+
+```Lyrics
+
+```

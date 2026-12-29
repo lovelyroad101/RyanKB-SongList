@@ -8,6 +8,8 @@ tags:
 org_artist:
   - The Carpenters
 yt_link: https://music.youtube.com/watch?v=vupwAFMXLkA&si=B3ztWIelwNR5Zo4B
+cssclasses:
+  - two-col
 ---
 > [!info] 
 > -  原唱： <a href="/tags/The_Carpenters.html">The Carpenters</a> (原 Key: Bb) &nbsp; [🎧 原曲聆聽](https://music.youtube.com/watch?v=vupwAFMXLkA&si=B3ztWIelwNR5Zo4B)
@@ -20,14 +22,19 @@ yt_link: https://music.youtube.com/watch?v=vupwAFMXLkA&si=B3ztWIelwNR5Zo4B
 > 
 > - 🥁 Gold Foxtrot - 285 (BPM: 184)
 
+![[assets/Top of The World.png]]
 
-> [!lyrics]
-> ![[assets/Top of The World.png]]
->
->
-> - Intr ：
-> - Ver. ：
-> - PrC.：
-> - C.    ：
-> - Brg ：
-> - Otr ：
+```Note
+- Intr ：
+- Ver. ：
+- PrC.：
+- C.    ：
+- Brg ：
+- Otr ：
+```
+
+---
+
+```Lyrics
+
+```

@@ -10,6 +10,8 @@ tags:
 org_artist:
   - Tones and I
 yt_link: https://music.youtube.com/watch?v=Hx4nWW9z0ig&si=vJb1ex9UOrYIcP3W
+cssclasses:
+  - two-col
 ---
 > [!info] 
 > -  原唱： <a href="/tags/Tones_and_I.html">Tones and I</a> (原 Key: A) &nbsp; [🎧 原曲聆聽](https://music.youtube.com/watch?v=Hx4nWW9z0ig&si=vJb1ex9UOrYIcP3W)
@@ -24,14 +26,19 @@ yt_link: https://music.youtube.com/watch?v=Hx4nWW9z0ig&si=vJb1ex9UOrYIcP3W
 > 
 > - 🥁 Due Beat - 48 (BPM: 100)
 
+![[assets/Dance monkey.png]]
 
-> [!lyrics]
-> ![[assets/Dance monkey.png]]
->
->
-> - Intr ：
-> - Ver. ：
-> - PrC.：
-> - C.    ：
-> - Brg ：
-> - Otr ：
+```Note
+- Intr ：
+- Ver. ：
+- PrC.：
+- C.    ：
+- Brg ：
+- Otr ：
+```
+
+---
+
+```Lyrics
+
+```

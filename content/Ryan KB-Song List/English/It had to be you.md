@@ -8,6 +8,8 @@ tags:
 org_artist:
   - Ray Charles
 yt_link: https://music.youtube.com/watch?v=TOLbRYs39Us&si=guvsQM8S2gh3_BLV
+cssclasses:
+  - two-col
 ---
 > [!info] 
 > -  原唱： <a href="/tags/Ray_Charles.html">Ray Charles</a> (原 Key: Ab) &nbsp; [🎧 原曲聆聽](https://music.youtube.com/watch?v=TOLbRYs39Us&si=guvsQM8S2gh3_BLV)
@@ -20,14 +22,19 @@ yt_link: https://music.youtube.com/watch?v=TOLbRYs39Us&si=guvsQM8S2gh3_BLV
 > 
 > - 🥁 JzGuitarSwng - 71 (BPM: 67)
 
+![[assets/It had to be you.png]]
 
-> [!lyrics]
-> ![[assets/It had to be you.png]]
->
->
-> - Intr ：
-> - Ver. ：
-> - PrC.：
-> - C.    ：
-> - Brg ：
-> - Otr ：
+```Note
+- Intr ：
+- Ver. ：
+- PrC.：
+- C.    ：
+- Brg ：
+- Otr ：
+```
+
+---
+
+```Lyrics
+
+```

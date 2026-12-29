@@ -9,6 +9,8 @@ tags:
 org_artist:
   - ABBA
 yt_link: https://music.youtube.com/watch?v=YkLLcIKhJ64&si=qTySHmkxwfmr6xwF
+cssclasses:
+  - two-col
 ---
 > [!info] 
 > -  原唱： <a href="/tags/ABBA.html">ABBA</a> (原 Key: A) &nbsp; [🎧 原曲聆聽](https://music.youtube.com/watch?v=YkLLcIKhJ64&si=qTySHmkxwfmr6xwF)
@@ -22,14 +24,19 @@ yt_link: https://music.youtube.com/watch?v=YkLLcIKhJ64&si=qTySHmkxwfmr6xwF
 > 
 > - 🥁 Gold Disco - 158 (BPM: 100)
 
+![[assets/Dancing Queen.png]]
 
-> [!lyrics]
-> ![[assets/Dancing Queen.png]]
->
->
-> - Intr ：
-> - Ver. ：
-> - PrC.：
-> - C.    ：
-> - Brg ：
-> - Otr ：
+```Note
+- Intr ：
+- Ver. ：
+- PrC.：
+- C.    ：
+- Brg ：
+- Otr ：
+```
+
+---
+
+```Lyrics
+
+```

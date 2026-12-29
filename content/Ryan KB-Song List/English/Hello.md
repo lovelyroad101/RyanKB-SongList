@@ -8,6 +8,8 @@ tags:
 org_artist:
   - Adele
 yt_link: https://music.youtube.com/watch?v=Ei8UnOPJX7w&si=tC0SdVcELZaj2Q5m
+cssclasses:
+  - two-col
 ---
 > [!info] 
 > -  原唱： <a href="/tags/Adele.html">Adele</a> (原 Key: Ab) &nbsp; [🎧 原曲聆聽](https://music.youtube.com/watch?v=Ei8UnOPJX7w&si=tC0SdVcELZaj2Q5m)
@@ -20,14 +22,20 @@ yt_link: https://music.youtube.com/watch?v=Ei8UnOPJX7w&si=tC0SdVcELZaj2Q5m
 > 
 > - 🎹 Piano
 
+![[assets/Hello.png]]
 
-> [!lyrics]
-> ![[assets/Hello.png]]
->
->6…1….5….4….
-> - Intr ：
-> - Ver. ：
-> - PrC.：
-> - C.    ：
-> - Brg ：
-> - Otr ：
+```Note
+6…1….5….4….
+- Intr ：
+- Ver. ：
+- PrC.：
+- C.    ：
+- Brg ：
+- Otr ：
+```
+
+---
+
+```Lyrics
+
+```

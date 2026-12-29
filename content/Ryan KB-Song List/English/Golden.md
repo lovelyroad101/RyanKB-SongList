@@ -8,6 +8,8 @@ tags:
 org_artist:
   - HUNTR/X
 yt_link: https://music.youtube.com/watch?v=9_bTl2vvYQg&si=5IfL8F5aKMWmP2uW
+cssclasses:
+  - two-col
 ---
 > [!info] 
 > -  原唱： <a href="/tags/HUNTR/X.html">HUNTR/X</a> (原 Key: G) &nbsp; [🎧 原曲聆聽](https://music.youtube.com/watch?v=9_bTl2vvYQg&si=5IfL8F5aKMWmP2uW)
@@ -21,15 +23,21 @@ yt_link: https://music.youtube.com/watch?v=9_bTl2vvYQg&si=5IfL8F5aKMWmP2uW
 > - 🥁 CrosovrDance - 141 (BPM: 120)
 > - 🥁 Baby Beat - 173 (BPM: 120)
 
+![[assets/Golden.png]]
 
-> [!lyrics]
-> ![[assets/Golden.png]]
->
->141 Mute ACC 1
->
-> - Intr ：Piano
-> - Ver. ：[1-2]
-> - PrC.：[1]
-> - C.    ：[4]
-> - Brg ：[1]
-> - Otr ：
+```Note
+141 Mute ACC 1
+
+- Intr ：Piano
+- Ver. ：[1-2]
+- PrC.：[1]
+- C.    ：[4]
+- Brg ：[1]
+- Otr ：
+```
+
+---
+
+```Lyrics
+
+```

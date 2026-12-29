@@ -10,6 +10,8 @@ tags:
 org_artist:
   - Ed Sheeran
 yt_link: https://music.youtube.com/watch?v=xTvyyoF_LZY&si=Ei-L8IObYzUp9Nxu
+cssclasses:
+  - two-col
 ---
 > [!info] 
 > -  原唱： <a href="/tags/Ed_Sheeran.html">Ed Sheeran</a> (原 Key: E) &nbsp; [🎧 原曲聆聽](https://music.youtube.com/watch?v=xTvyyoF_LZY&si=Ei-L8IObYzUp9Nxu)
@@ -25,14 +27,19 @@ yt_link: https://music.youtube.com/watch?v=xTvyyoF_LZY&si=Ei-L8IObYzUp9Nxu
 > - 🥁 That's Mambo - 201 (BPM: 88)
 > - 151. 88
 
+![[assets/Shape of you.png]]
 
-> [!lyrics]
-> ![[assets/Shape of you.png]]
->
->
-> - Intr ：
-> - Ver. ：
-> - PrC.：
-> - C.    ：
-> - Brg ：
-> - Otr ：
+```Note
+- Intr ：
+- Ver. ：
+- PrC.：
+- C.    ：
+- Brg ：
+- Otr ：
+```
+
+---
+
+```Lyrics
+
+```

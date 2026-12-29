@@ -8,6 +8,8 @@ tags:
 org_artist:
   - John Denver
 yt_link: https://music.youtube.com/watch?v=o97gto7kaaQ&si=QDv17lOPi3jD6Sbu
+cssclasses:
+  - two-col
 ---
 > [!info] 
 > -  原唱： <a href="/tags/John_Denver.html">John Denver</a> (原 Key: A) &nbsp; [🎧 原曲聆聽](https://music.youtube.com/watch?v=o97gto7kaaQ&si=QDv17lOPi3jD6Sbu)
@@ -20,14 +22,19 @@ yt_link: https://music.youtube.com/watch?v=o97gto7kaaQ&si=QDv17lOPi3jD6Sbu
 > 
 > - 🥁 CountryFlyer - 237 (BPM: 80)
 
+![[assets/Country Roads.png]]
 
-> [!lyrics]
-> ![[assets/Country Roads.png]]
->
->
-> - Intr ：
-> - Ver. ：
-> - PrC.：
-> - C.    ：
-> - Brg ：
-> - Otr ：
+```Note
+- Intr ：
+- Ver. ：
+- PrC.：
+- C.    ：
+- Brg ：
+- Otr ：
+```
+
+---
+
+```Lyrics
+
+```

@@ -8,6 +8,8 @@ tags:
 org_artist:
   - Bobby McFerrin
 yt_link: https://music.youtube.com/watch?v=qTuntvl6oLQ&si=U0hsis3TEwfGs00K
+cssclasses:
+  - two-col
 ---
 > [!info] 
 > -  原唱： <a href="/tags/Bobby_McFerrin.html">Bobby McFerrin</a> (原 Key: B) &nbsp; [🎧 原曲聆聽](https://music.youtube.com/watch?v=qTuntvl6oLQ&si=U0hsis3TEwfGs00K)
@@ -20,14 +22,19 @@ yt_link: https://music.youtube.com/watch?v=qTuntvl6oLQ&si=U0hsis3TEwfGs00K
 > 
 > - 🥁 Fox Band - 244 (BPM: 130)
 
+![[assets/Don't worry be happy.png]]
 
-> [!lyrics]
-> ![[assets/Don't worry be happy.png]]
->
->
-> - Intr ：
-> - Ver. ：
-> - PrC.：
-> - C.    ：
-> - Brg ：
-> - Otr ：
+```Note
+- Intr ：
+- Ver. ：
+- PrC.：
+- C.    ：
+- Brg ：
+- Otr ：
+```
+
+---
+
+```Lyrics
+
+```

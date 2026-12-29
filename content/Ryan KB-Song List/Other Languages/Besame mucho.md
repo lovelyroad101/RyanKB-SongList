@@ -9,6 +9,8 @@ tags:
 org_artist:
   - Cesaria Evora
 yt_link: https://music.youtube.com/watch?v=LLsg_Lk819s&si=haIlw_2Epkq0owiw
+cssclasses:
+  - two-col
 ---
 > [!info] 
 > -  原唱： <a href="/tags/Cesaria_Evora.html">Cesaria Evora</a> (原 Key: G) &nbsp; [🎧 原曲聆聽](https://music.youtube.com/watch?v=LLsg_Lk819s&si=haIlw_2Epkq0owiw)
@@ -22,14 +24,19 @@ yt_link: https://music.youtube.com/watch?v=LLsg_Lk819s&si=haIlw_2Epkq0owiw
 > 
 > - 🥁 New Bossa - 104 (BPM: 95)
 
+![[assets/Besame mucho.png]]
 
-> [!lyrics]
-> ![[assets/Besame mucho.png]]
->
->
-> - Intr ：
-> - Ver. ：
-> - PrC.：
-> - C.    ：
-> - Brg ：
-> - Otr ：
+```Note
+- Intr ：
+- Ver. ：
+- PrC.：
+- C.    ：
+- Brg ：
+- Otr ：
+```
+
+---
+
+```Lyrics
+
+```

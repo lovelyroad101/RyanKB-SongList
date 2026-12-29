@@ -21,8 +21,12 @@ yt_link:
 > - 🥁 Style - 0109/120
 >   -Piano
 
+```Note
 [Lyrics]
+```
 
 ---
 
+```Lyrics
 ![[assets/Screenshot_2026_1224_142821.png]]
+```

@@ -8,6 +8,8 @@ tags:
 org_artist:
   - Fugees
 yt_link: https://music.youtube.com/watch?v=IXl0nMLIUsU&si=qgEOZWhazv_QHRJy
+cssclasses:
+  - two-col
 ---
 > [!info] 
 > -  原唱： <a href="/tags/Fugees.html">Fugees</a> (原 Key: G) &nbsp; [🎧 原曲聆聽](https://music.youtube.com/watch?v=IXl0nMLIUsU&si=qgEOZWhazv_QHRJy)
@@ -20,14 +22,19 @@ yt_link: https://music.youtube.com/watch?v=IXl0nMLIUsU&si=qgEOZWhazv_QHRJy
 > 
 > - 🥁 Now Hip Hop - 178 (BPM: 95)
 
+![[assets/Killing me softly.png]]
 
-> [!lyrics]
-> ![[assets/Killing me softly.png]]
->
->
-> - Intr ：
-> - Ver. ：
-> - PrC.：
-> - C.    ：
-> - Brg ：
-> - Otr ：
+```Note
+- Intr ：
+- Ver. ：
+- PrC.：
+- C.    ：
+- Brg ：
+- Otr ：
+```
+
+---
+
+```Lyrics
+
+```

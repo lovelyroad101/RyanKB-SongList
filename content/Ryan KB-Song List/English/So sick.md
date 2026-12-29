@@ -8,6 +8,8 @@ tags:
 org_artist:
   - NE-YO
 yt_link: https://music.youtube.com/watch?v=CR4VBJWtVck&si=qCQoLQnP4g23j2nr
+cssclasses:
+  - two-col
 ---
 > [!info] 
 > -  原唱： <a href="/tags/NE-YO.html">NE-YO</a> (原 Key: Gb) &nbsp; [🎧 原曲聆聽](https://music.youtube.com/watch?v=CR4VBJWtVck&si=qCQoLQnP4g23j2nr)
@@ -20,14 +22,19 @@ yt_link: https://music.youtube.com/watch?v=CR4VBJWtVck&si=qCQoLQnP4g23j2nr
 > 
 > - 🎹 Piano
 
+![[assets/So sick.png]]
 
-> [!lyrics]
-> ![[assets/So sick.png]]
->
->
-> - Intr ：
-> - Ver. ：
-> - PrC.：
-> - C.    ：
-> - Brg ：
-> - Otr ：
+```Note
+- Intr ：
+- Ver. ：
+- PrC.：
+- C.    ：
+- Brg ：
+- Otr ：
+```
+
+---
+
+```Lyrics
+
+```

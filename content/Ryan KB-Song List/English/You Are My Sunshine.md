@@ -8,6 +8,8 @@ tags:
 org_artist:
   - Jimmie Davis
 yt_link: https://music.youtube.com/watch?v=z1NfVi6SM3Q&si=b8gOs06Emrau3PpH
+cssclasses:
+  - two-col
 ---
 > [!info] 
 > -  原唱： <a href="/tags/Jimmie_Davis.html">Jimmie Davis</a> (原 Key: F) &nbsp; [🎧 原曲聆聽](https://music.youtube.com/watch?v=z1NfVi6SM3Q&si=b8gOs06Emrau3PpH)
@@ -21,14 +23,19 @@ yt_link: https://music.youtube.com/watch?v=z1NfVi6SM3Q&si=b8gOs06Emrau3PpH
 > - 🥁 Country Fox - 255 (BPM: 130)
 > - 🥁 Sunshine Pop - 32 (BPM: 130)
 
+![[assets/You Are My Sunshine.png]]
 
-> [!lyrics]
-> ![[assets/You Are My Sunshine.png]]
->
->
-> - Intr ：
-> - Ver. ：
-> - PrC.：
-> - C.    ：
-> - Brg ：
-> - Otr ：
+```Note
+- Intr ：
+- Ver. ：
+- PrC.：
+- C.    ：
+- Brg ：
+- Otr ：
+```
+
+---
+
+```Lyrics
+
+```

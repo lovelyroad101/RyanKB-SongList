@@ -11,6 +11,8 @@ tags:
 org_artist:
   - Norah Jones
 yt_link: https://music.youtube.com/watch?v=GtOcxj3NDBI&si=TfZ9AEhwM42IMYKY
+cssclasses:
+  - two-col
 ---
 > [!info] 
 > -  原唱： <a href="/tags/Norah_Jones.html">Norah Jones</a> (原 Key: Bb) &nbsp; [🎧 原曲聆聽](https://music.youtube.com/watch?v=GtOcxj3NDBI&si=TfZ9AEhwM42IMYKY)
@@ -26,13 +28,19 @@ yt_link: https://music.youtube.com/watch?v=GtOcxj3NDBI&si=TfZ9AEhwM42IMYKY
 > 
 > - 🥁 Acoustic Pop - 55 (BPM: 90)
 
-> [!lyrics]
-> ![[assets/Don't know why.png]]
->
->
-> - Intr ：
-> - Ver. ：
-> - PrC.：
-> - C.    ：
-> - Brg ：
-> - Otr ：
+![[assets/Don't know why.png]]
+
+```Note
+- Intr ：
+- Ver. ：
+- PrC.：
+- C.    ：
+- Brg ：
+- Otr ：
+```
+
+---
+
+```Lyrics
+
+```

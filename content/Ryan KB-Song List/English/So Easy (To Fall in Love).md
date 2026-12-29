@@ -6,7 +6,10 @@ tags:
   - Style/100/69/
 org_artist:
 yt_link:
+cssclasses:
+  - two-col
 ---
+```Note
 Eb 100/69
 
 5 3 1 6
@@ -47,3 +50,10 @@ C.
 
 5 3 1 6
 671234 5 3 7 5 [End]
+```
+
+---
+
+```Lyrics
+
+```

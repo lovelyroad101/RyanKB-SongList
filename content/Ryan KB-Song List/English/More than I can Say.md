@@ -7,6 +7,8 @@ tags:
 org_artist:
   - Leo Sayer
 yt_link: https://music.youtube.com/watch?v=oLIWxpvTjLY
+cssclasses:
+  - two-col
 ---
 > [!info] 
 > -  原唱： <a href="/tags/Leo_Sayer.html">Leo Sayer</a> (原 Key: Bb) &nbsp; [🎧 原曲聆聽](https://music.youtube.com/watch?v=oLIWxpvTjLY)
@@ -19,7 +21,7 @@ yt_link: https://music.youtube.com/watch?v=oLIWxpvTjLY
 > 
 > - 🥁 Gold MedBeat - 31 (BPM: 97)
 
-
+```Note
 In
 1...1...6...6... 1...1...6...6...
 .
@@ -39,3 +41,10 @@ Solo
 
 6.......1....... 6.......1.......
 6.......1....... 6.......1.......
+```
+
+---
+
+```Lyrics
+
+```

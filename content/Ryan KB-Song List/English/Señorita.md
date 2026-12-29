@@ -11,6 +11,8 @@ org_artist:
   - Shawn Mendes
   - Camilo Cabello
 yt_link: https://music.youtube.com/watch?v=VKC_hzJ3jzg&si=lONy6UbREF3aV7BV
+cssclasses:
+  - two-col
 ---
 > [!info] 
 > -  原唱： <a href="/tags/Shawn_Mendes.html">Shawn Mendes</a> & <a href="/tags/Camilo_Cabello.html">Camilo Cabello</a> #合唱 (原 Key: C) &nbsp; [🎧 原曲聆聽](https://music.youtube.com/watch?v=VKC_hzJ3jzg&si=lONy6UbREF3aV7BV)
@@ -24,14 +26,19 @@ yt_link: https://music.youtube.com/watch?v=VKC_hzJ3jzg&si=lONy6UbREF3aV7BV
 > 
 > - 🥁 Latin Pop - 220 (BPM: 60)
 
+![[assets/Señorita.png]]
 
-> [!lyrics]
-> ![[assets/Señorita.png]]
->
->
-> - Intr ：
-> - Ver. ：
-> - PrC.：
-> - C.    ：
-> - Brg ：
-> - Otr ：
+```Note
+- Intr ：
+- Ver. ：
+- PrC.：
+- C.    ：
+- Brg ：
+- Otr ：
+```
+
+---
+
+```Lyrics
+
+```

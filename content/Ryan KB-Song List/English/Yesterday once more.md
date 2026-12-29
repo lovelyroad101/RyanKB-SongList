@@ -9,6 +9,8 @@ tags:
 org_artist:
   - The Carpenters
 yt_link: https://music.youtube.com/watch?v=wawbhXQX2TQ&si=f1-KgrplYYEsM0Jm
+cssclasses:
+  - two-col
 ---
 > [!info] 
 > -  原唱： <a href="/tags/The_Carpenters.html">The Carpenters</a> (原 Key: E) &nbsp; [🎧 原曲聆聽](https://music.youtube.com/watch?v=wawbhXQX2TQ&si=f1-KgrplYYEsM0Jm)
@@ -22,14 +24,19 @@ yt_link: https://music.youtube.com/watch?v=wawbhXQX2TQ&si=f1-KgrplYYEsM0Jm
 > 
 > - 🥁 Acoustic Bld - 50 (BPM: 85)
 
+![[assets/Yesterday once more.png]]
 
-> [!lyrics]
-> ![[assets/Yesterday once more.png]]
->
->
-> - Intr ：
-> - Ver. ：
-> - PrC.：
-> - C.    ：
-> - Brg ：
-> - Otr ：
+```Note
+- Intr ：
+- Ver. ：
+- PrC.：
+- C.    ：
+- Brg ：
+- Otr ：
+```
+
+---
+
+```Lyrics
+
+```

@@ -8,6 +8,8 @@ tags:
 org_artist:
   - Billie Eilish
 yt_link: https://music.youtube.com/watch?v=WKZO-CWeOVA&si=4CybVKUCbz53GafQ
+cssclasses:
+  - two-col
 ---
 > [!info] 
 > -  原唱： <a href="/tags/Billie_Eilish.html">Billie Eilish</a> (原 Key: D) &nbsp; [🎧 原曲聆聽](https://music.youtube.com/watch?v=WKZO-CWeOVA&si=4CybVKUCbz53GafQ)
@@ -20,18 +22,24 @@ yt_link: https://music.youtube.com/watch?v=WKZO-CWeOVA&si=4CybVKUCbz53GafQ
 > 
 > - 🥁 Jamiro Dance - 154 (BPM: 106)
 
+![[assets/BIRDS OF A FEATHER.png]]
 
-> [!lyrics]
-> ![[assets/BIRDS OF A FEATHER.png]]
->
->151757171757
->1…….
->6…….
->2…….
->5…….
-> - Intr ：
-> - Ver. ：
-> - PrC.：
-> - C.    ：
-> - Brg ：
-> - Otr ：
+```Note
+151757171757
+1…….
+6…….
+2…….
+5…….
+- Intr ：
+- Ver. ：
+- PrC.：
+- C.    ：
+- Brg ：
+- Otr ：
+```
+
+---
+
+```Lyrics
+
+```

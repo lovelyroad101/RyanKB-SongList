@@ -8,6 +8,8 @@ tags:
 org_artist:
   - JoseFeliciano
 yt_link: https://music.youtube.com/watch?v=N8NcQzMQN_U&si=VEG3qMBUzFb3a5UT
+cssclasses:
+  - two-col
 ---
 > [!info] 
 > -  原唱： <a href="/tags/JoseFeliciano.html">JoseFeliciano</a> (原 Key: D) &nbsp; [🎧 原曲聆聽](https://music.youtube.com/watch?v=N8NcQzMQN_U&si=VEG3qMBUzFb3a5UT)
@@ -20,14 +22,19 @@ yt_link: https://music.youtube.com/watch?v=N8NcQzMQN_U&si=VEG3qMBUzFb3a5UT
 > 
 > - 🥁 Club Bossa - 110 (BPM: 120)
 
+![[assets/Feliz navidad.png]]
 
-> [!lyrics]
-> ![[assets/Feliz navidad.png]]
->
->
-> - Intr ：
-> - Ver. ：
-> - PrC.：
-> - C.    ：
-> - Brg ：
-> - Otr ：
+```Note
+- Intr ：
+- Ver. ：
+- PrC.：
+- C.    ：
+- Brg ：
+- Otr ：
+```
+
+---
+
+```Lyrics
+
+```

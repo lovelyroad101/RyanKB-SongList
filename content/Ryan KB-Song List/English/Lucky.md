@@ -1,3 +1,10 @@
+---
+title: Lucky
+cssclasses:
+  - two-col
+tags: []
+---
+```Note
 C
 
 M
@@ -52,3 +59,10 @@ Ooh-ooh
 
 Oh, yeah  
 So love you
+```
+
+---
+
+```Lyrics
+
+```

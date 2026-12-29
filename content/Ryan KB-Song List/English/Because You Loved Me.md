@@ -22,9 +22,9 @@ yt_link: https://music.youtube.com/watch?v=dxQrwl1rC9A&si=DAIXDMZn002P3idr
 > 
 > - 🥁 Unplugged Pop - 56 (BPM: 60)
 
-
 ![[assets/Because You Loved Me.png]]
 
+```Note
 [AC 1]
 [V]
 1…4…6…5…
@@ -56,4 +56,10 @@ yt_link: https://music.youtube.com/watch?v=dxQrwl1rC9A&si=DAIXDMZn002P3idr
 1…4…6…5…
 3…4.47b…
 2…51
+```
 
+---
+
+```Lyrics
+
+```

@@ -7,6 +7,8 @@ tags:
 org_artist:
   - Bob Marley
 yt_link: https://music.youtube.com/watch?v=AIqMwIqeydQ&si=GzXcdeZXWz6B6LRp
+cssclasses:
+  - two-col
 ---
 > [!info] 
 > -  原唱： <a href="/tags/Bob_Marley.html">Bob Marley</a> (原 Key: Ab) &nbsp; [🎧 原曲聆聽](https://music.youtube.com/watch?v=AIqMwIqeydQ&si=GzXcdeZXWz6B6LRp)
@@ -19,14 +21,19 @@ yt_link: https://music.youtube.com/watch?v=AIqMwIqeydQ&si=GzXcdeZXWz6B6LRp
 > 
 > - 🥁 Reggae - 229 (BPM: 65)
 
+![[assets/Waiting in vain.png]]
 
-> [!lyrics]
-> ![[assets/Waiting in vain.png]]
->
->
-> - Intr ：
-> - Ver. ：
-> - PrC.：
-> - C.    ：
-> - Brg ：
-> - Otr ：
+```Note
+- Intr ：
+- Ver. ：
+- PrC.：
+- C.    ：
+- Brg ：
+- Otr ：
+```
+
+---
+
+```Lyrics
+
+```

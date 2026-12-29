@@ -13,6 +13,8 @@ tags:
 org_artist:
   - Morten Harket
 yt_link: https://music.youtube.com/watch?v=3pYqVj-FyBk&si=OzWwh0zb6mkiSh8V
+cssclasses:
+  - two-col
 ---
 > [!info] 
 > -  原唱： <a href="/tags/Morten_Harket.html">Morten Harket</a> (原 Key: E) &nbsp; [🎧 原曲聆聽](https://music.youtube.com/watch?v=3pYqVj-FyBk&si=OzWwh0zb6mkiSh8V)
@@ -30,9 +32,12 @@ yt_link: https://music.youtube.com/watch?v=3pYqVj-FyBk&si=OzWwh0zb6mkiSh8V
 > - 🥁 Gold MedBeat - 31 (BPM: 120)
 > - 🥁 Night's Dance - 152 (BPM: 120)
 > - 49 - 90 -Ryan C
->   
+>
 
-> [!lyrics]
-> ![[assets/Can't take my eyes off you.png]]
->
->
+![[assets/Can't take my eyes off you.png]]
+
+---
+
+```Lyrics
+
+```

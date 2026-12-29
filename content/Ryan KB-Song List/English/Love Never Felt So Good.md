@@ -9,6 +9,8 @@ tags:
 org_artist:
   - Michael Jackson
 yt_link: https://music.youtube.com/watch?v=FkxEE7wZ83c&si=bAktUE1ktsendbuL
+cssclasses:
+  - two-col
 ---
 > [!info] 
 > -  原唱： <a href="/tags/Michael_Jackson.html">Michael Jackson</a> (原 Key: F) &nbsp; [🎧 原曲聆聽](https://music.youtube.com/watch?v=FkxEE7wZ83c&si=bAktUE1ktsendbuL)
@@ -22,14 +24,19 @@ yt_link: https://music.youtube.com/watch?v=FkxEE7wZ83c&si=bAktUE1ktsendbuL
 > 
 > - 🥁 Ladies Dance - 159 (BPM: 118)
 
+![[assets/Love Never Felt So Good.png]]
 
-> [!lyrics]
-> ![[assets/Love Never Felt So Good.png]]
->
->
-> - Intr ：
-> - Ver. ：
-> - PrC.：
-> - C.    ：
-> - Brg ：
-> - Otr ：
+```Note
+- Intr ：
+- Ver. ：
+- PrC.：
+- C.    ：
+- Brg ：
+- Otr ：
+```
+
+---
+
+```Lyrics
+
+```

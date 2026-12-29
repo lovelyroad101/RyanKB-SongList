@@ -1,3 +1,11 @@
+---
+title: One call away
+cssclasses:
+  - two-col
+tags:
+  - Style/34/91
+---
+```Note
 034 91  原01
 
 C
@@ -70,3 +78,10 @@ I'll be there to save the day
 Superman got nothing on me  
 I'm only one call away  
 I'm only one call away
+```
+
+---
+
+```Lyrics
+
+```

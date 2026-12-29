@@ -1,3 +1,10 @@
+---
+title: The Blower's Daughter
+cssclasses:
+  - two-col
+tags: []
+---
+```Note
 Ryan D
 
 And so it is just like you said it would be  
@@ -40,3 +47,10 @@ I can't take my mind off you
 I can't take my mind  
 my mind my mind  
 'Til I find somebody new
+```
+
+---
+
+```Lyrics
+
+```

@@ -7,6 +7,8 @@ tags:
 org_artist:
   - Luis Fonsi
 yt_link: https://music.youtube.com/watch?v=FXovf5dsRTw&si=UpTW7pV-7smGssER
+cssclasses:
+  - two-col
 ---
 > [!info] 
 > -  原唱： <a href="/tags/Luis_Fonsi.html">Luis Fonsi</a> (原 Key: D) &nbsp; [🎧 原曲聆聽](https://music.youtube.com/watch?v=FXovf5dsRTw&si=UpTW7pV-7smGssER)
@@ -19,14 +21,19 @@ yt_link: https://music.youtube.com/watch?v=FXovf5dsRTw&si=UpTW7pV-7smGssER
 > 
 > - 🥁 Latin Schlgr - 195 (BPM: 88)
 
+![[assets/Despacito.png]]
 
-> [!lyrics]
-> ![[assets/Despacito.png]]
->
->
-> - Intr ：
-> - Ver. ：
-> - PrC.：
-> - C.    ：
-> - Brg ：
-> - Otr ：
+```Note
+- Intr ：
+- Ver. ：
+- PrC.：
+- C.    ：
+- Brg ：
+- Otr ：
+```
+
+---
+
+```Lyrics
+
+```

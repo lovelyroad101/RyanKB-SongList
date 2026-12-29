@@ -12,6 +12,8 @@ tags:
 org_artist:
   - Bee Gees
 yt_link: https://music.youtube.com/watch?v=o51p5IRJ5Tc&si=1_U7SuJwXF94Jntg
+cssclasses:
+  - two-col
 ---
 > [!info] 
 > -  原唱： <a href="/tags/Bee_Gees.html">Bee Gees</a> (原 Key: Eb) &nbsp; [🎧 原曲聆聽](https://music.youtube.com/watch?v=o51p5IRJ5Tc&si=1_U7SuJwXF94Jntg)
@@ -28,16 +30,19 @@ yt_link: https://music.youtube.com/watch?v=o51p5IRJ5Tc&si=1_U7SuJwXF94Jntg
 > - 🥁 Sunshine Pop - 32 (BPM: 105)
 > - 🥁 Killing Beat - 30 (BPM: 93)
 
+![[assets/How deep is your love.png]]
 
+```Note
+- Intr ：
+- Ver. ：
+- PrC.：
+- C.    ：
+- Brg ：
+- Otr ：
+```
 
+---
 
-> [!lyrics]
-> ![[assets/How deep is your love.png]]
->
->
-> - Intr ：
-> - Ver. ：
-> - PrC.：
-> - C.    ：
-> - Brg ：
-> - Otr ：
+```Lyrics
+
+```

@@ -9,6 +9,8 @@ tags:
 org_artist:
   - Sabrina Carpenter
 yt_link: https://music.youtube.com/watch?v=kIft-LUHHVA&si=rBESdZ9H06lzf9Ns
+cssclasses:
+  - two-col
 ---
 > [!info] 
 > -  原唱： <a href="/tags/Sabrina_Carpenter.html">Sabrina Carpenter</a> (原 Key: C) &nbsp; [🎧 原曲聆聽](https://music.youtube.com/watch?v=kIft-LUHHVA&si=rBESdZ9H06lzf9Ns)
@@ -22,14 +24,19 @@ yt_link: https://music.youtube.com/watch?v=kIft-LUHHVA&si=rBESdZ9H06lzf9Ns
 > 
 > - 🥁 Ladies Dance - 159 (BPM: 103)
 
+![[assets/Espresso.png]]
 
-> [!lyrics]
-> ![[assets/Espresso.png]]
->
->
-> - Intr ：
-> - Ver. ：
-> - PrC.：
-> - C.    ：
-> - Brg ：
-> - Otr ：
+```Note
+- Intr ：
+- Ver. ：
+- PrC.：
+- C.    ：
+- Brg ：
+- Otr ：
+```
+
+---
+
+```Lyrics
+
+```

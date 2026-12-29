@@ -9,6 +9,8 @@ tags:
 org_artist:
   - Kenny G
 yt_link: https://music.youtube.com/watch?v=EAiIR-IXvmc&si=921JQEGJWu3G3juh
+cssclasses:
+  - two-col
 ---
 > [!info] 
 > -  原唱： <a href="/tags/Kenny_G.html">Kenny G</a> (原 Key: Eb) &nbsp; [🎧 原曲聆聽](https://music.youtube.com/watch?v=EAiIR-IXvmc&si=921JQEGJWu3G3juh)
@@ -22,14 +24,20 @@ yt_link: https://music.youtube.com/watch?v=EAiIR-IXvmc&si=921JQEGJWu3G3juh
 > 
 > - 🥁 Fast Bossa - 111 (BPM: 120)
 
+![[assets/The girl from Ipanema.png]]
+![[99 System/Assets/Screenshot_2026_0418_144629 1.png]]
 
-> [!lyrics]
-> ![[assets/The girl from Ipanema.png]]
->
->![[99 System/Assets/Screenshot_2026_0418_144629 1.png]]
-> - Intr ：
-> - Ver. ：
-> - PrC.：
-> - C.    ：
-> - Brg ：
-> - Otr ：
+```Note
+- Intr ：
+- Ver. ：
+- PrC.：
+- C.    ：
+- Brg ：
+- Otr ：
+```
+
+---
+
+```Lyrics
+
+```

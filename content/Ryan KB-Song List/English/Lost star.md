@@ -9,6 +9,8 @@ tags:
 org_artist:
   - Adam Levine
 yt_link: https://music.youtube.com/watch?v=UOf6uHwB3Tk&si=uyBjdRSSSgTR3_mp
+cssclasses:
+  - two-col
 ---
 > [!info] 
 > -  原唱： <a href="/tags/Adam_Levine.html">Adam Levine</a> (原 Key: F) &nbsp; [🎧 原曲聆聽](https://music.youtube.com/watch?v=UOf6uHwB3Tk&si=uyBjdRSSSgTR3_mp)
@@ -22,14 +24,19 @@ yt_link: https://music.youtube.com/watch?v=UOf6uHwB3Tk&si=uyBjdRSSSgTR3_mp
 > 
 > - 🥁 Slow Beat - 27 (BPM: 80)
 
+![[assets/Lost star.png]]
 
-> [!lyrics]
-> ![[assets/Lost star.png]]
->
->
-> - Intr ：
-> - Ver. ：
-> - PrC.：
-> - C.    ：
-> - Brg ：
-> - Otr ：
+```Note
+- Intr ：
+- Ver. ：
+- PrC.：
+- C.    ：
+- Brg ：
+- Otr ：
+```
+
+---
+
+```Lyrics
+
+```

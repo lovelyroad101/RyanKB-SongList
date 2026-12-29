@@ -8,6 +8,8 @@ tags:
 org_artist:
   - Nelly Furtado
 yt_link: https://music.youtube.com/watch?v=ZBQkuO-0yO8&si=Oi5UdYjQPC3CHkHM
+cssclasses:
+  - two-col
 ---
 > [!info] 
 > -  原唱： <a href="/tags/Nelly_Furtado.html">Nelly Furtado</a> (原 Key: Bb) &nbsp; [🎧 原曲聆聽](https://music.youtube.com/watch?v=ZBQkuO-0yO8&si=Oi5UdYjQPC3CHkHM)
@@ -20,14 +22,19 @@ yt_link: https://music.youtube.com/watch?v=ZBQkuO-0yO8&si=Oi5UdYjQPC3CHkHM
 > 
 > - 🥁 Unplugged Pop - 56 (BPM: 90)
 
+![[assets/I'm Like A Bird.png]]
 
-> [!lyrics]
-> ![[assets/I'm Like A Bird.png]]
->
->
-> - Intr ：
-> - Ver. ：
-> - PrC.：
-> - C.    ：
-> - Brg ：
-> - Otr ：
+```Note
+- Intr ：
+- Ver. ：
+- PrC.：
+- C.    ：
+- Brg ：
+- Otr ：
+```
+
+---
+
+```Lyrics
+
+```

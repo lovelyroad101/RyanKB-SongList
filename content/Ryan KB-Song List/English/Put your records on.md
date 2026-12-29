@@ -9,6 +9,8 @@ tags:
 org_artist:
   - Corinne Bailey Rae
 yt_link: https://music.youtube.com/watch?v=cDrU3weV3_Y&si=pnsTbju8aXCst8dk
+cssclasses:
+  - two-col
 ---
 > [!info] 
 > -  原唱： <a href="/tags/Corinne_Bailey_Rae.html">Corinne Bailey Rae</a> (原 Key: A) &nbsp; [🎧 原曲聆聽](https://music.youtube.com/watch?v=cDrU3weV3_Y&si=pnsTbju8aXCst8dk)
@@ -22,14 +24,19 @@ yt_link: https://music.youtube.com/watch?v=cDrU3weV3_Y&si=pnsTbju8aXCst8dk
 > 
 > - 🥁 Due Beat - 48 (BPM: 98)
 
+![[assets/Put your records on.png]]
 
-> [!lyrics]
-> ![[assets/Put your records on.png]]
->
->
-> - Intr ：
-> - Ver. ：
-> - PrC.：
-> - C.    ：
-> - Brg ：
-> - Otr ：
+```Note
+- Intr ：
+- Ver. ：
+- PrC.：
+- C.    ：
+- Brg ：
+- Otr ：
+```
+
+---
+
+```Lyrics
+
+```

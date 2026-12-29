@@ -9,6 +9,8 @@ tags:
 org_artist:
   - Bobby Helms
 yt_link: https://music.youtube.com/watch?v=BzKgNZ6cAjA&si=G-swiK2AObSNR0y7
+cssclasses:
+  - two-col
 ---
 > [!info] 
 > -  原唱： <a href="/tags/Bobby_Helms.html">Bobby Helms</a> (原 Key: D) &nbsp; [🎧 原曲聆聽](https://music.youtube.com/watch?v=BzKgNZ6cAjA&si=G-swiK2AObSNR0y7)
@@ -22,14 +24,19 @@ yt_link: https://music.youtube.com/watch?v=BzKgNZ6cAjA&si=G-swiK2AObSNR0y7
 > 
 > - 🥁 Swingin - 81 (BPM: 125)
 
+![[assets/Jingle bell rock.png]]
 
-> [!lyrics]
-> ![[assets/Jingle bell rock.png]]
->
->
-> - Intr ：
-> - Ver. ：
-> - PrC.：
-> - C.    ：
-> - Brg ：
-> - Otr ：
+```Note
+- Intr ：
+- Ver. ：
+- PrC.：
+- C.    ：
+- Brg ：
+- Otr ：
+```
+
+---
+
+```Lyrics
+
+```

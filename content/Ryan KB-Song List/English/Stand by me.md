@@ -10,6 +10,8 @@ tags:
 org_artist:
   - Ben E. King
 yt_link: https://music.youtube.com/watch?v=b-D5yAAXYng&si=2-1mM16bBTKWhi7d
+cssclasses:
+  - two-col
 ---
 > [!info] 
 > -  原唱： <a href="/tags/Ben_E_King.html">Ben E. King</a> (原 Key: 未設定) &nbsp; [🎧 原曲聆聽](https://music.youtube.com/watch?v=b-D5yAAXYng&si=2-1mM16bBTKWhi7d)
@@ -25,14 +27,19 @@ yt_link: https://music.youtube.com/watch?v=b-D5yAAXYng&si=2-1mM16bBTKWhi7d
 > - 🥁 Due Beat - 48 (BPM: 120)
 > - 🥁 Gold Bossa - 302 (BPM: 120)
 
+![[assets/Stand by me.png]]
 
-> [!lyrics]
-> ![[assets/Stand by me.png]]
->
->
-> - Intr ：
-> - Ver. ：
-> - PrC.：
-> - C.    ：
-> - Brg ：
-> - Otr ：
+```Note
+- Intr ：
+- Ver. ：
+- PrC.：
+- C.    ：
+- Brg ：
+- Otr ：
+```
+
+---
+
+```Lyrics
+
+```

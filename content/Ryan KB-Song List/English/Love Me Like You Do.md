@@ -10,6 +10,8 @@ tags:
 org_artist:
   - Ellie Goulding
 yt_link: https://music.youtube.com/watch?v=k3smYB3Nfqc&si=ghHywz6bedk2wXR-
+cssclasses:
+  - two-col
 ---
 > [!info] 
 > -  原唱： <a href="/tags/Ellie_Goulding.html">Ellie Goulding</a> (原 Key: Ab) &nbsp; [🎧 原曲聆聽](https://music.youtube.com/watch?v=k3smYB3Nfqc&si=ghHywz6bedk2wXR-)
@@ -24,14 +26,19 @@ yt_link: https://music.youtube.com/watch?v=k3smYB3Nfqc&si=ghHywz6bedk2wXR-
 > 
 > - 🥁 Pop EDM - 142 (BPM: 95)
 
+![[assets/Love Me Like You Do.png]]
 
-> [!lyrics]
-> ![[assets/Love Me Like You Do.png]]
->
->
-> - Intr ：
-> - Ver. ：
-> - PrC.：
-> - C.    ：
-> - Brg ：
-> - Otr ：
+```Note
+- Intr ：
+- Ver. ：
+- PrC.：
+- C.    ：
+- Brg ：
+- Otr ：
+```
+
+---
+
+```Lyrics
+
+```

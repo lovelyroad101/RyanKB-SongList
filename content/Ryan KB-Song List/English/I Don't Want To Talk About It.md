@@ -8,6 +8,8 @@ tags:
 org_artist:
   - Rod Stewart
 yt_link: https://music.youtube.com/watch?v=zcP8xLmTKmw&si=ADV1kFNZp4w7sgA8
+cssclasses:
+  - two-col
 ---
 > [!info] 
 > -  原唱： <a href="/tags/Rod_Stewart.html">Rod Stewart</a> (原 Key: Bb) &nbsp; [🎧 原曲聆聽](https://music.youtube.com/watch?v=zcP8xLmTKmw&si=ADV1kFNZp4w7sgA8)
@@ -20,11 +22,10 @@ yt_link: https://music.youtube.com/watch?v=zcP8xLmTKmw&si=ADV1kFNZp4w7sgA8
 > 
 > - 🥁 Unplugged Pop - 56 (BPM: 64)
 
+![[assets/I Don't Want To Talk About It.png]]
 
-> [!lyrics]
-> ![[assets/I Don't Want To Talk About It.png]]
->
->[In.] [1-1]
+```Note
+[In.] [1-1]
 2…5…1…1…[V.]
 2…5…1…1…
 2…5…1…1…
@@ -49,9 +50,16 @@ yt_link: https://music.youtube.com/watch?v=zcP8xLmTKmw&si=ADV1kFNZp4w7sgA8
 [3]
 4…5…4…5… 
 2…5…1
-> - Intr ：
-> - Ver. ：
-> - PrC.：
-> - C.    ：
-> - Brg ：
-> - Otr ：
+- Intr ：
+- Ver. ：
+- PrC.：
+- C.    ：
+- Brg ：
+- Otr ：
+```
+
+---
+
+```Lyrics
+
+```

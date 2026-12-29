@@ -10,6 +10,8 @@ tags:
 org_artist:
   - Sixpence None the Richer
 yt_link: https://music.youtube.com/watch?v=K2tbQ_g2VbQ&si=16Tx4OkBbj21xTgj
+cssclasses:
+  - two-col
 ---
 > [!info] 
 > -  原唱： <a href="/tags/Sixpence_None_the_Richer.html">Sixpence None the Richer</a> (原 Key: Eb) &nbsp; [🎧 原曲聆聽](https://music.youtube.com/watch?v=K2tbQ_g2VbQ&si=16Tx4OkBbj21xTgj)
@@ -24,14 +26,19 @@ yt_link: https://music.youtube.com/watch?v=K2tbQ_g2VbQ&si=16Tx4OkBbj21xTgj
 > 
 > - 🥁 Spring Rock - 130 (BPM: 100)
 
+![[assets/Kiss me.png]]
 
-> [!lyrics]
-> ![[assets/Kiss me.png]]
->
->
-> - Intr ：
-> - Ver. ：
-> - PrC.：
-> - C.    ：
-> - Brg ：
-> - Otr ：
+```Note
+- Intr ：
+- Ver. ：
+- PrC.：
+- C.    ：
+- Brg ：
+- Otr ：
+```
+
+---
+
+```Lyrics
+
+```

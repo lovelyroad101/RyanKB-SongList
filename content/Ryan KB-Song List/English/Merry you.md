@@ -10,6 +10,8 @@ tags:
 org_artist:
   - Bruno Mars
 yt_link: https://music.youtube.com/watch?v=dElRVQFqj-k&si=DF5GuTl1CpmP3uV9
+cssclasses:
+  - two-col
 ---
 > [!info] 
 > -  原唱： <a href="/tags/Bruno_Mars.html">Bruno Mars</a> (原 Key: F) &nbsp; [🎧 原曲聆聽](https://music.youtube.com/watch?v=dElRVQFqj-k&si=DF5GuTl1CpmP3uV9)
@@ -24,14 +26,19 @@ yt_link: https://music.youtube.com/watch?v=dElRVQFqj-k&si=DF5GuTl1CpmP3uV9
 > 
 > - 🥁 Eric Beat - 43 (BPM: 130)
 
+![[assets/Merry you.png]]
 
-> [!lyrics]
-> ![[assets/Merry you.png]]
->
->
-> - Intr ：
-> - Ver. ：
-> - PrC.：
-> - C.    ：
-> - Brg ：
-> - Otr ：
+```Note
+- Intr ：
+- Ver. ：
+- PrC.：
+- C.    ：
+- Brg ：
+- Otr ：
+```
+
+---
+
+```Lyrics
+
+```

@@ -11,6 +11,8 @@ tags:
 org_artist:
   - Elvis Presley
 yt_link: https://music.youtube.com/watch?v=TlrNxJqODBc&si=1FtYO6wZESwKLx9V
+cssclasses:
+  - two-col
 ---
 > [!info] 
 > -  原唱： <a href="/tags/Elvis_Presley.html">Elvis Presley</a> (原 Key: D) &nbsp; [🎧 原曲聆聽](https://music.youtube.com/watch?v=TlrNxJqODBc&si=1FtYO6wZESwKLx9V)
@@ -26,14 +28,19 @@ yt_link: https://music.youtube.com/watch?v=TlrNxJqODBc&si=1FtYO6wZESwKLx9V
 > - 🎹 Piano
 > - 🥁 Love Reggae - 228 (BPM: 128)
 
+![[assets/Can’t help falling in love.png]]
 
-> [!lyrics]
-> ![[assets/Can’t help falling in love.png]]
->
->
-> - Intr ：
-> - Ver. ：
-> - PrC.：
-> - C.    ：
-> - Brg ：
-> - Otr ：
+```Note
+- Intr ：
+- Ver. ：
+- PrC.：
+- C.    ：
+- Brg ：
+- Otr ：
+```
+
+---
+
+```Lyrics
+
+```

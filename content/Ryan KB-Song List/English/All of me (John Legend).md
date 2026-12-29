@@ -10,6 +10,8 @@ tags:
 org_artist:
   - John Legend
 yt_link: https://music.youtube.com/watch?v=sQtnhwU2R9Y&si=z1dbQQeVbrKKjTys
+cssclasses:
+  - two-col
 ---
 > [!info] 
 > -  原唱： <a href="/tags/John_Legend.html">John Legend</a> (原 Key: Ab) &nbsp; [🎧 原曲聆聽](https://music.youtube.com/watch?v=sQtnhwU2R9Y&si=z1dbQQeVbrKKjTys)
@@ -24,14 +26,19 @@ yt_link: https://music.youtube.com/watch?v=sQtnhwU2R9Y&si=z1dbQQeVbrKKjTys
 > 
 > - 🎹 Piano
 
+![[assets/All of me (John Legend).png]]
 
-> [!lyrics]
-> ![[assets/All of me (John Legend).png]]
->
->
-> - Intr ：
-> - Ver. ：
-> - PrC.：
-> - C.    ：
-> - Brg ：
-> - Otr ：
+```Note
+- Intr ：
+- Ver. ：
+- PrC.：
+- C.    ：
+- Brg ：
+- Otr ：
+```
+
+---
+
+```Lyrics
+
+```

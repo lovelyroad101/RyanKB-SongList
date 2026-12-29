@@ -10,6 +10,8 @@ tags:
 org_artist:
   - Michael Bublé
 yt_link: https://music.youtube.com/watch?v=emW6SVV_hPE&si=WE8BZSU1ydPaSprF
+cssclasses:
+  - two-col
 ---
 > [!info] 
 > -  原唱： <a href="/tags/Michael_Bublé.html">Michael Bublé</a> (原 Key: F) &nbsp; [🎧 原曲聆聽](https://music.youtube.com/watch?v=emW6SVV_hPE&si=WE8BZSU1ydPaSprF)
@@ -24,14 +26,19 @@ yt_link: https://music.youtube.com/watch?v=emW6SVV_hPE&si=WE8BZSU1ydPaSprF
 > 
 > - 🥁 Orch Cha Cha - 200 (BPM: 120)
 
+![[assets/Sway.png]]
 
-> [!lyrics]
-> ![[assets/Sway.png]]
->
->
-> - Intr ：
-> - Ver. ：
-> - PrC.：
-> - C.    ：
-> - Brg ：
-> - Otr ：
+```Note
+- Intr ：
+- Ver. ：
+- PrC.：
+- C.    ：
+- Brg ：
+- Otr ：
+```
+
+---
+
+```Lyrics
+
+```
