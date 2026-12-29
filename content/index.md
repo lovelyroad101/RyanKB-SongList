@@ -2,7 +2,7 @@
 title: 🎹 Ryan's Song List
 ---
 
-> 🕒 **網站最後更新**：2026-12-29 17:31
+> 🕒 **網站最後更新**：2026-12-29 17:37
 
 > [!tip] 🚀 快速使用指南
 > - 📱 **手機用戶**：點畫面上方的 **🔍 Search** 直接輸入歌名搜尋，或點 **左上角 `☰` 選單圖示** 展開所有歌單資料夾（展開後可上下滑動）。
@@ -13,10 +13,8 @@ title: 🎹 Ryan's Song List
 
 ## 📂 快速進入歌單分類
 
-- [[Ryan KB-Song List/中文/index|🇹🇼 中文歌單]]
-- [[Ryan KB-Song List/英文/index|🇺🇸 英文歌單]]
-- [[Ryan KB-Song List/1224|🎤 1224 場次]]
-- [[Ryan KB-Song List/1212子龍|🎤 1212 子龍]]
+- [[Ryan KB-Song List/中文|🇹🇼 中文歌單]]
+- [[Ryan KB-Song List/English/index|🇺🇸 English]]
+- [[Ryan KB-Song List/Other Languages|🌍 Other Languages]]
+- [[Ryan KB-Song List/Special Holidays|🎄 Special Holidays]]
 - [[Ryan KB-Song List/1204中壢|🎤 1204 中壢]]
-- [[Ryan KB-Song List/1127|🎤 1127 場次]]
-- [[Ryan KB-Song List/Those Days|🎶 Those Days]]
