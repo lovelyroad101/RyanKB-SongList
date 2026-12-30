@@ -1,27 +1,40 @@
 @use "./base.scss";
 
-/* Explorer 捲動與排版修正（桌面與手機共用垂直捲動，避免雙重捲軸） */
+/* Explorer 單一垂直捲動容器＋歌名原唱單行顯示 */
 .explorer {
-  overflow-x: hidden;
-  overflow-y: hidden;
+  overflow: hidden !important;
   max-height: calc(100vh - 10rem);
+  display: flex;
+  flex-direction: column;
 }
 .explorer .explorer-content {
-  overflow-y: auto;
-  overflow-x: auto;
+  overflow-y: auto !important;
+  overflow-x: hidden !important;
+  flex: 1 1 auto;
+  min-height: 0;
   max-height: 100%;
   -webkit-overflow-scrolling: touch;
 }
 .explorer .explorer-ul {
-  overflow-y: auto;
-  overflow-x: hidden;
-  max-height: 100%;
+  overflow: visible !important;
+  max-height: none !important;
+  overscroll-behavior: auto !important;
+  -webkit-mask-image: none !important;
+  mask-image: none !important;
 }
 .explorer .folder-container a,
-.explorer .folder-container button {
-  white-space: nowrap;
-  display: inline-block;
-  padding-right: 10px;
+.explorer .folder-container button,
+.explorer .explorer-content ul li > a {
+  white-space: nowrap !important;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  display: block;
+  max-width: 100%;
+  padding-right: 6px;
+}
+.explorer .folder-container > div {
+  min-width: 0;
+  flex: 1 1 auto;
 }
 
 /* 隱藏 Note / Lyrics / text 等程式碼區塊左側行號 */
