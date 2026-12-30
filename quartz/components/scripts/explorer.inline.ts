@@ -253,27 +253,87 @@ async function setupExplorer(currentSlug: FullSlug) {
       window.addCleanup(() => explorer.removeEventListener("wheel", onWheel))
 
       let touchStartY = 0
-      let touchStartScrollTop = 0
+      let lastTouchY = 0
+      let lastTouchTime = 0
+      let velocity = 0
+      let isDragging = false
+      let momentumRaf = 0
+
+      const stopMomentum = () => {
+        if (momentumRaf) {
+          cancelAnimationFrame(momentumRaf)
+          momentumRaf = 0
+        }
+      }
+
       const onTouchStart = (evt: TouchEvent) => {
         if (evt.touches.length !== 1) return
+        stopMomentum()
         touchStartY = evt.touches[0].clientY
-        touchStartScrollTop = explorerContent.scrollTop
+        lastTouchY = touchStartY
+        lastTouchTime = performance.now()
+        velocity = 0
+        isDragging = false
       }
+
       const onTouchMove = (evt: TouchEvent) => {
         if (evt.touches.length !== 1) return
         if (explorerContent.scrollHeight <= explorerContent.clientHeight) return
-        const dy = touchStartY - evt.touches[0].clientY
-        if (Math.abs(dy) > 2) {
-          explorerContent.scrollTop = touchStartScrollTop + dy
+        const currentY = evt.touches[0].clientY
+        const now = performance.now()
+        if (!isDragging && Math.abs(touchStartY - currentY) > 3) {
+          isDragging = true
+        }
+        if (isDragging) {
+          const stepDy = lastTouchY - currentY
+          const dt = now - lastTouchTime
+          if (dt > 0) {
+            const instantV = stepDy / dt
+            velocity = velocity * 0.35 + instantV * 0.65
+          }
+          explorerContent.scrollTop += stepDy
+          lastTouchY = currentY
+          lastTouchTime = now
           evt.preventDefault()
           evt.stopPropagation()
         }
       }
+
+      const onTouchEnd = () => {
+        if (!isDragging) return
+        isDragging = false
+        if (performance.now() - lastTouchTime > 80) {
+          velocity = 0
+          return
+        }
+        if (Math.abs(velocity) < 0.05) return
+
+        let lastFrameTime = performance.now()
+        const step = (now: number) => {
+          const dt = Math.min(now - lastFrameTime, 50)
+          lastFrameTime = now
+          const prevTop = explorerContent.scrollTop
+          explorerContent.scrollTop += velocity * dt
+          velocity *= Math.pow(0.945, dt / 16.67)
+          if (Math.abs(velocity) >= 0.02 && explorerContent.scrollTop !== prevTop) {
+            momentumRaf = requestAnimationFrame(step)
+          } else {
+            momentumRaf = 0
+          }
+        }
+        momentumRaf = requestAnimationFrame(step)
+      }
+
       explorerContent.addEventListener("touchstart", onTouchStart, { passive: true })
       explorerContent.addEventListener("touchmove", onTouchMove, { passive: false })
+      explorerContent.addEventListener("touchend", onTouchEnd, { passive: true })
+      explorerContent.addEventListener("touchcancel", onTouchEnd, { passive: true })
       window.addCleanup(() => {
+        stopMomentum()
         explorerContent.removeEventListener("touchstart", onTouchStart)
         explorerContent.removeEventListener("touchmove", onTouchMove)
+        explorerContent.removeEventListener("touchend", onTouchEnd)
+        explorerContent.removeEventListener("touchcancel", onTouchEnd)
       })
     }
 
