@@ -1,24 +1,43 @@
 @use "./base.scss";
 
-/* 保留您原本的 Explorer 與 Dataview 設定 */
+/* Explorer 捲動與排版修正（桌面與手機共用垂直捲動，避免雙重捲軸） */
 .explorer {
-  overflow-x: auto !important;
-  &::-webkit-scrollbar { height: 4px; }
-  &::-webkit-scrollbar-thumb { background: #888; border-radius: 2px; }
+  overflow-x: hidden;
+  overflow-y: hidden;
+  max-height: calc(100vh - 10rem);
 }
-.explorer .folder-container a, 
+.explorer .explorer-content {
+  overflow-y: auto;
+  overflow-x: auto;
+  max-height: 100%;
+  -webkit-overflow-scrolling: touch;
+}
+.explorer .explorer-ul {
+  overflow-y: auto;
+  overflow-x: hidden;
+  max-height: 100%;
+}
+.explorer .folder-container a,
 .explorer .folder-container button {
-  white-space: nowrap !important; display: inline-block; min-width: max-content; padding-right: 10px;
+  white-space: nowrap;
+  display: inline-block;
+  padding-right: 10px;
 }
-.explorer .folder-outer { min-width: max-content; }
 
-/* 隱藏 Note / Lyrics 等程式碼區塊左側行號 */
-code[data-line-numbers] > [data-line]::before {
+/* 隱藏 Note / Lyrics / text 等程式碼區塊左側行號 */
+pre > code > [data-line]::before {
   display: none !important;
+  content: none !important;
+}
+pre > code > [data-line] {
+  padding-left: 0.75rem !important;
 }
 
 /* 修正 Quartz v4.5.2 手機版 Explorer 被 overflow: hidden 鎖死無法上下/左右滑動 */
 @media all and (max-width: 800px) {
+  .explorer {
+    max-height: none;
+  }
   .explorer .explorer-content {
     overflow-y: auto !important;
     overflow-x: auto !important;

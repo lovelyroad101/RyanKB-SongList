@@ -195,10 +195,16 @@ async function setupExplorer(currentSlug: FullSlug) {
     const folderPaths = trie.getFolderPaths()
     currentExplorerState = folderPaths.map((path) => {
       const previousState = oldIndex.get(path)
+      // 預設展開第一層分類資料夾（例如 Ryan KB-Song List），內層各語系資料夾維持摺疊
+      const isTopLevelFolder = !simplifySlug(path).includes("/")
       return {
         path,
         collapsed:
-          previousState === undefined ? opts.folderDefaultState === "collapsed" : previousState,
+          previousState === undefined
+            ? isTopLevelFolder
+              ? false
+              : opts.folderDefaultState === "collapsed"
+            : previousState,
       }
     })
 
