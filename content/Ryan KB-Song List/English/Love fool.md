@@ -8,6 +8,7 @@ tags:
   - Style/173/112
 org_artist:
   - The Cardigans
+yt_link:
 ---
 > [!info] 
 > - 原唱： <a href="/tags/The_Cardigans.html">The Cardigans</a> (原 Key: C) &nbsp; [🎧 原曲聆聽]()

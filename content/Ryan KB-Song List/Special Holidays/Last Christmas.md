@@ -10,6 +10,7 @@ cssclasses:
   - two-col
 org_artist:
   - Wham!
+yt_link:
 ---
 > [!info] 
 > - 原唱： <a href="/tags/Wham!.html">Wham!</a> (原 Key: 未設定) &nbsp; [🎧 原曲聆聽]()

@@ -30,6 +30,19 @@ cssclasses:
 
 ![[assets/Cheek to cheek.jpg]]
 
+```Note
+[in]
+|||||
+
+[V]
+|||||
+|||||
+
+[C]
+|||||
+|||||
+```
+
 ---
 
 ```Lyrics

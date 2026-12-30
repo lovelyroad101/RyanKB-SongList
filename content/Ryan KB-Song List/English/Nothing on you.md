@@ -8,6 +8,7 @@ tags:
   - Style/56/104
 org_artist:
   - B.o.B feat. Bruno Mars
+yt_link:
 ---
 > [!info] 
 > - 原唱： <a href="/tags/B.o.B_feat._Bruno_Mars.html">B.o.B feat. Bruno Mars</a> (原 Key: Bb) &nbsp; [🎧 原曲聆聽]()

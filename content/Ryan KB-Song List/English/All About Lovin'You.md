@@ -7,6 +7,7 @@ tags:
   - ORG_KEY/G
 org_artist:
   - Bon Jovi
+yt_link:
 ---
 > [!info] 
 > - 原唱： <a href="/tags/Bon_Jovi.html">Bon Jovi</a> (原 Key: G) &nbsp; [🎧 原曲聆聽]()

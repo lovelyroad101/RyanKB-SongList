@@ -7,6 +7,7 @@ tags:
   - Style/77/230
 org_artist:
   - Dizzy Gillespie
+yt_link:
 ---
 > [!info] 
 > - 原唱： <a href="/tags/Dizzy_Gillespie.html">Dizzy Gillespie</a> (原 Key: 未設定) &nbsp; [🎧 原曲聆聽]()

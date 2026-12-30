@@ -3,9 +3,11 @@ title: Lover girl - Laufey
 cssclasses:
   - two-col
 tags:
+  - Style/106/169
   - Laufey
 org_artist:
   - Laufey
+yt_link:
 ---
 > [!info] 
 > - 原唱： <a href="/tags/Laufey.html">Laufey</a> (原 Key: 未設定) &nbsp; [🎧 原曲聆聽]()

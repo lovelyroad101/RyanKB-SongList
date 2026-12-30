@@ -7,6 +7,7 @@ tags:
   - ORG_KEY/C
 org_artist:
   - Jason Mraz & Colbie Caillat
+yt_link:
 ---
 > [!info] 
 > - 原唱： <a href="/tags/Jason_Mraz_&_Colbie_Caillat.html">Jason Mraz & Colbie Caillat</a> (原 Key: C) &nbsp; [🎧 原曲聆聽]()

@@ -7,6 +7,7 @@ tags:
   - Singer/Ryan/D
 org_artist:
   - Damien Rice
+yt_link:
 ---
 > [!info] 
 > - 原唱： <a href="/tags/Damien_Rice.html">Damien Rice</a> (原 Key: 未設定) &nbsp; [🎧 原曲聆聽]()

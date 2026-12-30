@@ -8,6 +8,7 @@ tags:
   - Style/34/91
 org_artist:
   - Charlie Puth
+yt_link:
 ---
 > [!info] 
 > - 原唱： <a href="/tags/Charlie_Puth.html">Charlie Puth</a> (原 Key: C) &nbsp; [🎧 原曲聆聽]()

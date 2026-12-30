@@ -3,12 +3,15 @@ title: Sweat sweat smile - Carpenters
 cssclasses:
   - two-col
 tags:
+  - Style/237/85
+  - ORG_KEY/D
   - Carpenters
 org_artist:
   - Carpenters
+yt_link:
 ---
 > [!info] 
-> - 原唱： <a href="/tags/Carpenters.html">Carpenters</a> (原 Key: 未設定) &nbsp; [🎧 原曲聆聽]()
+> - 原唱： <a href="/tags/Carpenters.html">Carpenters</a> (原 Key: D) &nbsp; [🎧 原曲聆聽]()
 > 
 > <hr style="margin: 0.5em 0; border: none; border-top: 1px solid currentColor; opacity: 0.2;">
 > 

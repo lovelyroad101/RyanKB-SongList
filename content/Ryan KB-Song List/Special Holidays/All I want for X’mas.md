@@ -13,6 +13,7 @@ cssclasses:
   - two-col
 org_artist:
   - Mariah Carey
+yt_link:
 ---
 > [!info] 
 > - 原唱： <a href="/tags/Mariah_Carey.html">Mariah Carey</a> (原 Key: 未設定) &nbsp; [🎧 原曲聆聽]()

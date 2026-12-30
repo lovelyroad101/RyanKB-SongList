@@ -8,6 +8,7 @@ tags:
   - Style/51/85
 org_artist:
   - 張惠妹
+yt_link:
 ---
 > [!info] 
 > - 原唱： <a href="/tags/張惠妹.html">張惠妹</a> (原 Key: D) &nbsp; [🎧 原曲聆聽]()

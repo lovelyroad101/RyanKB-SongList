@@ -24,7 +24,18 @@ cssclasses:
 > 
 > - 🥁 Fast Bossa - 111 (BPM: 120)
 
-![[99 System/Assets/Screenshot_2026_0418_144629 1.png]]
+```Note
+[in]
+|||||
+
+[V]
+|||||
+|||||
+
+[C]
+|||||
+|||||
+```
 
 ---
 

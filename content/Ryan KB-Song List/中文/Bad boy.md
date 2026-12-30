@@ -7,6 +7,7 @@ tags:
   - ORG_KEY/G
 org_artist:
   - 張惠妹
+yt_link:
 ---
 > [!info] 
 > - 原唱： <a href="/tags/張惠妹.html">張惠妹</a> (原 Key: G) &nbsp; [🎧 原曲聆聽]()

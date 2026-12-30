@@ -7,6 +7,7 @@ tags:
   - ORG_KEY/C
 org_artist:
   - Giveon
+yt_link:
 ---
 > [!info] 
 > - 原唱： <a href="/tags/Giveon.html">Giveon</a> (原 Key: C) &nbsp; [🎧 原曲聆聽]()

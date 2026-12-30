@@ -21,7 +21,18 @@ cssclasses:
 > 
 > - 🥁 Country Beat - 254 (BPM: 130)
 
-![[99 System/Assets/Pasted image 20260524122622.jpg]]
+```Note
+[in]
+|||||
+
+[V]
+|||||
+|||||
+
+[C]
+|||||
+|||||
+```
 
 ---
 

@@ -22,6 +22,20 @@ yt_link:
 >   -Piano
 
 ![[Un Homme et une Femme-1798540194454.png]]
+
+```Note
+[in]
+|||||
+
+[V]
+|||||
+|||||
+
+[C]
+|||||
+|||||
+```
+
 ---
 
 ```Lyrics

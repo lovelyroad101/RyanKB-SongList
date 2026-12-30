@@ -10,6 +10,7 @@ cssclasses:
   - two-col
 org_artist:
   - José Feliciano
+yt_link:
 ---
 > [!info] 
 > - 原唱： <a href="/tags/José_Feliciano.html">José Feliciano</a> (原 Key: 未設定) &nbsp; [🎧 原曲聆聽]()

@@ -3,12 +3,14 @@ title: When you say nothing at all - Keith Whitley
 cssclasses:
   - two-col
 tags:
+  - ORG_KEY/G
   - Keith_Whitley
 org_artist:
   - Keith Whitley
+yt_link:
 ---
 > [!info] 
-> - 原唱： <a href="/tags/Keith_Whitley.html">Keith Whitley</a> (原 Key: 未設定) &nbsp; [🎧 原曲聆聽]()
+> - 原唱： <a href="/tags/Keith_Whitley.html">Keith Whitley</a> (原 Key: G) &nbsp; [🎧 原曲聆聽]()
 > 
 > <hr style="margin: 0.5em 0; border: none; border-top: 1px solid currentColor; opacity: 0.2;">
 > 

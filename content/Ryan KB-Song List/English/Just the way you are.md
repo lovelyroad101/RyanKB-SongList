@@ -30,6 +30,19 @@ cssclasses:
 > - 🥁 Slow Disco - 157 (BPM: 110)
 > - 🥁 Jazz Bossa - 109 (BPM: 110)
 
+```Note
+[in]
+|||||
+
+[V]
+|||||
+|||||
+
+[C]
+|||||
+|||||
+```
+
 ---
 
 ```Lyrics

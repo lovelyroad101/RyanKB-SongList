@@ -8,6 +8,17 @@ yt_link: https://music.youtube.com/watch?v=nugmZqIP0uk
 cssclasses:
   - two-col
 ---
+> [!info] 
+> - 原唱： Wiz Khalifa (原 Key: 未設定) &nbsp; [🎧 原曲聆聽](https://music.youtube.com/watch?v=nugmZqIP0uk)
+> 
+> <hr style="margin: 0.5em 0; border: none; border-top: 1px solid currentColor; opacity: 0.2;">
+> 
+> - **🎤 演唱：** [[]] ()
+> 
+> <hr style="margin: 0.5em 0; border: none; border-top: 1px solid currentColor; opacity: 0.2;">
+> 
+> - 🥁 Style 38 - (BPM: 78)
+
 ```Note
 It's been a long day without you, my friend  
 And I'll tell you all about it when I see you again  

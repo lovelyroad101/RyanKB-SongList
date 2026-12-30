@@ -8,6 +8,7 @@ tags:
   - Style/130/196
 org_artist:
   - 五月天
+yt_link:
 ---
 > [!info] 
 > - 原唱： <a href="/tags/五月天.html">五月天</a> (原 Key: C) &nbsp; [🎧 原曲聆聽]()

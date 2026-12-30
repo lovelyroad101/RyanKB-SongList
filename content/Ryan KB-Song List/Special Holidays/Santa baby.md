@@ -10,6 +10,7 @@ cssclasses:
   - two-col
 org_artist:
   - Eartha Kitt
+yt_link:
 ---
 > [!info] 
 > - 原唱： <a href="/tags/Eartha_Kitt.html">Eartha Kitt</a> (原 Key: 未設定) &nbsp; [🎧 原曲聆聽]()

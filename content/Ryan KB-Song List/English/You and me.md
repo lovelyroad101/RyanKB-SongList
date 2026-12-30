@@ -8,6 +8,7 @@ tags:
   - Style/109/113
 org_artist:
   - Lifehouse
+yt_link:
 ---
 > [!info] 
 > - 原唱： <a href="/tags/Lifehouse.html">Lifehouse</a> (原 Key: A) &nbsp; [🎧 原曲聆聽]()

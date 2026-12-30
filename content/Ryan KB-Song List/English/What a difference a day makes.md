@@ -8,6 +8,7 @@ tags:
   - Style/79/62
 org_artist:
   - Dinah Washington
+yt_link:
 ---
 > [!info] 
 > - 原唱： <a href="/tags/Dinah_Washington.html">Dinah Washington</a> (原 Key: C) &nbsp; [🎧 原曲聆聽]()
@@ -20,7 +21,18 @@ org_artist:
 > 
 > - 🥁 Style - 79 (BPM: 62)
 
-![[99 System/Assets/Screenshot_2026_1204_144641.png]]
+```Note
+[in]
+|||||
+
+[V]
+|||||
+|||||
+
+[C]
+|||||
+|||||
+```
 
 ---
 

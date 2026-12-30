@@ -8,6 +8,7 @@ tags:
   - Style/150/117
 org_artist:
   - Gloria Gaynor
+yt_link:
 ---
 > [!info] 
 > - 原唱： <a href="/tags/Gloria_Gaynor.html">Gloria Gaynor</a> (原 Key: C) &nbsp; [🎧 原曲聆聽]()
