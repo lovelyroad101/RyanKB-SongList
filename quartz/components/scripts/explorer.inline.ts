@@ -236,17 +236,21 @@ async function setupExplorer(currentSlug: FullSlug) {
       }
     }
 
-    // 強制確保電腦版滑鼠滾輪可直接捲動左側選單
+    // 強制確保電腦版滑鼠滾輪可直接捲動左側選單（相容 Chrome / Firefox deltaMode）
     if (explorerContent) {
       const onWheel = (evt: WheelEvent) => {
         if (explorerContent.scrollHeight <= explorerContent.clientHeight) return
         if (evt.deltaY !== 0) {
-          explorerContent.scrollTop += evt.deltaY
+          let dy = evt.deltaY
+          if (evt.deltaMode === 1) dy *= 32
+          else if (evt.deltaMode === 2) dy *= explorerContent.clientHeight
+          explorerContent.scrollTop += dy
           evt.preventDefault()
+          evt.stopPropagation()
         }
       }
-      explorerContent.addEventListener("wheel", onWheel, { passive: false })
-      window.addCleanup(() => explorerContent.removeEventListener("wheel", onWheel))
+      explorer.addEventListener("wheel", onWheel, { passive: false })
+      window.addCleanup(() => explorer.removeEventListener("wheel", onWheel))
     }
 
     // Set up event handlers

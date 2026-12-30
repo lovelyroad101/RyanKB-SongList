@@ -53,11 +53,27 @@ pre > code > [data-line] {
   padding-left: 0.75rem !important;
 }
 
-/* 手機版 Explorer：依目前展開內容最寬字數自動伸縮（保留右側原頁面，上限 85vw） */
+/* 手機版 Explorer：不用 transform（避免破壞手機觸控滑動），依列表最寬字數自動伸縮（上限 85vw） */
 @media all and (max-width: 800px) {
+  html.mobile-no-scroll,
+  html.mobile-no-scroll body {
+    overflow: hidden !important;
+    height: 100dvh !important;
+  }
   .explorer {
     overflow: visible !important;
     max-height: none !important;
+  }
+  .explorer.collapsed > .explorer-content {
+    display: none !important;
+    transform: none !important;
+    transition: none !important;
+  }
+  .explorer:not(.collapsed) > .explorer-content {
+    display: block !important;
+    transform: none !important;
+    transition: none !important;
+    visibility: visible !important;
   }
   .explorer .explorer-content {
     position: fixed !important;
