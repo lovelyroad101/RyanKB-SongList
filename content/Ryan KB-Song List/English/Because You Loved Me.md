@@ -5,7 +5,7 @@ cssclasses:
 tags:
   - Singer/StephanieH/C
   - Style/56/60
-  - 原Key/Db
+  - ORG_KEY/Db
   - Celine_Dion
 org_artist:
   - Celine Dion
@@ -22,7 +22,6 @@ yt_link: https://music.youtube.com/watch?v=dxQrwl1rC9A&si=DAIXDMZn002P3idr
 > 
 > - 🥁 Unplugged Pop - 56 (BPM: 60)
 
-![[assets/Because You Loved Me.png]]
 
 ```Note
 [AC 1]

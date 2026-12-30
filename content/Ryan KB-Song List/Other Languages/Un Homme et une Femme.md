@@ -3,7 +3,7 @@ title: Un Homme et une Femme - 原唱
 cssclasses:
   - two-col
 tags:
-  - 原Key/E
+  - ORG_KEY/E
   - Singer/StephanieH/E
 org_artist:
   - 
@@ -21,12 +21,9 @@ yt_link:
 > - 🥁 Style - 0109/120
 >   -Piano
 
-```Note
-[Lyrics]
-```
-
+![[Un Homme et une Femme-1798540194454.png]]
 ---
 
 ```Lyrics
-![[assets/Screenshot_2026_1224_142821.png]]
+
 ```

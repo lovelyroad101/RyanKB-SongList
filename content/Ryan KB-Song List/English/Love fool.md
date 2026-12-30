@@ -1,10 +1,25 @@
 ---
-title: Love fool
+title: Love fool - The Cardigans
 cssclasses:
   - two-col
 tags:
+  - The_Cardigans
+  - ORG_KEY/C
   - Style/173/112
+org_artist:
+  - The Cardigans
 ---
+> [!info] 
+> - 原唱： <a href="/tags/The_Cardigans.html">The Cardigans</a> (原 Key: C) &nbsp; [🎧 原曲聆聽]()
+> 
+> <hr style="margin: 0.5em 0; border: none; border-top: 1px solid currentColor; opacity: 0.2;">
+> 
+> - **🎤 演唱：** [[]] ()
+> 
+> <hr style="margin: 0.5em 0; border: none; border-top: 1px solid currentColor; opacity: 0.2;">
+> 
+> - 🥁 Style - 173 (BPM: 112)
+
 ```Note
 0173 112  B -3
 原C -> -3

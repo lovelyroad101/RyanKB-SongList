@@ -2,7 +2,7 @@
 title: Always on my mind - Elvis Presley
 tags:
   - Style/24/85
-  - 原Key/G
+  - ORG_KEY/G
   - Elvis_Presley
 org_artist:
   - Elvis Presley
@@ -21,15 +21,12 @@ cssclasses:
 > 
 > - 🥁 GoldSlowBeat - 24 (BPM: 85)
 
-![[assets/Always on my mind.png]]
 
 ```Note
-- Intr ：
-- Ver. ：
-- PrC.：
-- C.    ：
-- Brg ：
-- Otr ：
+|||||
+|||||
+|||||
+|||||
 ```
 
 ---

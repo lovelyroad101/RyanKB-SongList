@@ -4,7 +4,7 @@ tags:
   - Singer/虹竹/Eb
   - Style/237/105
   - Style/56/95
-  - 原Key/Eb
+  - ORG_KEY/Eb
   - Amy_Winehouse
 org_artist:
   - Amy Winehouse
@@ -24,15 +24,11 @@ cssclasses:
 > - 🥁 CountryFlyer - 237 (BPM: 105)
 > - 🥁 Unplugged Pop - 56 (BPM: 95)
 
-![[assets/Valerie.png]]
-
 ```Note
-- Intr ：
-- Ver. ：
-- PrC.：
-- C.    ：
-- Brg ：
-- Otr ：
+|||||
+|||||
+|||||
+|||||
 ```
 
 ---

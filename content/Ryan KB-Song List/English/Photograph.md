@@ -4,7 +4,7 @@ tags:
   - Singer/StephanieH/E
   - Singer/虹竹/E
   - Style/Piano
-  - 原Key/E
+  - ORG_KEY/E
   - Ed_Sheeran
 org_artist:
   - Ed Sheeran
@@ -23,8 +23,6 @@ cssclasses:
 > <hr style="margin: 0.5em 0; border-color: rgba(255,255,255,0.2);">
 > 
 > - 🎹 Piano
-
-![[assets/Photograph.png]]
 
 ```Note
 1 1 7 1 5 4 3 1 1 7 1 5 4 3

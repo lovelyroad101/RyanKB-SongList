@@ -4,7 +4,7 @@ tags:
   - Singer/StephanieH/Db
   - Singer/虹竹/D
   - Style/Piano
-  - 原Key/D
+  - ORG_KEY/D
   - Daniel_Caesar
 org_artist:
   - Daniel Caesar
@@ -27,15 +27,11 @@ cssclasses:
 > - 🎹 Piano
 > - 0053 70
 
-![[assets/Best Part.png]]
-
 ```Note
-- Intr ：
-- Ver. ：
-- PrC.：
-- C.    ：
-- Brg ：
-- Otr ：
+|||||
+|||||
+|||||
+|||||
 ```
 
 ---

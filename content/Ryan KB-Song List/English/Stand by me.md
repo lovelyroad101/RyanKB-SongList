@@ -27,15 +27,11 @@ cssclasses:
 > - 🥁 Due Beat - 48 (BPM: 120)
 > - 🥁 Gold Bossa - 302 (BPM: 120)
 
-![[assets/Stand by me.png]]
-
 ```Note
-- Intr ：
-- Ver. ：
-- PrC.：
-- C.    ：
-- Brg ：
-- Otr ：
+|||||
+|||||
+|||||
+|||||
 ```
 
 ---

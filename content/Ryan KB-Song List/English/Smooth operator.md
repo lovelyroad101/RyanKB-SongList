@@ -3,7 +3,7 @@ title: Smooth Operator - Sade
 tags:
   - Singer/虹竹/F
   - Style/108/120
-  - 原Key/F
+  - ORG_KEY/F
   - Singer/StephanieH/F
   - Sade
 org_artist:
@@ -23,8 +23,6 @@ cssclasses:
 > <hr style="margin: 0.5em 0; border-color: rgba(255,255,255,0.2);">
 > 
 > - 🥁 Orch Bossa - 108 (BPM: 120)
-
-![[assets/Smooth operator.png]]
 
 ```Note
 671235671756

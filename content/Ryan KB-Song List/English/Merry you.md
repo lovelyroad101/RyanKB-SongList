@@ -5,7 +5,7 @@ tags:
   - Singer/小丰/F
   - Singer/虹竹/Gb
   - Style/43/130
-  - 原Key/F
+  - ORG_KEY/F
   - Bruno_Mars
 org_artist:
   - Bruno Mars
@@ -26,15 +26,11 @@ cssclasses:
 > 
 > - 🥁 Eric Beat - 43 (BPM: 130)
 
-![[assets/Merry you.png]]
-
 ```Note
-- Intr ：
-- Ver. ：
-- PrC.：
-- C.    ：
-- Brg ：
-- Otr ：
+|||||
+|||||
+|||||
+|||||
 ```
 
 ---

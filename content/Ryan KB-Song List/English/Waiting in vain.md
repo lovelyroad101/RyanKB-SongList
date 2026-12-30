@@ -2,7 +2,7 @@
 title: Waiting In Vain - Bob Marley
 tags:
   - Style/229/65
-  - 原Key/Ab
+  - ORG_KEY/Ab
   - Bob_Marley
 org_artist:
   - Bob Marley
@@ -21,15 +21,11 @@ cssclasses:
 > 
 > - 🥁 Reggae - 229 (BPM: 65)
 
-![[assets/Waiting in vain.png]]
-
 ```Note
-- Intr ：
-- Ver. ：
-- PrC.：
-- C.    ：
-- Brg ：
-- Otr ：
+|||||
+|||||
+|||||
+|||||
 ```
 
 ---

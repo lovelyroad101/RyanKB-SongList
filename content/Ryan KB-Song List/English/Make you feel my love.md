@@ -4,7 +4,7 @@ tags:
   - Singer/StephanieH/Bb
   - Singer/虹竹/C
   - Style/Piano
-  - 原Key/Bb
+  - ORG_KEY/Bb
   - Adele
   - Singer/Djavan/Bb
 org_artist:
@@ -26,15 +26,11 @@ cssclasses:
 > 
 > - 🎹 Piano
 
-![[assets/Make you feel my love.png]]
-
 ```Note
-- Intr ：
-- Ver. ：
-- PrC.：
-- C.    ：
-- Brg ：
-- Otr ：
+|||||
+|||||
+|||||
+|||||
 ```
 
 ---

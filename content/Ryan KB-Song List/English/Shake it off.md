@@ -3,7 +3,7 @@ title: Shake It Off - Taylor Swift
 tags:
   - Singer/StephanieH/Eb
   - Style/74/111
-  - 原Key/Ab
+  - ORG_KEY/Ab
   - Taylor_Swift
 org_artist:
   - Taylor Swift
@@ -22,15 +22,11 @@ cssclasses:
 > 
 > - 🥁 Big Band Med - 74 (BPM: 111)
 
-![[assets/Shake it off.png]]
-
 ```Note
-- Intr ：
-- Ver. ：
-- PrC.：
-- C.    ：
-- Brg ：
-- Otr ：
+|||||
+|||||
+|||||
+|||||
 ```
 
 ---

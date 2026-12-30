@@ -2,7 +2,7 @@
 title: Careless Whisper - George Michael
 tags:
   - Style/47/77
-  - 原Key/F
+  - ORG_KEY/F
   - George_Michael
 org_artist:
   - George Michael
@@ -20,8 +20,6 @@ cssclasses:
 > <hr style="margin: 0.5em 0; border-color: rgba(255,255,255,0.2);">
 > 
 > - 🥁 Night Ballad - 47 (BPM: 77)
-
-![[assets/Careless Wisper.png]]
 
 ```Note
 **Mute ACC 4**

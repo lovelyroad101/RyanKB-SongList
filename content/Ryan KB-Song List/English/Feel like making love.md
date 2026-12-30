@@ -6,7 +6,7 @@ tags:
   - Singer/虹竹/F
   - Style/48/85
   - Style/67/85
-  - 原Key/Eb
+  - ORG_KEY/Eb
   - Roberta_Flack
   - Singer/Ryan/E
 org_artist:
@@ -29,15 +29,11 @@ cssclasses:
 > - 🥁 CibizBoogalo - 48 (BPM: 85)
 > - 🥁 Funky Jazz 1 - 67 (BPM: 85)
 
-![[assets/Feel like making love.png]]
-
 ```Note
-- Intr ：
-- Ver. ：
-- PrC.：
-- C.    ：
-- Brg ：
-- Otr ：
+|||||
+|||||
+|||||
+|||||
 ```
 
 ---

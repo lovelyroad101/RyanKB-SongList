@@ -4,7 +4,7 @@ tags:
   - Singer/StephanieH/D
   - Singer/小丰/Gb
   - Style/53/80
-  - 原Key/D
+  - ORG_KEY/D
   - Ed_Sheeran
 org_artist:
   - Ed Sheeran
@@ -25,15 +25,11 @@ cssclasses:
 > 
 > - 🥁 UnpluggedBld - 53 (BPM: 80)
 
-![[assets/Thinking out loud.png]]
-
 ```Note
-- Intr ：
-- Ver. ：
-- PrC.：
-- C.    ：
-- Brg ：
-- Otr ：
+|||||
+|||||
+|||||
+|||||
 ```
 
 ---

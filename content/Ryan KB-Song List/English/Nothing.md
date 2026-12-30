@@ -3,7 +3,7 @@ title: Nothing - Bruno Major
 tags:
   - Singer/StephanieH/D
   - Style/Piano
-  - 原Key/D
+  - ORG_KEY/D
   - Bruno_Major
 org_artist:
   - Bruno Major
@@ -22,15 +22,11 @@ cssclasses:
 > 
 > - 🎹 Piano
 
-![[assets/Nothing.png]]
-
 ```Note
-- Intr ：
-- Ver. ：
-- PrC.：
-- C.    ：
-- Brg ：
-- Otr ：
+|||||
+|||||
+|||||
+|||||
 ```
 
 ---

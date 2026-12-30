@@ -1,7 +1,7 @@
 ---
 title: I Don't Want to Miss a Thing - Aerosmith
 tags:
-  - 原Key/D
+  - ORG_KEY/D
   - Style/40/60
   - Aerosmith
   - Singer/小丰/F
@@ -21,8 +21,6 @@ cssclasses:
 > <hr style="margin: 0.5em 0; border-color: rgba(255,255,255,0.2);">
 > 
 > - 🥁 Gold Beat - 40 (BPM: 60)
-
-![[assets/Don’t wanna miss a thing.png]]
 
 ```Note
 - Intr ：[Piano]

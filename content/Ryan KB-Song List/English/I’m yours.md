@@ -6,7 +6,7 @@ tags:
   - Singer/虹竹/E
   - Style/227/75
   - Style/201/75
-  - 原Key/B
+  - ORG_KEY/B
   - Jason_Mraz
 org_artist:
   - Jason Mraz
@@ -28,15 +28,11 @@ cssclasses:
 > - 🥁 Lazy Reggae - 227 (BPM: 75)
 > - 🥁 That's Mambo - 201 (BPM: 75)
 
-![[assets/I’m yours.png]]
-
 ```Note
-- Intr ：
-- Ver. ：
-- PrC.：
-- C.    ：
-- Brg ：
-- Otr ：
+|||||
+|||||
+|||||
+|||||
 ```
 
 ---

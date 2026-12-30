@@ -3,7 +3,7 @@ title: Don't Worry Be Happy - Bobby McFerrin
 tags:
   - Singer/StephanieH/C
   - Style/244/130
-  - 原Key/B
+  - ORG_KEY/B
   - Bobby_McFerrin
 org_artist:
   - Bobby McFerrin
@@ -22,15 +22,11 @@ cssclasses:
 > 
 > - 🥁 Fox Band - 244 (BPM: 130)
 
-![[assets/Don't worry be happy.png]]
-
 ```Note
-- Intr ：
-- Ver. ：
-- PrC.：
-- C.    ：
-- Brg ：
-- Otr ：
+|||||
+|||||
+|||||
+|||||
 ```
 
 ---

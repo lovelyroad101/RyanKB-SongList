@@ -5,7 +5,7 @@ tags:
   - Singer/虹竹/Gb
   - Singer/小丰/F
   - Style/302/126
-  - 原Key/Db
+  - ORG_KEY/Db
   - Bertie_Higgins
 org_artist:
   - Bertie Higgins
@@ -25,8 +25,6 @@ cssclasses:
 > <hr style="margin: 0.5em 0; border-color: rgba(255,255,255,0.2);">
 > 
 > - 🥁 Gold Bossa - 302 (BPM: 126)
-
-![[assets/Casablanca.png]]
 
 ```Note
 **In 23613 7213**

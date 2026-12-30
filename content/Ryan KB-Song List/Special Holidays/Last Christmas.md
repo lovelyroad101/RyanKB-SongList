@@ -1,13 +1,27 @@
 ---
-title: Last Christmas
+title: Last Christmas - Wham!
 tags:
+  - Wham!
   - 丰
   - ３
 style: "[0093]"
 bpm: "108"
 cssclasses:
   - two-col
+org_artist:
+  - Wham!
 ---
+> [!info] 
+> - 原唱： <a href="/tags/Wham!.html">Wham!</a> (原 Key: 未設定) &nbsp; [🎧 原曲聆聽]()
+> 
+> <hr style="margin: 0.5em 0; border: none; border-top: 1px solid currentColor; opacity: 0.2;">
+> 
+> - **🎤 演唱：** [[]] ()
+> 
+> <hr style="margin: 0.5em 0; border: none; border-top: 1px solid currentColor; opacity: 0.2;">
+> 
+> - 🥁 Style - (BPM: )
+
 ```Note
 ---
 [Lyrics]<br>

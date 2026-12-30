@@ -1,7 +1,7 @@
 ---
 title: Rolling in the Deep - Adele
 tags:
-  - 原Key/Eb
+  - ORG_KEY/Eb
   - Style/128/105
 org_artist: Adele
 yt_link: https://music.youtube.com/watch?v=4ujBQOzs6Lw&si=hRfGH0Jl4vixZwQw
@@ -18,8 +18,6 @@ cssclasses:
 > <hr style="margin: 0.5em 0; border-color: rgba(255,255,255,0.2);">
 > 
 > - 🥁 Rolling Rock - 128 (BPM: 105)
-
-![[assets/Rolling In the Deep.png]]
 
 ```Note
 - Intr ：[1-1]

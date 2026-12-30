@@ -5,7 +5,7 @@ tags:
   - Singer/小丰/Db
   - Singer/虹竹/Eb
   - Style/110/100
-  - 原Key/C
+  - ORG_KEY/C
   - Lisa_Ono
 org_artist:
   - Lisa Ono
@@ -26,15 +26,11 @@ cssclasses:
 > 
 > - 🥁 Club Bossa - 110 (BPM: 100)
 
-![[assets/I wish you love.png]]
-
 ```Note
-- Intr ：
-- Ver. ：
-- PrC.：
-- C.    ：
-- Brg ：
-- Otr ：
+|||||
+|||||
+|||||
+|||||
 ```
 
 ---

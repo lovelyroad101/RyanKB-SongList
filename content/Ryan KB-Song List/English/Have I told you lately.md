@@ -4,7 +4,7 @@ tags:
   - Singer/StephanieH/Bb
   - Singer/小丰/Bb
   - Style/31/70
-  - 原Key/Bb
+  - ORG_KEY/Bb
   - Rod_Stewart
 org_artist:
   - Rod Stewart
@@ -24,15 +24,11 @@ cssclasses:
 > 
 > - 🥁 Gold MedBeat - 31 (BPM: 70)
 
-![[assets/Have I told you lately.png]]
-
 ```Note
-- Intr ：
-- Ver. ：
-- PrC.：
-- C.    ：
-- Brg ：
-- Otr ：
+|||||
+|||||
+|||||
+|||||
 ```
 
 ---

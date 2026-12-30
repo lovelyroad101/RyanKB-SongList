@@ -2,7 +2,7 @@
 title: Yesterday - The Beatles
 tags:
   - Style/Piano
-  - 原Key/F
+  - ORG_KEY/F
   - The_Beatles
 org_artist:
   - The Beatles
@@ -21,15 +21,11 @@ cssclasses:
 > 
 > - 🎹 Piano
 
-![[assets/Yesterday.png]]
-
 ```Note
-- Intr ：
-- Ver. ：
-- PrC.：
-- C.    ：
-- Brg ：
-- Otr ：
+|||||
+|||||
+|||||
+|||||
 ```
 
 ---

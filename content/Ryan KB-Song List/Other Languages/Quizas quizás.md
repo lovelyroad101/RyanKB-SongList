@@ -2,7 +2,7 @@
 title: Quizás, Quizás, Quizás (Bolero) - Nat King Cole
 tags:
   - Style/202/100
-  - 原Key/F
+  - ORG_KEY/F
   - Nat_King_Cole
 org_artist:
   - Nat King Cole
@@ -20,8 +20,6 @@ cssclasses:
 > <hr style="margin: 0.5em 0; border-color: rgba(255,255,255,0.2);">
 > 
 > - 🥁 Bachata - 202 (BPM: 100)
-
-![[assets/Quizas quizás.png]]
 
 ```Note
 6…2.3M.

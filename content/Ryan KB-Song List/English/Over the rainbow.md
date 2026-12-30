@@ -4,7 +4,7 @@ tags:
   - Singer/StephanieH/G
   - Singer/虹竹/C
   - Style/Piano
-  - 原Key/C
+  - ORG_KEY/C
   - Israel_IZ_Kamakawiwoʻole
 org_artist:
   - Israel "IZ" Kamakawiwoʻole
@@ -24,15 +24,11 @@ cssclasses:
 > 
 > - 🎹 Piano
 
-![[assets/Over the rainbow.png]]
-
 ```Note
-- Intr ：
-- Ver. ：
-- PrC.：
-- C.    ：
-- Brg ：
-- Otr ：
+|||||
+|||||
+|||||
+|||||
 ```
 
 ---

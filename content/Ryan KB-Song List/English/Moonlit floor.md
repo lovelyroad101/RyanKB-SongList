@@ -3,7 +3,7 @@ title: Moonlit Floor (Kiss Me) - LISA
 tags:
   - Singer/StephanieH/Eb
   - Style/159/112
-  - 原Key/Eb
+  - ORG_KEY/Eb
   - LISA
 org_artist:
   - LISA
@@ -22,11 +22,8 @@ cssclasses:
 > 
 > - 🥁 Ladies Dance - 159 (BPM: 112)
 
-![[assets/Moonlit floor.png]]
-
 ```Note
 1…1….2…4m…
-
 
 - Intr ：
 - Ver. ：

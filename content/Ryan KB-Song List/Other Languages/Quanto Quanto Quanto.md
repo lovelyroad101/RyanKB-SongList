@@ -4,7 +4,7 @@ tags:
   - Singer/StephanieH/F
   - Singer/虹竹/F
   - Style/151/100
-  - 原Key/C
+  - ORG_KEY/C
   - Engelbert_Humperdinck
 org_artist:
   - Engelbert Humperdinck
@@ -25,15 +25,11 @@ cssclasses:
 > - 🥁 Volare Gipsy - 151 (BPM: 100)
 > -   soft mambo - 201 80
 
-![[assets/Quanto Quanto Quanto.png]]
-
 ```Note
-- Intr ：
-- Ver. ：
-- PrC.：
-- C.    ：
-- Brg ：
-- Otr ：
+|||||
+|||||
+|||||
+|||||
 ```
 
 ---

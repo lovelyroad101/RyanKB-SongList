@@ -3,7 +3,7 @@ title: Killing Me Softly with His Song - Fugees
 tags:
   - Singer/小丰/Ab
   - Style/178/95
-  - 原Key/G
+  - ORG_KEY/G
   - Fugees
 org_artist:
   - Fugees
@@ -22,15 +22,11 @@ cssclasses:
 > 
 > - 🥁 Now Hip Hop - 178 (BPM: 95)
 
-![[assets/Killing me softly.png]]
-
 ```Note
-- Intr ：
-- Ver. ：
-- PrC.：
-- C.    ：
-- Brg ：
-- Otr ：
+|||||
+|||||
+|||||
+|||||
 ```
 
 ---

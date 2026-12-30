@@ -4,7 +4,7 @@ tags:
   - Singer/StephanieH/G
   - Singer/小丰/A
   - Style/158/100
-  - 原Key/A
+  - ORG_KEY/A
   - ABBA
 org_artist:
   - ABBA
@@ -24,15 +24,11 @@ cssclasses:
 > 
 > - 🥁 Gold Disco - 158 (BPM: 100)
 
-![[assets/Dancing Queen.png]]
-
 ```Note
-- Intr ：
-- Ver. ：
-- PrC.：
-- C.    ：
-- Brg ：
-- Otr ：
+|||||
+|||||
+|||||
+|||||
 ```
 
 ---

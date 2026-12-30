@@ -3,7 +3,7 @@ title: C’est si bon - 原唱
 cssclasses:
   - two-col
 tags:
-  - 原Key/Ab
+  - ORG_KEY/Ab
   - Singer/StephanieH/F
 org_artist:
   - 
@@ -20,12 +20,10 @@ yt_link:
 > 
 > - 🥁 Style - 079/108
 
-```Note
-[Lyrics]
-```
+![[C’est si bon-1798540177967.png]]
 
 ---
 
 ```Lyrics
-![[assets/Screenshot_2026_1224_121105.png]]
+
 ```

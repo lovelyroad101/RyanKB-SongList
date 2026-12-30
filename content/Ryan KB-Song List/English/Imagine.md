@@ -3,7 +3,7 @@ title: Imagine - John Lennon
 tags:
   - Singer/虹竹/E
   - Style/Piano
-  - 原Key/C
+  - ORG_KEY/C
   - John_Lennon
 org_artist:
   - John Lennon
@@ -22,15 +22,11 @@ cssclasses:
 > 
 > - 🎹 Piano
 
-![[assets/Imagine.png]]
-
 ```Note
-- Intr ：
-- Ver. ：
-- PrC.：
-- C.    ：
-- Brg ：
-- Otr ：
+|||||
+|||||
+|||||
+|||||
 ```
 
 ---

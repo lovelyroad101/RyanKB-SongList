@@ -4,7 +4,7 @@ tags:
   - Singer/小丰/Db
   - Singer/虹竹/D
   - Style/50/88
-  - 原Key/C
+  - ORG_KEY/C
   - Maroon_5
 org_artist:
   - Maroon 5
@@ -24,15 +24,11 @@ cssclasses:
 > 
 > - 🥁 Acoustic Bld - 50 (BPM: 88)
 
-![[assets/Sunday morning.png]]
-
 ```Note
-- Intr ：
-- Ver. ：
-- PrC.：
-- C.    ：
-- Brg ：
-- Otr ：
+|||||
+|||||
+|||||
+|||||
 ```
 
 ---

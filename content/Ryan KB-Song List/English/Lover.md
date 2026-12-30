@@ -21,15 +21,11 @@ cssclasses:
 > 
 > - 🥁 6.8 Pop - 51 (BPM: 103)
 
-![[assets/Lover.png]]
-
 ```Note
-- Intr ：
-- Ver. ：
-- PrC.：
-- C.    ：
-- Brg ：
-- Otr ：
+|||||
+|||||
+|||||
+|||||
 ```
 
 ---

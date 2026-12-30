@@ -3,7 +3,7 @@ title: Feliz Navidad - JoseFeliciano
 tags:
   - Singer/小丰/F
   - Style/110/120
-  - 原Key/D
+  - ORG_KEY/D
   - JoseFeliciano
 org_artist:
   - JoseFeliciano
@@ -22,15 +22,11 @@ cssclasses:
 > 
 > - 🥁 Club Bossa - 110 (BPM: 120)
 
-![[assets/Feliz navidad.png]]
-
 ```Note
-- Intr ：
-- Ver. ：
-- PrC.：
-- C.    ：
-- Brg ：
-- Otr ：
+|||||
+|||||
+|||||
+|||||
 ```
 
 ---

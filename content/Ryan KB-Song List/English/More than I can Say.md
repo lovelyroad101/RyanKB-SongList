@@ -1,7 +1,7 @@
 ---
 title: More Than I Can Say - Leo Sayer
 tags:
-  - 原Key/Bb
+  - ORG_KEY/Bb
   - Style/31/97
   - Leo_Sayer
 org_artist:

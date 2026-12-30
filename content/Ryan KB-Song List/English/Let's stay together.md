@@ -3,7 +3,7 @@ title: Let's Stay Together - Al Green
 tags:
   - Singer/StephanieH/G
   - Style/56/100
-  - 原Key/F
+  - ORG_KEY/F
   - Al_Green
 org_artist:
   - Al Green
@@ -22,15 +22,11 @@ cssclasses:
 > 
 > - 🥁 Unplugged Pop - 56 (BPM: 100)
 
-![[assets/Let's stay together.png]]
-
 ```Note
-- Intr ：
-- Ver. ：
-- PrC.：
-- C.    ：
-- Brg ：
-- Otr ：
+|||||
+|||||
+|||||
+|||||
 ```
 
 ---

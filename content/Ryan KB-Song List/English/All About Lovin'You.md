@@ -1,11 +1,25 @@
 ---
-title: All About Lovin'You
+title: All About Lovin'You - Bon Jovi
 cssclasses:
   - two-col
-tags: []
+tags:
+  - Bon_Jovi
+  - ORG_KEY/G
+org_artist:
+  - Bon Jovi
 ---
+> [!info] 
+> - 原唱： <a href="/tags/Bon_Jovi.html">Bon Jovi</a> (原 Key: G) &nbsp; [🎧 原曲聆聽]()
+> 
+> <hr style="margin: 0.5em 0; border: none; border-top: 1px solid currentColor; opacity: 0.2;">
+> 
+> - **🎤 演唱：** [[]] ()
+> 
+> <hr style="margin: 0.5em 0; border: none; border-top: 1px solid currentColor; opacity: 0.2;">
+> 
+> - 🥁 Style - (BPM: )
+
 ```Note
-ORG (G)
 [In]
 1...7...7b...4...
 [V.]

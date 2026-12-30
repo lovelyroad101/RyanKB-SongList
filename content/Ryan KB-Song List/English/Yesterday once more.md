@@ -4,7 +4,7 @@ tags:
   - Singer/小丰/G
   - Singer/虹竹/G
   - Style/50/85
-  - 原Key/E
+  - ORG_KEY/E
   - The_Carpenters
 org_artist:
   - The Carpenters
@@ -24,15 +24,11 @@ cssclasses:
 > 
 > - 🥁 Acoustic Bld - 50 (BPM: 85)
 
-![[assets/Yesterday once more.png]]
-
 ```Note
-- Intr ：
-- Ver. ：
-- PrC.：
-- C.    ：
-- Brg ：
-- Otr ：
+|||||
+|||||
+|||||
+|||||
 ```
 
 ---

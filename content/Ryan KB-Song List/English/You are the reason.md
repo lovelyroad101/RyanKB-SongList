@@ -4,7 +4,7 @@ tags:
   - Singer/StephanieH/Db
   - Singer/虹竹/D
   - Style/Piano
-  - 原Key/Bb
+  - ORG_KEY/Bb
   - Calum_Scott
 org_artist:
   - Calum Scott
@@ -24,15 +24,11 @@ cssclasses:
 > 
 > - 🎹 Piano
 
-![[assets/You are the reason.png]]
-
 ```Note
-- Intr ：
-- Ver. ：
-- PrC.：
-- C.    ：
-- Brg ：
-- Otr ：
+|||||
+|||||
+|||||
+|||||
 ```
 
 ---

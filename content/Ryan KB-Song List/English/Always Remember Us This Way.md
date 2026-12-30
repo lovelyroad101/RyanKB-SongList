@@ -4,7 +4,7 @@ tags:
   - Singer/StephanieH/B
   - Singer/虹竹/C
   - Style/50/65
-  - 原Key/C
+  - ORG_KEY/C
   - Lady_Gaga
 org_artist:
   - Lady Gaga
@@ -24,7 +24,6 @@ cssclasses:
 > 
 > - 🥁 Acoustic Bld - 50 (BPM: 69
 
-![[assets/Always Remember Us This Way.png]]
 
 ```Note
 - Intr ：

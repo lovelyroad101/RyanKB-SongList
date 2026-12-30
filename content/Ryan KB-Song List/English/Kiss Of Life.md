@@ -3,7 +3,7 @@ title: Kiss of Life - Sade
 tags:
   - Singer/StephanieH/B
   - Style/21/98
-  - 原Key/A
+  - ORG_KEY/A
   - Sade
 org_artist:
   - Sade
@@ -21,8 +21,6 @@ cssclasses:
 > <hr style="margin: 0.5em 0; border-color: rgba(255,255,255,0.2);">
 > 
 > - 🥁 Sky Beat - 21 (BPM: 98)
-
-![[assets/Kiss Of Life.png]]
 
 ```Note
 1…1…6…6…4.3.2…6….

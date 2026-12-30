@@ -5,7 +5,7 @@ tags:
   - Singer/小丰/C
   - Singer/虹竹/C
   - Style/Piano
-  - 原Key/Ab
+  - ORG_KEY/Ab
   - Ed_Sheeran
 org_artist:
   - Ed Sheeran
@@ -29,15 +29,11 @@ cssclasses:
 > - Sync Start
 >   V 1/2 [V1] UNMUTE DR BA
 
-![[assets/Perfect.png]]
-
 ```Note
-- Intr ：
-- Ver. ：
-- PrC.：
-- C.    ：
-- Brg ：
-- Otr ：
+|||||
+|||||
+|||||
+|||||
 ```
 
 ---

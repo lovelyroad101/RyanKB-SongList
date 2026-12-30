@@ -3,7 +3,7 @@ title: BIRDS OF A FEATHER - Billie Eilish
 tags:
   - Singer/StephanieH/C
   - Style/154/106
-  - 原Key/D
+  - ORG_KEY/D
   - Billie_Eilish
 org_artist:
   - Billie Eilish
@@ -21,8 +21,6 @@ cssclasses:
 > <hr style="margin: 0.5em 0; border-color: rgba(255,255,255,0.2);">
 > 
 > - 🥁 Jamiro Dance - 154 (BPM: 106)
-
-![[assets/BIRDS OF A FEATHER.png]]
 
 ```Note
 151757171757

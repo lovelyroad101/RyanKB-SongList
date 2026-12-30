@@ -1,7 +1,7 @@
 ---
 title: Lost Stars - Adam Levine
 tags:
-  - 原Key/F
+  - ORG_KEY/F
   - Singer/StephanieH/C
   - Singer/虹竹/Eb
   - Style/27/80
@@ -24,15 +24,11 @@ cssclasses:
 > 
 > - 🥁 Slow Beat - 27 (BPM: 80)
 
-![[assets/Lost star.png]]
-
 ```Note
-- Intr ：
-- Ver. ：
-- PrC.：
-- C.    ：
-- Brg ：
-- Otr ：
+|||||
+|||||
+|||||
+|||||
 ```
 
 ---

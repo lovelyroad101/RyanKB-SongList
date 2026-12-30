@@ -3,7 +3,7 @@ title: Right Here Waiting - Richard Marx
 tags:
   - Singer/小丰/C
   - Style/Piano
-  - 原Key/C
+  - ORG_KEY/C
   - Richard_Marx
 org_artist:
   - Richard Marx
@@ -22,15 +22,11 @@ cssclasses:
 > 
 > - 🎹 Piano
 
-![[assets/Right here waiting.png]]
-
 ```Note
-- Intr ：
-- Ver. ：
-- PrC.：
-- C.    ：
-- Brg ：
-- Otr ：
+|||||
+|||||
+|||||
+|||||
 ```
 
 ---

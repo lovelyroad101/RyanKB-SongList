@@ -5,7 +5,7 @@ tags:
   - Singer/小丰/C
   - Singer/虹竹/C
   - Style/56/96
-  - 原Key/Ab
+  - ORG_KEY/Ab
   - Grover_Washington
   - Jr.
 org_artist:
@@ -28,15 +28,11 @@ cssclasses:
 > 
 > - 🥁 Unplugged Pop - 56 (BPM: 96)
 
-![[assets/Just the two of us.png]]
-
 ```Note
-- Intr ：
-- Ver. ：
-- PrC.：
-- C.    ：
-- Brg ：
-- Otr ：
+|||||
+|||||
+|||||
+|||||
 ```
 
 ---

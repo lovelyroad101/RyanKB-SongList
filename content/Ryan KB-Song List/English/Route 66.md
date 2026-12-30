@@ -3,7 +3,7 @@ title: Route 66 - The Rolling Stones
 tags:
   - Singer/小丰/E
   - Style/70/150
-  - 原Key/A
+  - ORG_KEY/A
   - The_Rolling_Stones
 org_artist:
   - The Rolling Stones
@@ -22,15 +22,11 @@ cssclasses:
 > 
 > - 🥁 Swing Fast - 70 (BPM: 150)
 
-![[assets/Route 66.png]]
-
 ```Note
-- Intr ：
-- Ver. ：
-- PrC.：
-- C.    ：
-- Brg ：
-- Otr ：
+|||||
+|||||
+|||||
+|||||
 ```
 
 ---

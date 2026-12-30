@@ -5,7 +5,7 @@ tags:
   - Singer/小丰
   - Singer/虹竹/A
   - Style/74/125
-  - 原Key/C
+  - ORG_KEY/C
   - Frank_Sinatra
 org_artist:
   - Frank Sinatra
@@ -26,15 +26,11 @@ cssclasses:
 > 
 > - 🥁 Big Band Med - 74 (BPM: 125)
 
-![[assets/Fly me to the moon.png]]
-
 ```Note
-- Intr ：
-- Ver. ：
-- PrC.：
-- C.    ：
-- Brg ：
-- Otr ：
+|||||
+|||||
+|||||
+|||||
 ```
 
 ---

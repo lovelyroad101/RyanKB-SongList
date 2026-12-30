@@ -2,7 +2,7 @@
 title: Baby I Love Your Way - Big Mountain
 tags:
   - Style/229/75
-  - 原Key/E
+  - ORG_KEY/E
   - Big_Mountain
 org_artist:
   - Big Mountain
@@ -21,15 +21,12 @@ cssclasses:
 > 
 > - 🥁 Reggae - 229 (BPM: 75)
 
-![[assets/Baby I love your way.png]]
 
 ```Note
-- Intr ：
-- Ver. ：
-- PrC.：
-- C.    ：
-- Brg ：
-- Otr ：
+|||||
+|||||
+|||||
+|||||
 ```
 
 ---

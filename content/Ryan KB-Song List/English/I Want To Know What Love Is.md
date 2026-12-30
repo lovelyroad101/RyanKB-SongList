@@ -1,7 +1,7 @@
 ---
 title: I Want to Know What Love Is - Foreigner
 tags:
-  - 原Key/Gb
+  - ORG_KEY/Gb
   - Foreigner
   - Style/29/80
   - Singer/歐育齊/Ab
@@ -21,8 +21,6 @@ cssclasses:
 > <hr style="margin: 0.5em 0; border-color: rgba(255,255,255,0.2);">
 > 
 > - 🥁 Euro Ballad - 29 (BPM: 80)
-
-![[assets/I Want To Know What Love Is.png]]
 
 ```Note
 - Intr ：

@@ -4,7 +4,7 @@ tags:
   - Singer/StephanieH/C
   - Style/Piano
   - Style/53/90
-  - 原Key/Bb
+  - ORG_KEY/Bb
   - James_Arthur
 org_artist:
   - James Arthur
@@ -24,15 +24,11 @@ cssclasses:
 > - 🎹 Piano
 > - 🥁 UnpluggedBld - 53 (BPM: 90)
 
-![[assets/Just say you won’t let go.png]]
-
 ```Note
-- Intr ：
-- Ver. ：
-- PrC.：
-- C.    ：
-- Brg ：
-- Otr ：
+|||||
+|||||
+|||||
+|||||
 ```
 
 ---

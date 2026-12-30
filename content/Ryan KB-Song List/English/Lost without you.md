@@ -3,7 +3,7 @@ title: Lost Without U - Robin Thicke
 tags:
   - Singer/StephanieH/C
   - Style/205/80
-  - 原Key/C
+  - ORG_KEY/C
   - Robin_Thicke
 org_artist:
   - Robin Thicke
@@ -22,15 +22,11 @@ cssclasses:
 > 
 > - 🥁 CoolMerengue - 205 (BPM: 80)
 
-![[assets/Lost without you.png]]
-
 ```Note
-- Intr ：
-- Ver. ：
-- PrC.：
-- C.    ：
-- Brg ：
-- Otr ：
+|||||
+|||||
+|||||
+|||||
 ```
 
 ---

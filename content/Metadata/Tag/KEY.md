@@ -11,18 +11,18 @@
 - #Eb
 - #E
 - #F
-- #原Key/Gb
-- #原Key/G
-- #原Key/Ab
-- #原Key/A
-- #原Key/Bb
-- #原Key/B 
-- #原Key/C
-- #原Key/Db
-- #原Key/D 
-- #原Key/Eb
-- #原Key/E 
-- #原Key/F
+- #ORG_KEY/Gb
+- #ORG_KEY/G
+- #ORG_KEY/Ab
+- #ORG_KEY/A
+- #ORG_KEY/Bb
+- #ORG_KEY/B 
+- #ORG_KEY/C
+- #ORG_KEY/Db
+- #ORG_KEY/D 
+- #ORG_KEY/Eb
+- #ORG_KEY/E 
+- #ORG_KEY/F
 
 #1️⃣
 #2️⃣

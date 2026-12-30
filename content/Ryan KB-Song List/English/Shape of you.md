@@ -5,7 +5,7 @@ tags:
   - Singer/小丰/E
   - Singer/虹竹/E
   - Style/201/88
-  - 原Key/E
+  - ORG_KEY/E
   - Ed_Sheeran
 org_artist:
   - Ed Sheeran
@@ -27,15 +27,11 @@ cssclasses:
 > - 🥁 That's Mambo - 201 (BPM: 88)
 > - 151. 88
 
-![[assets/Shape of you.png]]
-
 ```Note
-- Intr ：
-- Ver. ：
-- PrC.：
-- C.    ：
-- Brg ：
-- Otr ：
+|||||
+|||||
+|||||
+|||||
 ```
 
 ---

@@ -6,7 +6,7 @@ tags:
   - Singer/小丰/B
   - Style/32/105
   - Style/30/93
-  - 原Key/Eb
+  - ORG_KEY/Eb
   - Bee_Gees
   - Singer/Djavan/Ab
 org_artist:
@@ -30,15 +30,11 @@ cssclasses:
 > - 🥁 Sunshine Pop - 32 (BPM: 105)
 > - 🥁 Killing Beat - 30 (BPM: 93)
 
-![[assets/How deep is your love.png]]
-
 ```Note
-- Intr ：
-- Ver. ：
-- PrC.：
-- C.    ：
-- Brg ：
-- Otr ：
+|||||
+|||||
+|||||
+|||||
 ```
 
 ---

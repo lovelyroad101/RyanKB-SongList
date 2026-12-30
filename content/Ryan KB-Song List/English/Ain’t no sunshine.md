@@ -2,7 +2,7 @@
 title: Ain't No Sunshine - Bill Withers
 tags:
   - Style/231/76
-  - 原Key/C
+  - ORG_KEY/C
   - 原/BillWithers
   - Bill_Withers
 org_artist:
@@ -22,15 +22,12 @@ cssclasses:
 > 
 > - 🥁 Pop Gospel - 231 (BPM: 76)
 
-![[assets/Ain’t no sunshine.png]]
 
 ```Note
-- Intr ：
-- Ver. ：
-- PrC.：
-- C.    ：
-- Brg ：
-- Otr ：
+|||||
+|||||
+|||||
+|||||
 ```
 
 ---

@@ -3,7 +3,7 @@ title: I Don't Want to Talk About It - Rod Stewart
 tags:
   - Singer/StephanieH/B
   - Style/56/64
-  - 原Key/Bb
+  - ORG_KEY/Bb
   - Rod_Stewart
 org_artist:
   - Rod Stewart
@@ -21,8 +21,6 @@ cssclasses:
 > <hr style="margin: 0.5em 0; border-color: rgba(255,255,255,0.2);">
 > 
 > - 🥁 Unplugged Pop - 56 (BPM: 64)
-
-![[assets/I Don't Want To Talk About It.png]]
 
 ```Note
 [In.] [1-1]

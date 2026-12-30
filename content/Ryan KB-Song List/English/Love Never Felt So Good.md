@@ -4,7 +4,7 @@ tags:
   - Singer/StephanieH/F
   - Singer/小丰/G
   - Style/159/118
-  - 原Key/F
+  - ORG_KEY/F
   - Michael_Jackson
 org_artist:
   - Michael Jackson
@@ -24,15 +24,11 @@ cssclasses:
 > 
 > - 🥁 Ladies Dance - 159 (BPM: 118)
 
-![[assets/Love Never Felt So Good.png]]
-
 ```Note
-- Intr ：
-- Ver. ：
-- PrC.：
-- C.    ：
-- Brg ：
-- Otr ：
+|||||
+|||||
+|||||
+|||||
 ```
 
 ---

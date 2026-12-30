@@ -4,7 +4,7 @@ tags:
   - Singer/小丰/A
   - Singer/StephanieH/G
   - Style/81/125
-  - 原Key/D
+  - ORG_KEY/D
   - Bobby_Helms
 org_artist:
   - Bobby Helms
@@ -24,15 +24,11 @@ cssclasses:
 > 
 > - 🥁 Swingin - 81 (BPM: 125)
 
-![[assets/Jingle bell rock.png]]
-
 ```Note
-- Intr ：
-- Ver. ：
-- PrC.：
-- C.    ：
-- Brg ：
-- Otr ：
+|||||
+|||||
+|||||
+|||||
 ```
 
 ---

@@ -12,6 +12,11 @@
 }
 .explorer .folder-outer { min-width: max-content; }
 
+/* 隱藏 Note / Lyrics 等程式碼區塊左側行號 */
+code[data-line-numbers] > [data-line]::before {
+  display: none !important;
+}
+
 /* 修正 Quartz v4.5.2 手機版 Explorer 被 overflow: hidden 鎖死無法上下/左右滑動 */
 @media all and (max-width: 800px) {
   .explorer .explorer-content {

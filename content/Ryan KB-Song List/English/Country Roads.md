@@ -3,7 +3,7 @@ title: Take Me Home, Country Roads - John Denver
 tags:
   - Singer/虹竹/E
   - Style/237/80
-  - 原Key/A
+  - ORG_KEY/A
   - John_Denver
 org_artist:
   - John Denver
@@ -22,15 +22,11 @@ cssclasses:
 > 
 > - 🥁 CountryFlyer - 237 (BPM: 80)
 
-![[assets/Country Roads.png]]
-
 ```Note
-- Intr ：
-- Ver. ：
-- PrC.：
-- C.    ：
-- Brg ：
-- Otr ：
+|||||
+|||||
+|||||
+|||||
 ```
 
 ---

@@ -3,7 +3,7 @@ title: Top Of The World - The Carpenters
 tags:
   - Singer/StephanieH/Bb
   - Style/285/184
-  - 原Key/Bb
+  - ORG_KEY/Bb
   - The_Carpenters
 org_artist:
   - The Carpenters
@@ -22,15 +22,11 @@ cssclasses:
 > 
 > - 🥁 Gold Foxtrot - 285 (BPM: 184)
 
-![[assets/Top of The World.png]]
-
 ```Note
-- Intr ：
-- Ver. ：
-- PrC.：
-- C.    ：
-- Brg ：
-- Otr ：
+|||||
+|||||
+|||||
+|||||
 ```
 
 ---

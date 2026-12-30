@@ -3,7 +3,7 @@ title: When I Fall in Love - Nat King Cole
 tags:
   - Singer/小丰/C
   - Style/Piano
-  - 原Key/Db
+  - ORG_KEY/Db
   - Nat_King_Cole
 org_artist:
   - Nat King Cole
@@ -22,15 +22,11 @@ cssclasses:
 > 
 > - 🎹 Piano
 
-![[assets/When I fall in love.png]]
-
 ```Note
-- Intr ：
-- Ver. ：
-- PrC.：
-- C.    ：
-- Brg ：
-- Otr ：
+|||||
+|||||
+|||||
+|||||
 ```
 
 ---

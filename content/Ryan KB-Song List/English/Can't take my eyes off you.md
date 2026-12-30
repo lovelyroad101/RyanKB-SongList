@@ -5,7 +5,7 @@ tags:
   - Singer/虹竹/G
   - Singer/小丰/Ab
   - Style/31/120
-  - 原Key/E
+  - ORG_KEY/E
   - Morten_Harket
   - Singer/Djavan/G
   - Style/152/120
@@ -33,8 +33,6 @@ cssclasses:
 > - 🥁 Night's Dance - 152 (BPM: 120)
 > - 49 - 90 -Ryan C
 >
-
-![[assets/Can't take my eyes off you.png]]
 
 ---
 

@@ -4,7 +4,7 @@ tags:
   - Singer/StephanieH/F
   - Singer/小丰/G
   - Style/64/150
-  - 原Key/G
+  - ORG_KEY/G
   - Mariah_Carey
 org_artist:
   - Mariah Carey
@@ -24,15 +24,11 @@ cssclasses:
 > 
 > - 🥁 OrganSwgMed - 64 (BPM: 150)
 
-![[assets/All I want for X’mas.png]]
-
 ```Note
-- Intr ：
-- Ver. ：
-- PrC.：
-- C.    ：
-- Brg ：
-- Otr ：
+|||||
+|||||
+|||||
+|||||
 ```
 
 ---

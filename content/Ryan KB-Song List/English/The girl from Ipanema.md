@@ -4,7 +4,7 @@ tags:
   - Singer/StephanieH/F
   - Singer/虹竹/F
   - Style/111/120
-  - 原Key/Eb
+  - ORG_KEY/Eb
   - Kenny_G
 org_artist:
   - Kenny G
@@ -24,17 +24,7 @@ cssclasses:
 > 
 > - 🥁 Fast Bossa - 111 (BPM: 120)
 
-![[assets/The girl from Ipanema.png]]
 ![[99 System/Assets/Screenshot_2026_0418_144629 1.png]]
-
-```Note
-- Intr ：
-- Ver. ：
-- PrC.：
-- C.    ：
-- Brg ：
-- Otr ：
-```
 
 ---
 

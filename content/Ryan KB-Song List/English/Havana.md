@@ -5,7 +5,7 @@ tags:
   - Singer/虹竹/B
   - Style/202/100
   - Style/204/100
-  - 原Key/Bb
+  - ORG_KEY/Bb
   - Camila_Cabello
 org_artist:
   - Camila Cabello
@@ -26,15 +26,11 @@ cssclasses:
 > - 🥁 Bachata - 202 (BPM: 100)
 > - 🥁 Cuba Salsa - 204 (BPM: 100)
 
-![[assets/Havana.png]]
-
 ```Note
-- Intr ：
-- Ver. ：
-- PrC.：
-- C.    ：
-- Brg ：
-- Otr ：
+|||||
+|||||
+|||||
+|||||
 ```
 
 ---

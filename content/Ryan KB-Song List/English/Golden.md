@@ -1,7 +1,7 @@
 ---
 title: Golden - HUNTR/X
 tags:
-  - 原Key/G
+  - ORG_KEY/G
   - Style/141/120
   - Style/173/120
   - HUNTR/X
@@ -22,8 +22,6 @@ cssclasses:
 > 
 > - 🥁 CrosovrDance - 141 (BPM: 120)
 > - 🥁 Baby Beat - 173 (BPM: 120)
-
-![[assets/Golden.png]]
 
 ```Note
 141 Mute ACC 1

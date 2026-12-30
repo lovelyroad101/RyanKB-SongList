@@ -2,7 +2,7 @@
 title: Despacito - Luis Fonsi
 tags:
   - Style/195/88
-  - 原Key/D
+  - ORG_KEY/D
   - Luis_Fonsi
 org_artist:
   - Luis Fonsi
@@ -21,15 +21,11 @@ cssclasses:
 > 
 > - 🥁 Latin Schlgr - 195 (BPM: 88)
 
-![[assets/Despacito.png]]
-
 ```Note
-- Intr ：
-- Ver. ：
-- PrC.：
-- C.    ：
-- Brg ：
-- Otr ：
+|||||
+|||||
+|||||
+|||||
 ```
 
 ---

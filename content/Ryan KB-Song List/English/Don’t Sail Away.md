@@ -3,7 +3,7 @@ title: Don't Sail Away - 張惠妹
 tags:
   - Singer/小丰/C
   - Style/105/128
-  - 原Key/C
+  - ORG_KEY/C
   - 張惠妹
 org_artist:
   - 張惠妹
@@ -22,15 +22,11 @@ cssclasses:
 > 
 > - 🥁 OrchSlwBossa - 105 (BPM: 128)
 
-![[assets/Don’t Sail Away.png]]
-
 ```Note
-- Intr ：
-- Ver. ：
-- PrC.：
-- C.    ：
-- Brg ：
-- Otr ：
+|||||
+|||||
+|||||
+|||||
 ```
 
 ---

@@ -3,7 +3,7 @@ title: Officially Missing You - Tamia
 tags:
   - Singer/小丰/Ab
   - Style/53/95
-  - 原Key/G
+  - ORG_KEY/G
   - Tamia
 org_artist:
   - Tamia
@@ -22,15 +22,11 @@ cssclasses:
 > 
 > - 🥁 UnpluggedBld - 53 (BPM: 95)
 
-![[assets/Officially missing you.png]]
-
 ```Note
-- Intr ：
-- Ver. ：
-- PrC.：
-- C.    ：
-- Brg ：
-- Otr ：
+|||||
+|||||
+|||||
+|||||
 ```
 
 ---

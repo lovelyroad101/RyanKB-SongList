@@ -4,7 +4,7 @@ tags:
   - Singer/StephanieH/A
   - Singer/虹竹/C
   - Style/220/60
-  - 原Key/C
+  - ORG_KEY/C
   - Shawn_Mendes
   - Camilo_Cabello
 org_artist:
@@ -26,15 +26,11 @@ cssclasses:
 > 
 > - 🥁 Latin Pop - 220 (BPM: 60)
 
-![[assets/Señorita.png]]
-
 ```Note
-- Intr ：
-- Ver. ：
-- PrC.：
-- C.    ：
-- Brg ：
-- Otr ：
+|||||
+|||||
+|||||
+|||||
 ```
 
 ---

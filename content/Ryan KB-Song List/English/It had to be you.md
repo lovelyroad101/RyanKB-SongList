@@ -3,7 +3,7 @@ title: It Had to Be You - Ray Charles
 tags:
   - Singer/StephanieH/Eb
   - Style/71/67
-  - 原Key/Ab
+  - ORG_KEY/Ab
   - Ray_Charles
 org_artist:
   - Ray Charles
@@ -22,15 +22,11 @@ cssclasses:
 > 
 > - 🥁 JzGuitarSwng - 71 (BPM: 67)
 
-![[assets/It had to be you.png]]
-
 ```Note
-- Intr ：
-- Ver. ：
-- PrC.：
-- C.    ：
-- Brg ：
-- Otr ：
+|||||
+|||||
+|||||
+|||||
 ```
 
 ---

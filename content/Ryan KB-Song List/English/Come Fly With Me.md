@@ -1,7 +1,7 @@
 ---
 title: Come Fly With Me - Frank Sinatra
 tags:
-  - 原Key/Bb
+  - ORG_KEY/Bb
   - Singer/StephanieH/F
   - Style/75/138
   - Frank_Sinatra
@@ -22,7 +22,6 @@ cssclasses:
 > 
 > - 🥁 BigBand Fast - 75 (BPM: 138)
 
-![[assets/Come Fly With Me.png]]
 ![[assets/Come Fly With Me.jpg]]
 
 ```Note

@@ -6,7 +6,7 @@ tags:
   - Singer/虹竹/E
   - Style/Piano
   - Style/118/85
-  - 原Key/B
+  - ORG_KEY/B
   - Coldplay
 org_artist:
   - Coldplay
@@ -28,15 +28,11 @@ cssclasses:
 > - 🎹 Piano
 > - 🥁 16BtPopRock1 - 118 (BPM: 85)
 
-![[assets/Yellow.png]]
-
 ```Note
-- Intr ：
-- Ver. ：
-- PrC.：
-- C.    ：
-- Brg ：
-- Otr ：
+|||||
+|||||
+|||||
+|||||
 ```
 
 ---

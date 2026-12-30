@@ -3,7 +3,7 @@ title: It's Your Thing - The Isley Brothers
 tags:
   - Singer/小丰/F
   - Style/174/90
-  - 原Key/F
+  - ORG_KEY/F
   - The_Isley_Brothers
 org_artist:
   - The Isley Brothers
@@ -22,15 +22,11 @@ cssclasses:
 > 
 > - 🥁 DowntownFunk - 174 (BPM: 90)
 
-![[assets/It's your thing.png]]
-
 ```Note
-- Intr ：
-- Ver. ：
-- PrC.：
-- C.    ：
-- Brg ：
-- Otr ：
+|||||
+|||||
+|||||
+|||||
 ```
 
 ---

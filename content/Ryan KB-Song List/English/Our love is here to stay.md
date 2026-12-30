@@ -3,7 +3,7 @@ title: Our Love Is Here to Stay - Frank Sinatra
 tags:
   - Singer/StephanieH/C
   - Style/81/75
-  - 原Key/D
+  - ORG_KEY/D
   - Frank_Sinatra
 org_artist:
   - Frank Sinatra
@@ -22,15 +22,11 @@ cssclasses:
 > 
 > - 🥁 Swingin - 81 (BPM: 75)
 
-![[assets/Our love is here to stay.png]]
-
 ```Note
-- Intr ：
-- Ver. ：
-- PrC.：
-- C.    ：
-- Brg ：
-- Otr ：
+|||||
+|||||
+|||||
+|||||
 ```
 
 ---

@@ -1,7 +1,7 @@
 ---
 title: Let's Get Loud - Jennifer Lopez
 tags:
-  - 原Key/Eb
+  - ORG_KEY/Eb
   - Style/163/131
   - Jennifer_Lopez
 org_artist:
@@ -20,8 +20,6 @@ cssclasses:
 > <hr style="margin: 0.5em 0; border-color: rgba(255,255,255,0.2);">
 > 
 > - 🥁 Dancin - 163 (BPM: 131)
-
-![[assets/Let's Get Loud.png]]
 
 ```Note
 - Intr ：[1-3]

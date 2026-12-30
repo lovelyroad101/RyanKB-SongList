@@ -2,7 +2,7 @@
 title: You Are My Sunshine - Jimmie Davis
 tags:
   - Style/255/130
-  - 原Key/F
+  - ORG_KEY/F
   - Style/32/130
   - Jimmie_Davis
 org_artist:
@@ -23,15 +23,11 @@ cssclasses:
 > - 🥁 Country Fox - 255 (BPM: 130)
 > - 🥁 Sunshine Pop - 32 (BPM: 130)
 
-![[assets/You Are My Sunshine.png]]
-
 ```Note
-- Intr ：
-- Ver. ：
-- PrC.：
-- C.    ：
-- Brg ：
-- Otr ：
+|||||
+|||||
+|||||
+|||||
 ```
 
 ---

@@ -1,10 +1,24 @@
 ---
-title: Bad boy
+title: Bad boy - 張惠妹
 cssclasses:
   - two-col
 tags:
-  - 原Key/G
+  - 張惠妹
+  - ORG_KEY/G
+org_artist:
+  - 張惠妹
 ---
+> [!info] 
+> - 原唱： <a href="/tags/張惠妹.html">張惠妹</a> (原 Key: G) &nbsp; [🎧 原曲聆聽]()
+> 
+> <hr style="margin: 0.5em 0; border: none; border-top: 1px solid currentColor; opacity: 0.2;">
+> 
+> - **🎤 演唱：** [[]] ()
+> 
+> <hr style="margin: 0.5em 0; border: none; border-top: 1px solid currentColor; opacity: 0.2;">
+> 
+> - 🥁 Style - (BPM: )
+
 ```Note
 OG(G)
 

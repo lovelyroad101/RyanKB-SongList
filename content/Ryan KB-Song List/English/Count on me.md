@@ -3,7 +3,7 @@ title: Count on Me - Bruno Mars
 tags:
   - Singer/虹竹/D
   - Style/279/88
-  - 原Key/C
+  - ORG_KEY/C
   - Bruno_Mars
 org_artist:
   - Bruno Mars
@@ -22,15 +22,11 @@ cssclasses:
 > 
 > - 🥁 Paso Doble - 279 (BPM: 88)
 
-![[assets/Count on me.png]]
-
 ```Note
-- Intr ：
-- Ver. ：
-- PrC.：
-- C.    ：
-- Brg ：
-- Otr ：
+|||||
+|||||
+|||||
+|||||
 ```
 
 ---

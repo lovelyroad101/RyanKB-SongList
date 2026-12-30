@@ -6,7 +6,7 @@ tags:
   - Singer/虹竹/D
   - Style/Piano
   - Style/228/128
-  - 原Key/D
+  - ORG_KEY/D
   - Elvis_Presley
 org_artist:
   - Elvis Presley
@@ -28,15 +28,11 @@ cssclasses:
 > - 🎹 Piano
 > - 🥁 Love Reggae - 228 (BPM: 128)
 
-![[assets/Can’t help falling in love.png]]
-
 ```Note
-- Intr ：
-- Ver. ：
-- PrC.：
-- C.    ：
-- Brg ：
-- Otr ：
+|||||
+|||||
+|||||
+|||||
 ```
 
 ---

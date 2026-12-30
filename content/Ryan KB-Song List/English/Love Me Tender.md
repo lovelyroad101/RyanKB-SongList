@@ -2,7 +2,7 @@
 title: Love Me Tender - Elvis Presley
 tags:
   - Style/Piano
-  - 原Key/D
+  - ORG_KEY/D
   - Elvis_Presley
 org_artist:
   - Elvis Presley
@@ -21,15 +21,11 @@ cssclasses:
 > 
 > - 🎹 Piano
 
-![[assets/Love Me Tender.png]]
-
 ```Note
-- Intr ：
-- Ver. ：
-- PrC.：
-- C.    ：
-- Brg ：
-- Otr ：
+|||||
+|||||
+|||||
+|||||
 ```
 
 ---

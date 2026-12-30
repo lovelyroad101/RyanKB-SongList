@@ -5,7 +5,7 @@ tags:
   - Singer/虹竹/D
   - Singer/小丰/G
   - Style/Piano
-  - 原Key/Bb
+  - ORG_KEY/Bb
   - Christina_Perri
 org_artist:
   - Christina Perri
@@ -26,15 +26,12 @@ cssclasses:
 > 
 > - 🎹 Piano
 
-![[assets/A thousand years.png]]
 
 ```Note
-- Intr ：
-- Ver. ：
-- PrC.：
-- C.    ：
-- Brg ：
-- Otr ：
+|||||
+|||||
+|||||
+|||||
 ```
 
 ---

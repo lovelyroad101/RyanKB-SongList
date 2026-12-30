@@ -3,7 +3,7 @@ title: Santa Baby - Eartha Kitt
 tags:
   - Singer/StephanieH/Db
   - Style/80/90
-  - 原Key/Db
+  - ORG_KEY/Db
   - Eartha_Kitt
 org_artist:
   - Eartha Kitt
@@ -22,15 +22,11 @@ cssclasses:
 > 
 > - 🥁 Pop Swing - 80 (BPM: 90)
 
-![[assets/Santa baby.png]]
-
 ```Note
-- Intr ：
-- Ver. ：
-- PrC.：
-- C.    ：
-- Brg ：
-- Otr ：
+|||||
+|||||
+|||||
+|||||
 ```
 
 ---

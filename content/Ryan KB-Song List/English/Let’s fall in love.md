@@ -3,7 +3,7 @@ title: Let's Fall In Love - Ella Fitzgerald
 tags:
   - Style/58/100
   - Singer/StephanieH/F
-  - 原Key/Ab
+  - ORG_KEY/Ab
   - Ella_Fitzgerald
 org_artist:
   - Ella Fitzgerald
@@ -22,15 +22,11 @@ cssclasses:
 > 
 > - 🥁 OrchSlow.Jazz - 58 (BPM: 100)
 
-![[assets/Let’s fall in love.png]]
-
 ```Note
-- Intr ：
-- Ver. ：
-- PrC.：
-- C.    ：
-- Brg ：
-- Otr ：
+|||||
+|||||
+|||||
+|||||
 ```
 
 ---

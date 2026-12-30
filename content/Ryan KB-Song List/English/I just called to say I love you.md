@@ -4,7 +4,7 @@ tags:
   - Singer/StephanieH/D
   - Singer/虹竹/G
   - Style/32/115
-  - 原Key/Db
+  - ORG_KEY/Db
   - Stevie_Wonder
 org_artist:
   - Stevie Wonder
@@ -24,15 +24,11 @@ cssclasses:
 > 
 > - 🥁 Sunshine Pop - 32 (BPM: 115)
 
-![[assets/I just called to say I love you.png]]
-
 ```Note
-- Intr ：
-- Ver. ：
-- PrC.：
-- C.    ：
-- Brg ：
-- Otr ：
+|||||
+|||||
+|||||
+|||||
 ```
 
 ---

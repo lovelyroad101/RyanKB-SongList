@@ -1,7 +1,7 @@
 ---
 title: Price Tag - Jessie J
 tags:
-  - 原Key/F
+  - ORG_KEY/F
   - Style/48/88
   - Singer/小天/E
   - Jessie_J
@@ -21,8 +21,6 @@ cssclasses:
 > <hr style="margin: 0.5em 0; border-color: rgba(255,255,255,0.2);">
 > 
 > - 🥁 Due Beat - 48 (BPM: 88)
-
-![[assets/Price tag.png]]
 
 ```Note
 In:

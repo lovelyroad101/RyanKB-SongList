@@ -2,7 +2,7 @@
 title: Oye Como Va - Santana
 tags:
   - Style/301/60
-  - 原Key/C
+  - ORG_KEY/C
   - Santana
 org_artist:
   - Santana
@@ -21,15 +21,11 @@ cssclasses:
 > 
 > - 🥁 Gold Samba - 301 (BPM: 60)
 
-![[assets/Oye como va.png]]
-
 ```Note
-- Intr ：
-- Ver. ：
-- PrC.：
-- C.    ：
-- Brg ：
-- Otr ：
+|||||
+|||||
+|||||
+|||||
 ```
 
 ---

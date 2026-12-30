@@ -1,7 +1,7 @@
 ---
 title: Lose Control - Teddy Swims
 tags:
-  - 原Key/A
+  - ORG_KEY/A
   - Style/45/80
   - Teddy_Swims
 org_artist:
@@ -20,8 +20,6 @@ cssclasses:
 > <hr style="margin: 0.5em 0; border-color: rgba(255,255,255,0.2);">
 > 
 > - 🥁 6.8 Ballad - 45 (BPM: 80)
-
-![[assets/Lose control.png]]
 
 ```Note
 - Intr ：6.....6.....6.....6.....

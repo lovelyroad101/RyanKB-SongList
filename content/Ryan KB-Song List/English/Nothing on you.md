@@ -1,10 +1,25 @@
 ---
-title: Nothing on you
+title: Nothing on you - B.o.B feat. Bruno Mars
 cssclasses:
   - two-col
 tags:
+  - B.o.B_feat._Bruno_Mars
+  - ORG_KEY/Bb
   - Style/56/104
+org_artist:
+  - B.o.B feat. Bruno Mars
 ---
+> [!info] 
+> - 原唱： <a href="/tags/B.o.B_feat._Bruno_Mars.html">B.o.B feat. Bruno Mars</a> (原 Key: Bb) &nbsp; [🎧 原曲聆聽]()
+> 
+> <hr style="margin: 0.5em 0; border: none; border-top: 1px solid currentColor; opacity: 0.2;">
+> 
+> - **🎤 演唱：** [[]] ()
+> 
+> <hr style="margin: 0.5em 0; border: none; border-top: 1px solid currentColor; opacity: 0.2;">
+> 
+> - 🥁 Style - 56 (BPM: 104)
+
 ```Note
 0056 104 G 
 

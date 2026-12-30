@@ -3,7 +3,7 @@ title: September - Earth, Wind & Fire
 tags:
   - Singer/虹竹/E
   - Style/89/128
-  - 原Key/A
+  - ORG_KEY/A
   - Earth,_Wind_&_Fire
 org_artist:
   - Earth, Wind & Fire
@@ -23,15 +23,11 @@ cssclasses:
 > - 🥁 Smooth Funk - 89 (BPM: 128)
 > - 0157 128
 
-![[assets/September.png]]
-
 ```Note
-- Intr ：
-- Ver. ：
-- PrC.：
-- C.    ：
-- Brg ：
-- Otr ：
+|||||
+|||||
+|||||
+|||||
 ```
 
 ---

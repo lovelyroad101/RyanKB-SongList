@@ -5,7 +5,7 @@ tags:
   - Singer/小丰/Eb
   - Singer/虹竹/E
   - Style/130/100
-  - 原Key/Eb
+  - ORG_KEY/Eb
   - Sixpence_None_the_Richer
 org_artist:
   - Sixpence None the Richer
@@ -26,15 +26,11 @@ cssclasses:
 > 
 > - 🥁 Spring Rock - 130 (BPM: 100)
 
-![[assets/Kiss me.png]]
-
 ```Note
-- Intr ：
-- Ver. ：
-- PrC.：
-- C.    ：
-- Brg ：
-- Otr ：
+|||||
+|||||
+|||||
+|||||
 ```
 
 ---

@@ -4,7 +4,7 @@ tags:
   - Singer/StephanieH/Eb
   - Singer/小丰/D
   - Style/68/81
-  - 原Key/F
+  - ORG_KEY/F
   - Nat_King_Cole
 org_artist:
   - Nat King Cole
@@ -24,15 +24,12 @@ cssclasses:
 > 
 > - 🥁 MidniteSl5wg - 68 (BPM: 81)
 
-![[assets/Autumn leaves.png]]
 
 ```Note
-- Intr ：
-- Ver. ：
-- PrC.：
-- C.    ：
-- Brg ：
-- Otr ：
+|||||
+|||||
+|||||
+|||||
 ```
 
 ---

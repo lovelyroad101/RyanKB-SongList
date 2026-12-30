@@ -5,7 +5,7 @@ tags:
   - Singer/小丰/Bb
   - Singer/虹竹/C
   - Style/55/90
-  - 原Key/Bb
+  - ORG_KEY/Bb
   - Norah_Jones
   - Singer/Djavan/Bb
 org_artist:
@@ -28,15 +28,11 @@ cssclasses:
 > 
 > - 🥁 Acoustic Pop - 55 (BPM: 90)
 
-![[assets/Don't know why.png]]
-
 ```Note
-- Intr ：
-- Ver. ：
-- PrC.：
-- C.    ：
-- Brg ：
-- Otr ：
+|||||
+|||||
+|||||
+|||||
 ```
 
 ---

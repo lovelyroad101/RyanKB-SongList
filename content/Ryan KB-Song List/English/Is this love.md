@@ -3,7 +3,7 @@ title: Is This Love - Bob Marley
 tags:
   - Singer/StephanieH/C
   - Style/228/120
-  - 原Key/A
+  - ORG_KEY/A
   - Bob_Marley
 org_artist:
   - Bob Marley
@@ -21,8 +21,6 @@ cssclasses:
 > <hr style="margin: 0.5em 0; border-color: rgba(255,255,255,0.2);">
 > 
 > - 🥁 Love Reggae - 228 (BPM: 120)
-
-![[assets/Is this love.png]]
 
 ```Note
 6356.16356

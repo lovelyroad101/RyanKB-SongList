@@ -1,7 +1,7 @@
 ---
 title: Blue Suede Shoes - Elvis Presley
 tags:
-  - 原Key/C
+  - ORG_KEY/C
   - Style/95/185
   - Elvis_Presley
   - Singer/歐育齊/A
@@ -22,15 +22,11 @@ cssclasses:
 > 
 > - 🥁 Gol Rock'N - 95 (BPM: 180)
 
-![[assets/Blue Suede Shoes.png]]
-
 ```Note
-- Intr ：
-- Ver. ：
-- PrC.：
-- C.    ：
-- Brg ：
-- Otr ：
+|||||
+|||||
+|||||
+|||||
 ```
 
 ---

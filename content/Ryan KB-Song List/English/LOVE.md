@@ -5,7 +5,7 @@ tags:
   - Singer/小丰/F
   - Singer/虹竹/G
   - Style/80/115
-  - 原Key/G
+  - ORG_KEY/G
   - Nat_King_Cole
 org_artist:
   - Nat King Cole
@@ -26,15 +26,11 @@ cssclasses:
 > 
 > - 🥁 Pop Swing - 80 (BPM: 115)
 
-![[assets/LOVE.png]]
-
 ```Note
-- Intr ：
-- Ver. ：
-- PrC.：
-- C.    ：
-- Brg ：
-- Otr ：
+|||||
+|||||
+|||||
+|||||
 ```
 
 ---

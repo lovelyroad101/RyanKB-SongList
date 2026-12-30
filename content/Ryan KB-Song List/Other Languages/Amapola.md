@@ -2,7 +2,7 @@
 title: Amapola - Flor Martinez
 tags:
   - Style/290/115
-  - 原Key/D
+  - ORG_KEY/D
   - Flor_Martinez
 org_artist:
   - Flor Martinez
@@ -20,8 +20,6 @@ cssclasses:
 > <hr style="margin: 0.5em 0; border-color: rgba(255,255,255,0.2);">
 > 
 > - 🥁 Gold Rhumba - 290 (BPM: 115)
-
-![[assets/Amapola.png]]
 
 ```Note
 - Intr ：

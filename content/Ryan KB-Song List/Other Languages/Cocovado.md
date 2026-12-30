@@ -3,7 +3,7 @@ title: Cocovado - 原唱
 cssclasses:
   - two-col
 tags:
-  - 原Key/C
+  - ORG_KEY/C
   - Singer/StephanieH/Am
 org_artist:
   - 
@@ -20,12 +20,10 @@ yt_link:
 > 
 > - 🥁 Style - 0107/126
 
-```Note
-[Lyrics]
-```
 
+![[Cocovado-1798540155501.png]]
 ---
 
 ```Lyrics
-![[assets/Screenshot_2026_1224_144015.png]]
+
 ```

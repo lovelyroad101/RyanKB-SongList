@@ -5,7 +5,7 @@ tags:
   - Singer/小丰/A
   - Singer/虹竹/A
   - Style/48/100
-  - 原Key/A
+  - ORG_KEY/A
   - Tones_and_I
 org_artist:
   - Tones and I
@@ -26,15 +26,11 @@ cssclasses:
 > 
 > - 🥁 Due Beat - 48 (BPM: 100)
 
-![[assets/Dance monkey.png]]
-
 ```Note
-- Intr ：
-- Ver. ：
-- PrC.：
-- C.    ：
-- Brg ：
-- Otr ：
+|||||
+|||||
+|||||
+|||||
 ```
 
 ---

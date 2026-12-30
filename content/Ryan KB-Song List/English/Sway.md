@@ -5,7 +5,7 @@ tags:
   - Singer/小丰/Eb
   - Singer/虹竹/D
   - Style/200/120
-  - 原Key/F
+  - ORG_KEY/F
   - Michael_Bublé
 org_artist:
   - Michael Bublé
@@ -26,15 +26,11 @@ cssclasses:
 > 
 > - 🥁 Orch Cha Cha - 200 (BPM: 120)
 
-![[assets/Sway.png]]
-
 ```Note
-- Intr ：
-- Ver. ：
-- PrC.：
-- C.    ：
-- Brg ：
-- Otr ：
+|||||
+|||||
+|||||
+|||||
 ```
 
 ---

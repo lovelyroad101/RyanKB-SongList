@@ -4,7 +4,7 @@ tags:
   - Singer/StephanieH/Eb
   - Singer/小丰/C
   - Style/159/103
-  - 原Key/C
+  - ORG_KEY/C
   - Sabrina_Carpenter
 org_artist:
   - Sabrina Carpenter
@@ -24,15 +24,11 @@ cssclasses:
 > 
 > - 🥁 Ladies Dance - 159 (BPM: 103)
 
-![[assets/Espresso.png]]
-
 ```Note
-- Intr ：
-- Ver. ：
-- PrC.：
-- C.    ：
-- Brg ：
-- Otr ：
+|||||
+|||||
+|||||
+|||||
 ```
 
 ---

@@ -3,7 +3,7 @@ title: So Sick - NE-YO
 tags:
   - Singer/小丰/C
   - Style/Piano
-  - 原Key/Gb
+  - ORG_KEY/Gb
   - NE-YO
 org_artist:
   - NE-YO
@@ -22,15 +22,11 @@ cssclasses:
 > 
 > - 🎹 Piano
 
-![[assets/So sick.png]]
-
 ```Note
-- Intr ：
-- Ver. ：
-- PrC.：
-- C.    ：
-- Brg ：
-- Otr ：
+|||||
+|||||
+|||||
+|||||
 ```
 
 ---

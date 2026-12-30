@@ -3,7 +3,7 @@ title: Last Christmas - Wham!
 tags:
   - Style/93/108
   - Singer/小丰/Eb
-  - 原Key/D
+  - ORG_KEY/D
   - Wham!
 org_artist:
   - Wham!
@@ -22,15 +22,11 @@ cssclasses:
 > 
 > - 🥁 UK Rock'N - 93 (BPM: 108)
 
-![[assets/Last Christmas.png]]
-
 ```Note
-- Intr ：
-- Ver. ：
-- PrC.：
-- C.    ：
-- Brg ：
-- Otr ：
+|||||
+|||||
+|||||
+|||||
 ```
 
 ---

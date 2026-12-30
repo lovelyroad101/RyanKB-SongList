@@ -3,7 +3,7 @@ title: I've Got You Under My Skin - Frank Sinatra
 tags:
   - Singer/StephanieH/Bb
   - Style/58/130
-  - 原Key/Db
+  - ORG_KEY/Db
   - Frank_Sinatra
 org_artist:
   - Frank Sinatra
@@ -21,8 +21,6 @@ cssclasses:
 > <hr style="margin: 0.5em 0; border-color: rgba(255,255,255,0.2);">
 > 
 > - 🥁 OrchSlow.Jazz - 58 (BPM: 130)
-
-![[assets/I got you under my skin.png]]
 
 ```Note
 2M 6M

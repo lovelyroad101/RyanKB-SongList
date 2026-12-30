@@ -3,7 +3,7 @@ title: Fever - Peggy Lee
 tags:
   - Singer/小丰/D
   - Style/81/115
-  - 原Key/C
+  - ORG_KEY/C
   - Peggy_Lee
 org_artist:
   - Peggy Lee
@@ -22,15 +22,11 @@ cssclasses:
 > 
 > - 🥁 Swingin - 81 (BPM: 115)
 
-![[assets/Fever.png]]
-
 ```Note
-- Intr ：
-- Ver. ：
-- PrC.：
-- C.    ：
-- Brg ：
-- Otr ：
+|||||
+|||||
+|||||
+|||||
 ```
 
 ---

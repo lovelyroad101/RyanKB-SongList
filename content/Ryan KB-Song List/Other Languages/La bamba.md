@@ -2,7 +2,7 @@
 title: La Bamba - Los Lobos
 tags:
   - Style/203/80
-  - 原Key/C
+  - ORG_KEY/C
   - Los_Lobos
 org_artist:
   - Los Lobos
@@ -22,15 +22,11 @@ cssclasses:
 > - 🥁 GolSalsa - 203 (BPM: 80)
 > - 🥁 That's Mambo - 201 (BPM: 80)
 
-![[assets/La bamba.png]]
-
 ```Note
-- Intr ：
-- Ver. ：
-- PrC.：
-- C.    ：
-- Brg ：
-- Otr ：
+|||||
+|||||
+|||||
+|||||
 ```
 
 ---

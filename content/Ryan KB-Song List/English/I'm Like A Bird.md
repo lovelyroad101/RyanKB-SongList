@@ -3,7 +3,7 @@ title: I'm Like A Bird - Nelly Furtado
 tags:
   - Singer/StephanieH/Bb
   - Style/56/90
-  - 原Key/Bb
+  - ORG_KEY/Bb
   - Nelly_Furtado
 org_artist:
   - Nelly Furtado
@@ -22,15 +22,11 @@ cssclasses:
 > 
 > - 🥁 Unplugged Pop - 56 (BPM: 90)
 
-![[assets/I'm Like A Bird.png]]
-
 ```Note
-- Intr ：
-- Ver. ：
-- PrC.：
-- C.    ：
-- Brg ：
-- Otr ：
+|||||
+|||||
+|||||
+|||||
 ```
 
 ---

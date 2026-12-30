@@ -3,7 +3,7 @@ title: Angel - Sarah Mclachlan
 tags:
   - Singer/StephanieH/Db
   - Style/Piano
-  - 原Key/Db
+  - ORG_KEY/Db
   - Sarah_Mclachlan
 org_artist:
   - Sarah Mclachlan
@@ -22,15 +22,12 @@ cssclasses:
 > 
 > - 🎹 Piano
 
-![[assets/Angel.png]]
 
 ```Note
-- Intr ：
-- Ver. ：
-- PrC.：
-- C.    ：
-- Brg ：
-- Otr ：
+|||||
+|||||
+|||||
+|||||
 ```
 
 ---

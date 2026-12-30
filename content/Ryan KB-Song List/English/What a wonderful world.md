@@ -6,7 +6,7 @@ tags:
   - Style/Piano
   - Style/22/60
   - Style/109/110
-  - 原Key/F
+  - ORG_KEY/F
   - Louis_Armstrong
   - Singer/Djavan/A
 org_artist:
@@ -30,15 +30,11 @@ cssclasses:
 > - 🥁 RomanticBeat - 22 (BPM: 60)
 > - 🥁 Jazz Bossa - 109 (BPM: 110)
 
-![[assets/What a wonderful world.png]]
-
 ```Note
-- Intr ：
-- Ver. ：
-- PrC.：
-- C.    ：
-- Brg ：
-- Otr ：
+|||||
+|||||
+|||||
+|||||
 ```
 
 ---

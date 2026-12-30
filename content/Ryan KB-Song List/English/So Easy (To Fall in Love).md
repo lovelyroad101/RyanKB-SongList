@@ -1,7 +1,7 @@
 ---
 title: So Easy (To Fall in Love)
 tags:
-  - 原Key/Eb
+  - ORG_KEY/Eb
   - Singer/StephanieH/Eb
   - Style/100/69/
 org_artist:

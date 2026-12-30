@@ -4,7 +4,7 @@ tags:
   - Singer/StephanieH/Ab
   - Singer/小丰/A
   - Style/274/160
-  - 原Key/A
+  - ORG_KEY/A
   - Doris_Day
 org_artist:
   - Doris Day
@@ -24,15 +24,11 @@ cssclasses:
 > 
 > - 🥁 It Valzer - 274 (BPM: 160)
 
-![[assets/Que sera.png]]
-
 ```Note
-- Intr ：
-- Ver. ：
-- PrC.：
-- C.    ：
-- Brg ：
-- Otr ：
+|||||
+|||||
+|||||
+|||||
 ```
 
 ---

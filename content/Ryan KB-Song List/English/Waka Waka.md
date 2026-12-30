@@ -2,7 +2,7 @@
 title: Waka Waka - Shakira
 tags:
   - Style/151/120
-  - 原Key/D
+  - ORG_KEY/D
   - Shakira
   - Singer/小天/D
 org_artist:
@@ -21,8 +21,6 @@ cssclasses:
 > <hr style="margin: 0.5em 0; border-color: rgba(255,255,255,0.2);">
 > 
 > - 🥁 Volare Gipsy - 151 (BPM: 120)
-
-![[assets/Waka Waka.png]]
 
 ```Note
 In:[1-1]

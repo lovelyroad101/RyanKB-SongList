@@ -25,15 +25,12 @@ cssclasses:
 > 
 > - 🥁 Big Band Med - 74 (BPM: 120)
 
-![[assets/All of me (Billie Holiday).png]]
 
 ```Note
-- Intr ：
-- Ver. ：
-- PrC.：
-- C.    ：
-- Brg ：
-- Otr ：
+|||||
+|||||
+|||||
+|||||
 ```
 
 ---

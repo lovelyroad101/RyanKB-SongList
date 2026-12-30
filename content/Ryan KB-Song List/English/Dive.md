@@ -3,7 +3,7 @@ title: Dive - 原唱
 cssclasses:
   - two-col
 tags:
-  - 原Key/C
+  - ORG_KEY/C
   - Singer/StephanieH/F
 org_artist:
   - 

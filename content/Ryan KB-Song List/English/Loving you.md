@@ -6,7 +6,7 @@ tags:
   - Singer/虹竹/G
   - Style/Piano
   - Style/109/100
-  - 原Key/A
+  - ORG_KEY/A
   - Minnie_Riperton
 org_artist:
   - Minnie Riperton
@@ -28,15 +28,11 @@ cssclasses:
 > - 🎹 Piano
 > - 🥁 Jazz Bossa - 109 (BPM: 100)
 
-![[assets/Loving you.png]]
-
 ```Note
-- Intr ：
-- Ver. ：
-- PrC.：
-- C.    ：
-- Brg ：
-- Otr ：
+|||||
+|||||
+|||||
+|||||
 ```
 
 ---

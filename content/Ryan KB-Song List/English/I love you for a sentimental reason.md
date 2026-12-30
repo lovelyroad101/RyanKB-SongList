@@ -3,7 +3,7 @@ title: I Love You for Sentimental Reasons - Nat King Cole
 tags:
   - Singer/StephanieH/Bb
   - Style/79/72
-  - 原Key/Db
+  - ORG_KEY/Db
   - Nat_King_Cole
 org_artist:
   - Nat King Cole
@@ -22,15 +22,11 @@ cssclasses:
 > 
 > - 🥁 Breezy Swing - 79 (BPM: 72)
 
-![[assets/I love you for a sentimental reason.png]]
-
 ```Note
-- Intr ：
-- Ver. ：
-- PrC.：
-- C.    ：
-- Brg ：
-- Otr ：
+|||||
+|||||
+|||||
+|||||
 ```
 
 ---

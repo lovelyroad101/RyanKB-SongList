@@ -3,7 +3,7 @@ title: She Will Be Loved - Maroon 5
 tags:
   - Singer/StephanieH/Eb
   - Style/2/100
-  - 原Key/Eb
+  - ORG_KEY/Eb
   - Maroon_5
 org_artist:
   - Maroon 5
@@ -22,15 +22,11 @@ cssclasses:
 > 
 > - 🥁 8Bt GtrBand - 2 (BPM: 100)
 
-![[assets/She will be loved.png]]
-
 ```Note
-- Intr ：
-- Ver. ：
-- PrC.：
-- C.    ：
-- Brg ：
-- Otr ：
+|||||
+|||||
+|||||
+|||||
 ```
 
 ---

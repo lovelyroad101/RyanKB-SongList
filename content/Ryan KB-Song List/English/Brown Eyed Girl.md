@@ -2,7 +2,7 @@
 title: Brown Eyed Girl - Van Morrison
 tags:
   - Style/2/150
-  - 原Key/G
+  - ORG_KEY/G
   - Van_Morrison
 org_artist:
   - Van Morrison
@@ -21,15 +21,11 @@ cssclasses:
 > 
 > - 🥁 8Bt GtrBand - 2 (BPM: 150)
 
-![[assets/Brown Eyed Girl.png]]
-
 ```Note
-- Intr ：
-- Ver. ：
-- PrC.：
-- C.    ：
-- Brg ：
-- Otr ：
+|||||
+|||||
+|||||
+|||||
 ```
 
 ---

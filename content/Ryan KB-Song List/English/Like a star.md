@@ -3,7 +3,7 @@ title: Like A Star - Corinne Bailey Rae
 tags:
   - Singer/StephanieH/C
   - Style/22/65
-  - 原Key/C
+  - ORG_KEY/C
   - Corinne_Bailey_Rae
 org_artist:
   - Corinne Bailey Rae
@@ -22,15 +22,11 @@ cssclasses:
 > 
 > - 🥁 RomanticBeat - 22 (BPM: 65)
 
-![[assets/Like a star.png]]
-
 ```Note
-- Intr ：
-- Ver. ：
-- PrC.：
-- C.    ：
-- Brg ：
-- Otr ：
+|||||
+|||||
+|||||
+|||||
 ```
 
 ---

@@ -6,7 +6,7 @@ tags:
   - Singer/虹竹/Gb
   - Style/22/66
   - Style/15/66
-  - 原Key/Db
+  - ORG_KEY/Db
   - George_Benson
 org_artist:
   - George Benson
@@ -28,15 +28,11 @@ cssclasses:
 > - 🥁 RomanticBeat - 22 (BPM: 66)
 > - 🥁 Easy Ballad - 15 (BPM: 66)
 
-![[assets/Nothing's gonna change my love.png]]
-
 ```Note
-- Intr ：
-- Ver. ：
-- PrC.：
-- C.    ：
-- Brg ：
-- Otr ：
+|||||
+|||||
+|||||
+|||||
 ```
 
 ---

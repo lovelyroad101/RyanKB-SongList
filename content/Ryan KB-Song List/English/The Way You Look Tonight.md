@@ -4,7 +4,7 @@ tags:
   - Singer/StephanieH/Bb
   - Singer/虹竹/B
   - Style/109/110
-  - 原Key/Eb
+  - ORG_KEY/Eb
   - Frank_Sinatra
   - Singer/Djavan/Ab
 org_artist:
@@ -26,7 +26,6 @@ cssclasses:
 > 
 > - 🥁 Jazz Bossa - 109 (BPM: 110)
 
-![[assets/The Way You Look Tonight.png]]
 ![[99 System/Assets/螢幕擷取畫面 2026-06-18 185903.png|604x1029]]
 
 ---

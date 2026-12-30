@@ -1,11 +1,25 @@
 ---
-title: 孤單tequila
+title: 孤單tequila - 張惠妹
 cssclasses:
   - two-col
 tags:
-  - 原Key/D
+  - 張惠妹
+  - ORG_KEY/D
   - Style/51/85
+org_artist:
+  - 張惠妹
 ---
+> [!info] 
+> - 原唱： <a href="/tags/張惠妹.html">張惠妹</a> (原 Key: D) &nbsp; [🎧 原曲聆聽]()
+> 
+> <hr style="margin: 0.5em 0; border: none; border-top: 1px solid currentColor; opacity: 0.2;">
+> 
+> - **🎤 演唱：** [[]] ()
+> 
+> <hr style="margin: 0.5em 0; border: none; border-top: 1px solid currentColor; opacity: 0.2;">
+> 
+> - 🥁 Style - 51 (BPM: 85)
+
 ```Note
 OG(D)
 

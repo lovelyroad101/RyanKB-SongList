@@ -5,7 +5,7 @@ tags:
   - Singer/虹竹/G
   - Singer/小丰/G
   - Style/76/170
-  - 原Key/Ab
+  - ORG_KEY/Ab
   - Ella_Fitzgerald
   - Singer/Djavan/F
 org_artist:
@@ -28,7 +28,6 @@ cssclasses:
 > 
 > - 🥁 Cool BigBand - 76 (BPM: 170)
 
-![[assets/Cheek to cheek.png]]
 ![[assets/Cheek to cheek.jpg]]
 
 ---

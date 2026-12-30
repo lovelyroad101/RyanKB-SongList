@@ -4,7 +4,7 @@ tags:
   - Singer/StephanieH/B
   - Singer/虹竹/B
   - Style/Piano
-  - 原Key/D
+  - ORG_KEY/D
   - Frank_Sinatra
 org_artist:
   - Frank Sinatra
@@ -24,15 +24,11 @@ cssclasses:
 > 
 > - 🎹 Piano
 
-![[assets/New York New York.png]]
-
 ```Note
-- Intr ：
-- Ver. ：
-- PrC.：
-- C.    ：
-- Brg ：
-- Otr ：
+|||||
+|||||
+|||||
+|||||
 ```
 
 ---

@@ -4,7 +4,7 @@ tags:
   - Singer/StephanieH/C
   - Style/Piano
   - Style/42/118
-  - 原Key/C
+  - ORG_KEY/C
   - Maroon_5
 org_artist:
   - Maroon 5
@@ -24,15 +24,11 @@ cssclasses:
 > - 🎹 Piano
 > - 🥁 UK Shuffle - 42 (BPM: 118)
 
-![[assets/Girls Like you.png]]
-
 ```Note
-- Intr ：
-- Ver. ：
-- PrC.：
-- C.    ：
-- Brg ：
-- Otr ：
+|||||
+|||||
+|||||
+|||||
 ```
 
 ---

@@ -1,7 +1,7 @@
 ---
 title: Please Mr. Postman - Carpenters
 tags:
-  - 原Key/A
+  - ORG_KEY/A
   - Style/254/130
   - Carpenters
 org_artist:

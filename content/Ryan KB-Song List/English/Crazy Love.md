@@ -2,7 +2,7 @@
 title: Crazy Love - Van Morrison
 tags:
   - Style/2/70
-  - 原Key/A
+  - ORG_KEY/A
   - Van_Morrison
 org_artist:
   - Van Morrison
@@ -21,15 +21,11 @@ cssclasses:
 > 
 > - 🥁 8Bt GtrBand - 2 (BPM: 70)
 
-![[assets/Crazy Love.png]]
-
 ```Note
-- Intr ：
-- Ver. ：
-- PrC.：
-- C.    ：
-- Brg ：
-- Otr ：
+|||||
+|||||
+|||||
+|||||
 ```
 
 ---

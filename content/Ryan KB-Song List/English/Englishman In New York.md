@@ -3,7 +3,7 @@ title: Englishman In New York - Sting
 tags:
   - Singer/虹竹/Eb
   - Style/81/200
-  - 原Key/D
+  - ORG_KEY/D
   - Sting
 org_artist:
   - Sting
@@ -22,15 +22,11 @@ cssclasses:
 > 
 > - 🥁 Swingin - 81 (BPM: 200)
 
-![[assets/Englishman In New York.png]]
-
 ```Note
-- Intr ：
-- Ver. ：
-- PrC.：
-- C.    ：
-- Brg ：
-- Otr ：
+|||||
+|||||
+|||||
+|||||
 ```
 
 ---

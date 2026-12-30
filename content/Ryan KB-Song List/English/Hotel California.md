@@ -3,7 +3,7 @@ title: Hotel California - Eagles
 tags:
   - Singer/StephanieH/D
   - Style/47/75
-  - 原Key/D
+  - ORG_KEY/D
   - Eagles
 org_artist:
   - Eagles
@@ -22,15 +22,11 @@ cssclasses:
 > 
 > - 🥁 Night Ballad - 47 (BPM: 75)
 
-![[assets/Hotel California.png]]
-
 ```Note
-- Intr ：
-- Ver. ：
-- PrC.：
-- C.    ：
-- Brg ：
-- Otr ：
+|||||
+|||||
+|||||
+|||||
 ```
 
 ---

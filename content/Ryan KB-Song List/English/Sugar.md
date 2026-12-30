@@ -4,7 +4,7 @@ tags:
   - Singer/StephanieH/C
   - Style/130/120
   - Style/152/110
-  - 原Key/Db
+  - ORG_KEY/Db
   - Maroon_5
 org_artist:
   - Maroon 5
@@ -24,8 +24,6 @@ cssclasses:
 > 
 > - 🥁 Spring Rock - 130 (BPM: 120)
 > - 🥁 Night's Dance - 152 (BPM: 110)
-
-![[assets/Sugar.png]]
 
 ```Note
 4…6…2…1…

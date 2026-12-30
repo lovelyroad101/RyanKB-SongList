@@ -5,7 +5,7 @@ tags:
   - Singer/小丰/C
   - Singer/虹竹/C
   - Style/Piano
-  - 原Key/Ab
+  - ORG_KEY/Ab
   - John_Legend
 org_artist:
   - John Legend
@@ -26,15 +26,12 @@ cssclasses:
 > 
 > - 🎹 Piano
 
-![[assets/All of me (John Legend).png]]
 
 ```Note
-- Intr ：
-- Ver. ：
-- PrC.：
-- C.    ：
-- Brg ：
-- Otr ：
+|||||
+|||||
+|||||
+|||||
 ```
 
 ---

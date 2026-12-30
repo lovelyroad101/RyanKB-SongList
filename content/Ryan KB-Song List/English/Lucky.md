@@ -1,9 +1,24 @@
 ---
-title: Lucky
+title: Lucky - Jason Mraz & Colbie Caillat
 cssclasses:
   - two-col
-tags: []
+tags:
+  - Jason_Mraz_&_Colbie_Caillat
+  - ORG_KEY/C
+org_artist:
+  - Jason Mraz & Colbie Caillat
 ---
+> [!info] 
+> - 原唱： <a href="/tags/Jason_Mraz_&_Colbie_Caillat.html">Jason Mraz & Colbie Caillat</a> (原 Key: C) &nbsp; [🎧 原曲聆聽]()
+> 
+> <hr style="margin: 0.5em 0; border: none; border-top: 1px solid currentColor; opacity: 0.2;">
+> 
+> - **🎤 演唱：** [[]] ()
+> 
+> <hr style="margin: 0.5em 0; border: none; border-top: 1px solid currentColor; opacity: 0.2;">
+> 
+> - 🥁 Style - (BPM: )
+
 ```Note
 C
 

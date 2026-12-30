@@ -3,7 +3,7 @@ title: The Very Thought Of You - Nat King Cole
 tags:
   - Singer/StephanieH/C
   - Style/68/60
-  - 原Key/F
+  - ORG_KEY/F
   - Nat_King_Cole
 org_artist:
   - Nat King Cole
@@ -22,15 +22,11 @@ cssclasses:
 > 
 > - 🥁 MidniteSl5wg - 68 (BPM: 60)
 
-![[assets/The very thought of you.png]]
-
 ```Note
-- Intr ：
-- Ver. ：
-- PrC.：
-- C.    ：
-- Brg ：
-- Otr ：
+|||||
+|||||
+|||||
+|||||
 ```
 
 ---

@@ -4,7 +4,7 @@ tags:
   - Singer/StephanieH/G
   - Singer/虹竹/G
   - Style/Piano
-  - 原Key/G
+  - ORG_KEY/G
   - Lady_Gaga
 org_artist:
   - Lady Gaga
@@ -24,15 +24,11 @@ cssclasses:
 > 
 > - 🎹 Piano
 
-![[assets/Shallow.png]]
-
 ```Note
-- Intr ：
-- Ver. ：
-- PrC.：
-- C.    ：
-- Brg ：
-- Otr ：
+|||||
+|||||
+|||||
+|||||
 ```
 
 ---

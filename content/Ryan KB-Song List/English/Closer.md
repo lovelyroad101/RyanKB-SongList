@@ -1,7 +1,7 @@
 ---
 title: Closer - The Chainsmokers
 tags:
-  - 原Key/D
+  - ORG_KEY/D
   - Style/141/105
   - Singer/Ryan/Bb
   - The_Chainsmokers

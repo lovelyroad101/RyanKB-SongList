@@ -1,11 +1,25 @@
 ---
-title: 戀愛ING
+title: 戀愛ING - 五月天
 cssclasses:
   - two-col
 tags:
-  - 原Key/C
+  - 五月天
+  - ORG_KEY/C
   - Style/130/196
+org_artist:
+  - 五月天
 ---
+> [!info] 
+> - 原唱： <a href="/tags/五月天.html">五月天</a> (原 Key: C) &nbsp; [🎧 原曲聆聽]()
+> 
+> <hr style="margin: 0.5em 0; border: none; border-top: 1px solid currentColor; opacity: 0.2;">
+> 
+> - **🎤 演唱：** [[]] ()
+> 
+> <hr style="margin: 0.5em 0; border: none; border-top: 1px solid currentColor; opacity: 0.2;">
+> 
+> - 🥁 Style - 130 (BPM: 196)
+
 ```Note
 OG(C)
 

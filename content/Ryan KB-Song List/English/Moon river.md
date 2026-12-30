@@ -5,7 +5,7 @@ tags:
   - Singer/小丰/Ab
   - Singer/虹竹/C
   - Style/Piano
-  - 原Key/Db
+  - ORG_KEY/Db
   - Andy_Williams
   - Singer/Djavan/G
 org_artist:
@@ -28,15 +28,11 @@ cssclasses:
 > 
 > - 🎹 Piano
 
-![[assets/Moon river.png]]
-
 ```Note
-- Intr ：
-- Ver. ：
-- PrC.：
-- C.    ：
-- Brg ：
-- Otr ：
+|||||
+|||||
+|||||
+|||||
 ```
 
 ---

@@ -3,7 +3,7 @@ title: Hello - Adele
 tags:
   - Singer/StephanieH/F
   - Style/Piano
-  - 原Key/Ab
+  - ORG_KEY/Ab
   - Adele
 org_artist:
   - Adele
@@ -21,8 +21,6 @@ cssclasses:
 > <hr style="margin: 0.5em 0; border-color: rgba(255,255,255,0.2);">
 > 
 > - 🎹 Piano
-
-![[assets/Hello.png]]
 
 ```Note
 6…1….5….4….

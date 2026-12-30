@@ -4,7 +4,7 @@ tags:
   - Singer/StephanieH/A
   - Singer/虹竹/B
   - Style/48/98
-  - 原Key/A
+  - ORG_KEY/A
   - Corinne_Bailey_Rae
 org_artist:
   - Corinne Bailey Rae
@@ -24,15 +24,11 @@ cssclasses:
 > 
 > - 🥁 Due Beat - 48 (BPM: 98)
 
-![[assets/Put your records on.png]]
-
 ```Note
-- Intr ：
-- Ver. ：
-- PrC.：
-- C.    ：
-- Brg ：
-- Otr ：
+|||||
+|||||
+|||||
+|||||
 ```
 
 ---

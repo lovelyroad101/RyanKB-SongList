@@ -2,7 +2,7 @@
 title: Memories - Maroon 5
 tags:
   - Style/Piano
-  - 原Key/B
+  - ORG_KEY/B
   - Maroon_5
 org_artist:
   - Maroon 5
@@ -21,15 +21,11 @@ cssclasses:
 > 
 > - 🎹 Piano
 
-![[assets/Memories.png]]
-
 ```Note
-- Intr ：
-- Ver. ：
-- PrC.：
-- C.    ：
-- Brg ：
-- Otr ：
+|||||
+|||||
+|||||
+|||||
 ```
 
 ---

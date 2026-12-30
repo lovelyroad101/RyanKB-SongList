@@ -5,7 +5,7 @@ tags:
   - Singer/StephanieH/Ab
   - Singer/小丰/F
   - Singer/虹竹/G
-  - 原Key/Ab
+  - ORG_KEY/Ab
   - Édith_Piaf
 org_artist:
   - Édith Piaf
@@ -26,15 +26,11 @@ cssclasses:
 > 
 > - 🥁 MidniteSl5wg - 68 (BPM: 75)
 
-![[assets/La Vien Rose.png]]
-
 ```Note
-- Intr ：
-- Ver. ：
-- PrC.：
-- C.    ：
-- Brg ：
-- Otr ：
+|||||
+|||||
+|||||
+|||||
 ```
 
 ---

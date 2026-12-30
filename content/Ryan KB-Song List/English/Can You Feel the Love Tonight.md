@@ -4,7 +4,7 @@ tags:
   - Singer/StephanieH/D
   - Singer/小丰/Eb
   - Style/Piano
-  - 原Key/Bb
+  - ORG_KEY/Bb
   - Elton_John
 org_artist:
   - Elton John
@@ -23,8 +23,6 @@ cssclasses:
 > <hr style="margin: 0.5em 0; border-color: rgba(255,255,255,0.2);">
 > 
 > - 🎹 Piano
-
-![[assets/Can You Feel the Love Tonight.png]]
 
 ```Note
 3    2 5 4      4  3  1  5  6       5 1  5  3 2    3   5

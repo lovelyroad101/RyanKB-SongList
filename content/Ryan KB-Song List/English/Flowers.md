@@ -4,7 +4,7 @@ tags:
   - Singer/虹竹/Eb
   - Singer/小丰/D
   - Style/34/118
-  - 原Key/C
+  - ORG_KEY/C
   - Miley_Cyrus
 org_artist:
   - Miley Cyrus
@@ -23,8 +23,6 @@ cssclasses:
 > <hr style="margin: 0.5em 0; border-color: rgba(255,255,255,0.2);">
 > 
 > - 🥁 Radio Pop - 34 (BPM: 118)
-
-![[assets/Flowers.png]]
 
 ```Note
 6…

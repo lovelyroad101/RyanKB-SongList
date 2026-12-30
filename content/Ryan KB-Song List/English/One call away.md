@@ -1,10 +1,25 @@
 ---
-title: One call away
+title: One call away - Charlie Puth
 cssclasses:
   - two-col
 tags:
+  - Charlie_Puth
+  - ORG_KEY/C
   - Style/34/91
+org_artist:
+  - Charlie Puth
 ---
+> [!info] 
+> - 原唱： <a href="/tags/Charlie_Puth.html">Charlie Puth</a> (原 Key: C) &nbsp; [🎧 原曲聆聽]()
+> 
+> <hr style="margin: 0.5em 0; border: none; border-top: 1px solid currentColor; opacity: 0.2;">
+> 
+> - **🎤 演唱：** [[]] ()
+> 
+> <hr style="margin: 0.5em 0; border: none; border-top: 1px solid currentColor; opacity: 0.2;">
+> 
+> - 🥁 Style - 34 (BPM: 91)
+
 ```Note
 034 91  原01
 

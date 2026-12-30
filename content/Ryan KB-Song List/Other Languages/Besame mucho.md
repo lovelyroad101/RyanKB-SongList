@@ -4,7 +4,7 @@ tags:
   - Singer/StephanieH/C
   - Singer/小丰/C
   - Style/104/95
-  - 原Key/G
+  - ORG_KEY/G
   - Cesaria_Evora
 org_artist:
   - Cesaria Evora
@@ -24,15 +24,11 @@ cssclasses:
 > 
 > - 🥁 New Bossa - 104 (BPM: 95)
 
-![[assets/Besame mucho.png]]
-
 ```Note
-- Intr ：
-- Ver. ：
-- PrC.：
-- C.    ：
-- Brg ：
-- Otr ：
+|||||
+|||||
+|||||
+|||||
 ```
 
 ---

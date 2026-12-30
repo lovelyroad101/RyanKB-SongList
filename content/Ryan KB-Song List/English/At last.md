@@ -3,7 +3,7 @@ title: At last - Etta James
 tags:
   - Singer/StephanieH/F
   - Style/87/58
-  - 原Key/F
+  - ORG_KEY/F
   - Etta_James
 org_artist:
   - Etta James
@@ -22,15 +22,12 @@ cssclasses:
 > 
 > - 🥁 Cool Blues - 87 (BPM: 58)
 
-![[assets/At last.png]]
 
 ```Note
-- Intr ：
-- Ver. ：
-- PrC.：
-- C.    ：
-- Brg ：
-- Otr ：
+|||||
+|||||
+|||||
+|||||
 ```
 
 ---

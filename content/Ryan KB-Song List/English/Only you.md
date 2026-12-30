@@ -2,7 +2,7 @@
 title: Only You - The Platters
 tags:
   - Style/231/80
-  - 原Key/Eb
+  - ORG_KEY/Eb
   - The_Platters
 org_artist:
   - The Platters
@@ -21,15 +21,11 @@ cssclasses:
 > 
 > - 🥁 Pop Gospel - 231 (BPM: 80)
 
-![[assets/Only you.png]]
-
 ```Note
-- Intr ：
-- Ver. ：
-- PrC.：
-- C.    ：
-- Brg ：
-- Otr ：
+|||||
+|||||
+|||||
+|||||
 ```
 
 ---

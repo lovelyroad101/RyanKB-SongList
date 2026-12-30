@@ -3,7 +3,7 @@ title: Three Little Birds - Bob Marley
 tags:
   - Singer/StephanieH/A
   - Style/229/69
-  - 原Key/A
+  - ORG_KEY/A
   - Bob_Marley
 org_artist:
   - Bob Marley
@@ -21,8 +21,6 @@ cssclasses:
 > <hr style="margin: 0.5em 0; border-color: rgba(255,255,255,0.2);">
 > 
 > - 🥁 Reggae - 229 (BPM: 69)
-
-![[assets/Three Little Birds.png]]
 
 ```Note
 .. 1 2 1 5 3 2 1 .. 1 2 1 5 3 2 1 11 11

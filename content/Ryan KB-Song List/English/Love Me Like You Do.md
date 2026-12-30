@@ -5,7 +5,7 @@ tags:
   - Singer/小丰/Ab
   - Singer/虹竹/Ab
   - Style/142/95
-  - 原Key/Ab
+  - ORG_KEY/Ab
   - Ellie_Goulding
 org_artist:
   - Ellie Goulding
@@ -26,15 +26,11 @@ cssclasses:
 > 
 > - 🥁 Pop EDM - 142 (BPM: 95)
 
-![[assets/Love Me Like You Do.png]]
-
 ```Note
-- Intr ：
-- Ver. ：
-- PrC.：
-- C.    ：
-- Brg ：
-- Otr ：
+|||||
+|||||
+|||||
+|||||
 ```
 
 ---

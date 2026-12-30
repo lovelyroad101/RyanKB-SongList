@@ -5,7 +5,7 @@ tags:
   - Singer/小丰/G
   - Singer/虹竹/G
   - Style/Piano
-  - 原Key/G
+  - ORG_KEY/G
   - Alicia_Keys
 org_artist:
   - Alicia Keys
@@ -28,15 +28,11 @@ cssclasses:
 > - 🎹 Piano
 > - 0052 60
 
-![[assets/If I ain't got you.png]]
-
 ```Note
-- Intr ：
-- Ver. ：
-- PrC.：
-- C.    ：
-- Brg ：
-- Otr ：
+|||||
+|||||
+|||||
+|||||
 ```
 
 ---

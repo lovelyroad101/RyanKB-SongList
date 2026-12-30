@@ -2,7 +2,7 @@
 title: Piel Canela - Cuco
 tags:
   - Style/202/116
-  - 原Key/G
+  - ORG_KEY/G
   - Cuco
 org_artist:
   - Cuco
@@ -20,8 +20,6 @@ cssclasses:
 > <hr style="margin: 0.5em 0; border-color: rgba(255,255,255,0.2);">
 > 
 > - 🥁 Bachata - 202 (BPM: 116)
-
-![[assets/Piel canela.png]]
 
 ```Note
 555 5# 6 4 7

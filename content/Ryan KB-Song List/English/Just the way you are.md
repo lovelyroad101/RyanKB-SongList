@@ -6,7 +6,7 @@ tags:
   - Singer/虹竹/G
   - Style/157/110
   - Style/109/110
-  - 原Key/F
+  - ORG_KEY/F
   - Bruno_Mars
   - Singer/小天/F
 org_artist:
@@ -29,8 +29,6 @@ cssclasses:
 > 
 > - 🥁 Slow Disco - 157 (BPM: 110)
 > - 🥁 Jazz Bossa - 109 (BPM: 110)
-
-![[assets/Just the way you are.png]]
 
 ---
 

@@ -5,7 +5,7 @@ tags:
   - Singer/小丰/A
   - Singer/虹竹/B
   - Style/58/90
-  - 原Key/G
+  - ORG_KEY/G
   - The_Carpenters
 org_artist:
   - The Carpenters
@@ -26,15 +26,11 @@ cssclasses:
 > 
 > - 🥁 OrchSlow.Jazz - 58 (BPM: 90)
 
-![[assets/Close to you.png]]
-
 ```Note
-- Intr ：
-- Ver. ：
-- PrC.：
-- C.    ：
-- Brg ：
-- Otr ：
+|||||
+|||||
+|||||
+|||||
 ```
 
 ---

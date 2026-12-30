@@ -3,7 +3,7 @@ title: Creep - Radiohead
 tags:
   - Singer/StephanieH/F
   - Style/Piano
-  - 原Key/G
+  - ORG_KEY/G
   - Radiohead
 org_artist:
   - Radiohead
@@ -24,15 +24,11 @@ cssclasses:
 > - 48 100 
 > - Funk 0048 100 Ryan (G)
 
-![[assets/Creep.png]]
-
 ```Note
-- Intr ：
-- Ver. ：
-- PrC.：
-- C.    ：
-- Brg ：
-- Otr ：
+|||||
+|||||
+|||||
+|||||
 ```
 
 ---

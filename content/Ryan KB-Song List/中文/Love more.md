@@ -1,7 +1,7 @@
 ---
 title: Love More - 畢書盡
 tags:
-  - 原Key/Db
+  - ORG_KEY/Db
   - Style/2/92
   - Singer/小天/Eb
   - 畢書盡
@@ -21,8 +21,6 @@ cssclasses:
 > <hr style="margin: 0.5em 0; border-color: rgba(255,255,255,0.2);">
 > 
 > - 🥁 8Bt GtrBand - 2 (BPM: 92)
-
-![[assets/Love more.png]]
 
 ```Note
 | 8 | NO ACC 1

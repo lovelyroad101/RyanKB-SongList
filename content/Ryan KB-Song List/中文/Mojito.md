@@ -3,7 +3,7 @@ title: Mojito - 周杰倫
 tags:
   - Singer/StephanieH/C
   - Style/294/115
-  - 原Key/C
+  - ORG_KEY/C
   - 周杰倫
   - Singer/小天/D
 org_artist:
@@ -23,8 +23,6 @@ cssclasses:
 > <hr style="margin: 0.5em 0; border-color: rgba(255,255,255,0.2);">
 > 
 > - 🥁 Gold Cha Cha - 294 (BPM: 115)
-
-![[assets/Mojito.png]]
 
 ```Note
 In:
