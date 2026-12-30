@@ -4,10 +4,9 @@ import * as Component from "./quartz/components"
 const explorerConfig = {
   sortFn: (a: any, b: any) => {
     if ((!a.isFolder && !b.isFolder) || (a.isFolder && b.isFolder)) {
-      const hasCjk = (s: string) => /[\u4e00-\u9fff]/.test(s)
       const aName = a.displayName.split(" - ")[0].trim()
       const bName = b.displayName.split(" - ")[0].trim()
-      if (!a.isFolder && hasCjk(aName) && hasCjk(bName)) {
+      if (!a.isFolder && /[\u4e00-\u9fff]/.test(aName) && /[\u4e00-\u9fff]/.test(bName)) {
         const aLen = Array.from(aName.replace(/\s+/g, "")).length
         const bLen = Array.from(bName.replace(/\s+/g, "")).length
         if (aLen !== bLen) return aLen - bLen
