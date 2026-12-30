@@ -53,7 +53,7 @@ pre > code > [data-line] {
   padding-left: 0.75rem !important;
 }
 
-/* 手機版 Explorer：側邊抽屜寬度保留右側原頁面，fixed 定位確保觸控可上下滑動 */
+/* 手機版 Explorer：依目前展開內容最寬字數自動伸縮（保留右側原頁面，上限 85vw） */
 @media all and (max-width: 800px) {
   .explorer {
     overflow: visible !important;
@@ -63,11 +63,12 @@ pre > code > [data-line] {
     position: fixed !important;
     top: 0 !important;
     left: 0 !important;
-    width: 78vw !important;
-    max-width: 300px !important;
+    width: max-content !important;
+    min-width: 200px !important;
+    max-width: 85vw !important;
     height: 100dvh !important;
     max-height: 100dvh !important;
-    padding: 4rem 0.75rem 2rem 0.75rem !important;
+    padding: 4rem 1.25rem 2rem 0.75rem !important;
     overflow-y: auto !important;
     overflow-x: hidden !important;
     -webkit-overflow-scrolling: touch !important;
