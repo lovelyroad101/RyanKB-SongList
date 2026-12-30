@@ -236,7 +236,7 @@ async function setupExplorer(currentSlug: FullSlug) {
       }
     }
 
-    // 強制確保電腦版滑鼠滾輪可直接捲動左側選單（相容 Chrome / Firefox deltaMode）
+    // 強制確保電腦版滑鼠滾輪＆手機版手指觸控皆可直接捲動左側選單
     if (explorerContent) {
       const onWheel = (evt: WheelEvent) => {
         if (explorerContent.scrollHeight <= explorerContent.clientHeight) return
@@ -251,6 +251,30 @@ async function setupExplorer(currentSlug: FullSlug) {
       }
       explorer.addEventListener("wheel", onWheel, { passive: false })
       window.addCleanup(() => explorer.removeEventListener("wheel", onWheel))
+
+      let touchStartY = 0
+      let touchStartScrollTop = 0
+      const onTouchStart = (evt: TouchEvent) => {
+        if (evt.touches.length !== 1) return
+        touchStartY = evt.touches[0].clientY
+        touchStartScrollTop = explorerContent.scrollTop
+      }
+      const onTouchMove = (evt: TouchEvent) => {
+        if (evt.touches.length !== 1) return
+        if (explorerContent.scrollHeight <= explorerContent.clientHeight) return
+        const dy = touchStartY - evt.touches[0].clientY
+        if (Math.abs(dy) > 2) {
+          explorerContent.scrollTop = touchStartScrollTop + dy
+          evt.preventDefault()
+          evt.stopPropagation()
+        }
+      }
+      explorerContent.addEventListener("touchstart", onTouchStart, { passive: true })
+      explorerContent.addEventListener("touchmove", onTouchMove, { passive: false })
+      window.addCleanup(() => {
+        explorerContent.removeEventListener("touchstart", onTouchStart)
+        explorerContent.removeEventListener("touchmove", onTouchMove)
+      })
     }
 
     // Set up event handlers

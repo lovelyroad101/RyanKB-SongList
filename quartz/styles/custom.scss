@@ -23,7 +23,29 @@
   flex: 1 1 auto;
 }
 
-/* 桌機／平板版 Explorer：自動填滿左側剩餘高度並單一垂直捲動 */
+/* 桌機／平板版側欄與 Explorer：依展開列表最寬字數自動伸縮（240px ~ 420px），單一垂直捲動 */
+@media all and (min-width: 1200px) {
+  .page > #quartz-body {
+    grid-template-columns: minmax(240px, max-content) minmax(0, 1fr) 320px !important;
+  }
+  .page > #quartz-body .sidebar.left {
+    min-width: 240px;
+    max-width: 420px;
+    width: max-content;
+  }
+}
+
+@media all and (min-width: 801px) and (max-width: 1199px) {
+  .page > #quartz-body {
+    grid-template-columns: minmax(240px, max-content) minmax(0, 1fr) !important;
+  }
+  .page > #quartz-body .sidebar.left {
+    min-width: 240px;
+    max-width: 360px;
+    width: max-content;
+  }
+}
+
 @media all and (min-width: 801px) {
   .explorer {
     overflow: hidden !important;
@@ -31,6 +53,7 @@
     min-height: 0 !important;
     display: flex;
     flex-direction: column;
+    max-width: 100%;
   }
   .explorer .explorer-content {
     overflow-y: auto !important;
@@ -58,7 +81,6 @@ pre > code > [data-line] {
   html.mobile-no-scroll,
   html.mobile-no-scroll body {
     overflow: hidden !important;
-    height: 100dvh !important;
   }
   .explorer {
     overflow: visible !important;
