@@ -1,20 +1,6 @@
 @use "./base.scss";
 
-/* Explorer 單一垂直捲動容器＋歌名原唱單行顯示 */
-.explorer {
-  overflow: hidden !important;
-  max-height: calc(100vh - 10rem);
-  display: flex;
-  flex-direction: column;
-}
-.explorer .explorer-content {
-  overflow-y: auto !important;
-  overflow-x: hidden !important;
-  flex: 1 1 auto;
-  min-height: 0;
-  max-height: 100%;
-  -webkit-overflow-scrolling: touch;
-}
+/* Explorer 單一垂直捲動容器＋歌名原唱單行顯示（桌機與手機分開處理） */
 .explorer .explorer-ul {
   overflow: visible !important;
   max-height: none !important;
@@ -37,6 +23,25 @@
   flex: 1 1 auto;
 }
 
+/* 桌機／平板版 Explorer：自動填滿左側剩餘高度並單一垂直捲動 */
+@media all and (min-width: 801px) {
+  .explorer {
+    overflow: hidden !important;
+    flex: 1 1 auto !important;
+    min-height: 0 !important;
+    display: flex;
+    flex-direction: column;
+  }
+  .explorer .explorer-content {
+    overflow-y: auto !important;
+    overflow-x: hidden !important;
+    flex: 1 1 auto !important;
+    min-height: 0 !important;
+    max-height: none !important;
+    overscroll-behavior: contain;
+  }
+}
+
 /* 隱藏 Note / Lyrics / text 等程式碼區塊左側行號 */
 pre > code > [data-line]::before {
   display: none !important;
@@ -46,14 +51,17 @@ pre > code > [data-line] {
   padding-left: 0.75rem !important;
 }
 
-/* 修正 Quartz v4.5.2 手機版 Explorer 被 overflow: hidden 鎖死無法上下/左右滑動 */
+/* 手機版 Explorer：恢復全螢幕抽屜高度 100dvh 與順暢觸控滑動 */
 @media all and (max-width: 800px) {
   .explorer {
-    max-height: none;
+    overflow: visible !important;
+    max-height: none !important;
   }
   .explorer .explorer-content {
+    height: 100dvh !important;
+    max-height: 100dvh !important;
     overflow-y: auto !important;
-    overflow-x: auto !important;
+    overflow-x: hidden !important;
     -webkit-overflow-scrolling: touch;
   }
 }
