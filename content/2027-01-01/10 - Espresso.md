@@ -1,0 +1,38 @@
+---
+title: Espresso - Sabrina Carpenter
+tags:
+  - Singer/StephanieH/Eb
+  - Singer/小丰/C
+  - Style/159/103
+  - ORG_KEY/C
+  - Sabrina_Carpenter
+org_artist:
+  - Sabrina Carpenter
+yt_link: https://music.youtube.com/watch?v=kIft-LUHHVA&si=rBESdZ9H06lzf9Ns
+cssclasses:
+  - two-col
+---
+> [!info] 
+> -  原唱： <a href="/tags/Sabrina_Carpenter.html">Sabrina Carpenter</a> (原 Key: C) &nbsp; [🎧 原曲聆聽](https://music.youtube.com/watch?v=kIft-LUHHVA&si=rBESdZ9H06lzf9Ns)
+> 
+> <hr style="margin: 0.5em 0; border-color: rgba(255,255,255,0.2);">
+> 
+> - **🎤 演唱：** [[Singer/StephanieH]] (Eb)
+> - **🎤 演唱：** [[Singer/小丰]] (C)
+> 
+> <hr style="margin: 0.5em 0; border-color: rgba(255,255,255,0.2);">
+> 
+> - 🥁 Ladies Dance - 159 (BPM: 103)
+
+```Note
+|||||
+|||||
+|||||
+|||||
+```
+
+---
+
+```Lyrics
+
+```

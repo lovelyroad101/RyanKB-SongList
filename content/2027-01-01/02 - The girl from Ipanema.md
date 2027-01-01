@@ -1,0 +1,44 @@
+---
+title: The Girl From Ipanema - Kenny G
+tags:
+  - Singer/StephanieH/F
+  - Singer/虹竹/F
+  - Style/111/120
+  - ORG_KEY/Eb
+  - Kenny_G
+org_artist:
+  - Kenny G
+yt_link: https://music.youtube.com/watch?v=EAiIR-IXvmc&si=921JQEGJWu3G3juh
+cssclasses:
+  - two-col
+---
+> [!info] 
+> -  原唱： <a href="/tags/Kenny_G.html">Kenny G</a> (原 Key: Eb) &nbsp; [🎧 原曲聆聽](https://music.youtube.com/watch?v=EAiIR-IXvmc&si=921JQEGJWu3G3juh)
+> 
+> <hr style="margin: 0.5em 0; border-color: rgba(255,255,255,0.2);">
+> 
+> - **🎤 演唱：** [[Singer/StephanieH]] (F)
+> - **🎤 演唱：** [[Singer/虹竹]] (F)
+> 
+> <hr style="margin: 0.5em 0; border-color: rgba(255,255,255,0.2);">
+> 
+> - 🥁 Fast Bossa - 111 (BPM: 120)
+
+```Note
+[in]
+|||||
+
+[V]
+|||||
+|||||
+
+[C]
+|||||
+|||||
+```
+
+---
+
+```Lyrics
+
+```
