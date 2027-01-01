@@ -16,7 +16,7 @@ cssclasses:
 > 
 > <hr style="margin: 0.5em 0; border-color: rgba(255,255,255,0.2);">
 > 
-> - **🎤 演唱：** [[Singer/小天]] (E)
+> - **🎤 演唱：** [[Singer/小天|小天]] (E)
 > 
 > <hr style="margin: 0.5em 0; border-color: rgba(255,255,255,0.2);">
 > 

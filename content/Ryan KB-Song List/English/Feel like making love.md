@@ -20,9 +20,9 @@ cssclasses:
 > 
 > <hr style="margin: 0.5em 0; border-color: rgba(255,255,255,0.2);">
 > 
-> - **🎤 演唱：** [[Singer/StephanieH]] (Eb)
-> - **🎤 演唱：** [[Singer/小丰]] (Eb)
-> - **🎤 演唱：** [[Singer/虹竹]] (F)
+> - **🎤 演唱：** [[Singer/StephanieH|StephanieH]] (Eb)
+> - **🎤 演唱：** [[Singer/小丰|小丰]] (Eb)
+> - **🎤 演唱：** [[Singer/虹竹|虹竹]] (F)
 > 
 > <hr style="margin: 0.5em 0; border-color: rgba(255,255,255,0.2);">
 > 

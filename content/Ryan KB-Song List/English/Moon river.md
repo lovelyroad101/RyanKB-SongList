@@ -7,7 +7,6 @@ tags:
   - Style/Piano
   - ORG_KEY/Db
   - Andy_Williams
-  - Singer/Djavan/G
 org_artist:
   - Andy Williams
 yt_link: https://music.youtube.com/watch?v=ef2om5-E5vI&si=ofwSBBs0eIpNMaOX
@@ -19,10 +18,9 @@ cssclasses:
 > 
 > <hr style="margin: 0.5em 0; border-color: rgba(255,255,255,0.2);">
 > 
-> - **🎤 演唱：** [[Singer/StephanieH]] (G)
-> - **🎤 演唱：** [[Singer/小丰]] (Ab)
-> - **🎤 演唱：** [[Singer/虹竹]] (C)
-> - **🎤 演唱：** [[Djavan]] (G)
+> - **🎤 演唱：** [[Singer/StephanieH|StephanieH]] (G)
+> - **🎤 演唱：** [[Singer/小丰|小丰]] (Ab)
+> - **🎤 演唱：** [[Singer/虹竹|虹竹]] (C)
 > 
 > <hr style="margin: 0.5em 0; border-color: rgba(255,255,255,0.2);">
 > 

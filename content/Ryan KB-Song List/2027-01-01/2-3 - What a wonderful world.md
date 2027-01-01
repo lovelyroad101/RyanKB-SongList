@@ -8,7 +8,6 @@ tags:
   - Style/109/110
   - ORG_KEY/F
   - Louis_Armstrong
-  - Singer/Djavan/A
 org_artist:
   - Louis Armstrong
 yt_link: https://music.youtube.com/watch?v=fnyMzZiKfkY&si=QXuUFituhliSC9_f
@@ -20,9 +19,8 @@ cssclasses:
 > 
 > <hr style="margin: 0.5em 0; border-color: rgba(255,255,255,0.2);">
 > 
-> - **🎤 演唱：** [[Singer/StephanieH]] (C)
-> - **🎤 演唱：** [[Singer/小丰]] (C)
-> - **🎤 演唱：** [[Djavan]] (A)
+> - **🎤 演唱：** [[Singer/StephanieH|StephanieH]] (C)
+> - **🎤 演唱：** [[Singer/小丰|小丰]] (C)
 > 
 > <hr style="margin: 0.5em 0; border-color: rgba(255,255,255,0.2);">
 > 

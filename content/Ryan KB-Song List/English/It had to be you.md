@@ -16,7 +16,7 @@ cssclasses:
 > 
 > <hr style="margin: 0.5em 0; border-color: rgba(255,255,255,0.2);">
 > 
-> - **🎤 演唱：** [[Singer/StephanieH]] (Eb)
+> - **🎤 演唱：** [[Singer/StephanieH|StephanieH]] (Eb)
 > 
 > <hr style="margin: 0.5em 0; border-color: rgba(255,255,255,0.2);">
 > 

@@ -4,7 +4,6 @@ tags:
   - ORG_KEY/C
   - Style/95/185
   - Elvis_Presley
-  - Singer/歐育齊/A
 org_artist:
   - Elvis Presley
 yt_link: https://music.youtube.com/watch?v=oA-ACOQSvwY&si=CC9X-ewu53eEz-DV
@@ -16,7 +15,7 @@ cssclasses:
 > 
 > <hr style="margin: 0.5em 0; border-color: rgba(255,255,255,0.2);">
 > 
-> - **🎤 演唱：** [[歐育齊]] (A)
+> - **🎤 演唱：** 
 > 
 > <hr style="margin: 0.5em 0; border-color: rgba(255,255,255,0.2);">
 > 

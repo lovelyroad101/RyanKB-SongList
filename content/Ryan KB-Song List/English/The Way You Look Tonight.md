@@ -6,7 +6,6 @@ tags:
   - Style/109/110
   - ORG_KEY/Eb
   - Frank_Sinatra
-  - Singer/Djavan/Ab
 org_artist:
   - Frank Sinatra
 yt_link: https://music.youtube.com/watch?v=YFham2Xu6nA&si=im4V-LMl4gJ-aj1i
@@ -18,9 +17,8 @@ cssclasses:
 > 
 > <hr style="margin: 0.5em 0; border-color: rgba(255,255,255,0.2);">
 > 
-> - **🎤 演唱：** [[Singer/StephanieH]] (Bb)
-> - **🎤 演唱：** [[Singer/虹竹]] (B)
-> - **🎤 演唱：** [[Djavan]] (Ab)
+> - **🎤 演唱：** [[Singer/StephanieH|StephanieH]] (Bb)
+> - **🎤 演唱：** [[Singer/虹竹|虹竹]] (B)
 > 
 > <hr style="margin: 0.5em 0; border-color: rgba(255,255,255,0.2);">
 > 

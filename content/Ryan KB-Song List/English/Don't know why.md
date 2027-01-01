@@ -7,7 +7,6 @@ tags:
   - Style/55/90
   - ORG_KEY/Bb
   - Norah_Jones
-  - Singer/Djavan/Bb
 org_artist:
   - Norah Jones
 yt_link: https://music.youtube.com/watch?v=GtOcxj3NDBI&si=TfZ9AEhwM42IMYKY
@@ -19,10 +18,9 @@ cssclasses:
 > 
 > <hr style="margin: 0.5em 0; border-color: rgba(255,255,255,0.2);">
 > 
-> - **🎤 演唱：** [[Singer/StephanieH]] (Bb)
-> - **🎤 演唱：** [[Singer/小丰]] (Bb)
-> - **🎤 演唱：** [[Singer/虹竹]] (C)
-> - **🎤 演唱：** [[Djavan]] (Bb)
+> - **🎤 演唱：** [[Singer/StephanieH|StephanieH]] (Bb)
+> - **🎤 演唱：** [[Singer/小丰|小丰]] (Bb)
+> - **🎤 演唱：** [[Singer/虹竹|虹竹]] (C)
 > 
 > <hr style="margin: 0.5em 0; border-color: rgba(255,255,255,0.2);">
 > 

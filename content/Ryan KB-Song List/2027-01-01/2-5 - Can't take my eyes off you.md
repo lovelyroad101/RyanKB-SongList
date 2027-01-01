@@ -7,7 +7,6 @@ tags:
   - Style/31/120
   - ORG_KEY/E
   - Morten_Harket
-  - Singer/Djavan/G
   - Style/152/120
   - Singer/小天/G
 org_artist:
@@ -21,11 +20,10 @@ cssclasses:
 > 
 > <hr style="margin: 0.5em 0; border-color: rgba(255,255,255,0.2);">
 > 
-> - **🎤 演唱：** [[Singer/StephanieH]] (G)
-> - **🎤 演唱：** [[Singer/虹竹]] (G)
-> - **🎤 演唱：** [[Singer/小丰]] (Ab)
-> - **🎤 演唱：** [[Djavan]] (G)
-> - **🎤 演唱：** [[Singer/小天]] (G)
+> - **🎤 演唱：** [[Singer/StephanieH|StephanieH]] (G)
+> - **🎤 演唱：** [[Singer/虹竹|虹竹]] (G)
+> - **🎤 演唱：** [[Singer/小丰|小丰]] (Ab)
+> - **🎤 演唱：** [[Singer/小天|小天]] (G)
 > 
 > <hr style="margin: 0.5em 0; border-color: rgba(255,255,255,0.2);">
 > 

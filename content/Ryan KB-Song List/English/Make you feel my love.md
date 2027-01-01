@@ -6,7 +6,6 @@ tags:
   - Style/Piano
   - ORG_KEY/Bb
   - Adele
-  - Singer/Djavan/Bb
 org_artist:
   - Adele
 yt_link: https://music.youtube.com/watch?v=9IzKueQ2ZxY&si=kNmOeIdgqQKLdgds
@@ -18,9 +17,8 @@ cssclasses:
 > 
 > <hr style="margin: 0.5em 0; border-color: rgba(255,255,255,0.2);">
 > 
-> - **🎤 演唱：** [[Singer/StephanieH]] (Bb)
-> - **🎤 演唱：** [[Singer/虹竹]] (C)
-> - **🎤 演唱：** [[Djavan]] (Bb)
+> - **🎤 演唱：** [[Singer/StephanieH|StephanieH]] (Bb)
+> - **🎤 演唱：** [[Singer/虹竹|虹竹]] (C)
 > 
 > <hr style="margin: 0.5em 0; border-color: rgba(255,255,255,0.2);">
 > 

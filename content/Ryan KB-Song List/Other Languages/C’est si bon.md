@@ -14,7 +14,7 @@ yt_link:
 > 
 > <hr style="margin: 0.5em 0; border: none; border-top: 1px solid currentColor; opacity: 0.2;">
 > 
-> - **🎤 演唱：** [[Singer/StephanieH]] (F)
+> - **🎤 演唱：** [[Singer/StephanieH|StephanieH]] (F)
 > 
 > <hr style="margin: 0.5em 0; border: none; border-top: 1px solid currentColor; opacity: 0.2;">
 > 
