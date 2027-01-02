@@ -72,10 +72,6 @@ let index = new FlexSearch.Document<Item>({
         tokenize: "forward",
       },
       {
-        field: "content",
-        tokenize: "forward",
-      },
-      {
         field: "tags",
         tokenize: "forward",
       },
@@ -86,7 +82,7 @@ let index = new FlexSearch.Document<Item>({
 const p = new DOMParser()
 const fetchContentCache: Map<FullSlug, Element[]> = new Map()
 const contextWindowWords = 30
-const numSearchResults = 8
+const numSearchResults = 20
 const numTagResults = 5
 
 const tokenizeTerm = (term: string) => {
@@ -313,7 +309,7 @@ async function setupSearch(searchElement: Element, currentSlug: FullSlug, data: 
       id,
       slug,
       title: searchType === "tags" ? data[slug].title : highlight(term, data[slug].title ?? ""),
-      content: highlight(term, data[slug].content ?? "", true),
+      content: "",
       tags: highlightTags(term.substring(1), data[slug].tags),
     }
   }
@@ -347,7 +343,7 @@ async function setupSearch(searchElement: Element, currentSlug: FullSlug, data: 
     itemTile.innerHTML = `
       <h3 class="card-title">${title}</h3>
       ${htmlTags}
-      <p class="card-description">${content}</p>
+      ${content ? `<p class="card-description">${content}</p>` : ``}
     `
     itemTile.addEventListener("click", (event) => {
       if (event.altKey || event.ctrlKey || event.metaKey || event.shiftKey) return
@@ -453,7 +449,7 @@ async function setupSearch(searchElement: Element, currentSlug: FullSlug, data: 
           query: query,
           // return at least 10000 documents, so it is enough to filter them by tag (implemented in flexsearch)
           limit: Math.max(numSearchResults, 10000),
-          index: ["title", "content"],
+          index: ["title"],
           tag: { tags: tag },
         })
         for (let searchResult of searchResults) {
@@ -474,7 +470,7 @@ async function setupSearch(searchElement: Element, currentSlug: FullSlug, data: 
       searchResults = await index.searchAsync({
         query: currentSearchTerm,
         limit: numSearchResults,
-        index: ["title", "content"],
+        index: ["title"],
       })
     }
 
@@ -483,10 +479,8 @@ async function setupSearch(searchElement: Element, currentSlug: FullSlug, data: 
       return results.length === 0 ? [] : ([...results[0].result] as number[])
     }
 
-    // order titles ahead of content
     const allIds: Set<number> = new Set([
       ...getByField("title"),
-      ...getByField("content"),
       ...getByField("tags"),
     ])
     const finalResults = [...allIds].map((id) => formatForDisplay(currentSearchTerm, id))
@@ -520,7 +514,7 @@ async function fillDocument(data: ContentIndex) {
         id,
         slug: slug as FullSlug,
         title: fileData.title,
-        content: fileData.content,
+        content: "",
         tags: fileData.tags,
       }),
     )
