@@ -376,12 +376,23 @@ document.addEventListener("prenav", async () => {
 
 document.addEventListener("nav", async (e: CustomEventMap["nav"]) => {
   const currentSlug = e.detail.url
+
+  // 手機版一進入頁面就先收合側邊欄並解除背景捲動鎖定，避免載入清單期間閃爍或卡住主頁捲動
+  for (const explorer of document.getElementsByClassName("explorer")) {
+    const mobileExplorer = explorer.querySelector(".mobile-explorer")
+    if (mobileExplorer && mobileExplorer.checkVisibility()) {
+      explorer.classList.add("collapsed")
+      explorer.setAttribute("aria-expanded", "false")
+      document.documentElement.classList.remove("mobile-no-scroll")
+    }
+  }
+
   await setupExplorer(currentSlug)
 
   // if mobile hamburger is visible, collapse by default
   for (const explorer of document.getElementsByClassName("explorer")) {
     const mobileExplorer = explorer.querySelector(".mobile-explorer")
-    if (!mobileExplorer) return
+    if (!mobileExplorer) continue
 
     if (mobileExplorer.checkVisibility()) {
       explorer.classList.add("collapsed")
@@ -396,12 +407,19 @@ document.addEventListener("nav", async (e: CustomEventMap["nav"]) => {
 })
 
 window.addEventListener("resize", function () {
-  // Desktop explorer opens by default, and it stays open when the window is resized
-  // to mobile screen size. Applies `no-scroll` to <html> in this edge case.
+  // Only lock background scroll on mobile when explorer is loaded and actually open
   const explorer = document.querySelector(".explorer")
-  if (explorer && !explorer.classList.contains("collapsed")) {
+  const mobileExplorer = explorer?.querySelector(".mobile-explorer")
+  if (
+    explorer &&
+    mobileExplorer &&
+    mobileExplorer.checkVisibility() &&
+    !mobileExplorer.classList.contains("hide-until-loaded") &&
+    !explorer.classList.contains("collapsed")
+  ) {
     document.documentElement.classList.add("mobile-no-scroll")
-    return
+  } else {
+    document.documentElement.classList.remove("mobile-no-scroll")
   }
 })
 

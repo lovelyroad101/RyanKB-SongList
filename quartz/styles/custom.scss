@@ -97,6 +97,10 @@ pre > code > [data-line] {
     transition: none !important;
     visibility: visible !important;
   }
+  .explorer .hide-until-loaded ~ .explorer-content {
+    display: none !important;
+    visibility: hidden !important;
+  }
   .explorer .explorer-content {
     position: fixed !important;
     top: 0 !important;
