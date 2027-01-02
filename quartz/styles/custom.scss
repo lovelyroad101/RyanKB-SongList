@@ -200,7 +200,7 @@ article.two-col > * {
 /* 有 --- 分隔線時：info 後、hr 前放左欄；hr 之後放右欄 */
 article.two-col:has(> hr) > *:not(blockquote.info):not(hr):not(hr ~ *) {
   grid-column: 1;
-  grid-row: 2 / span 99;
+  grid-row: auto / span 99;
   position: sticky;
   top: 1.5rem;
   margin: 0 !important;
