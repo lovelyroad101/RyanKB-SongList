@@ -197,6 +197,13 @@ article.two-col > * {
   grid-column: 1 / -1;
 }
 
+/* 資訊框與演出導覽列一律跨雙欄滿寬顯示（含放在最底部時） */
+article.two-col > blockquote.info {
+  grid-column: 1 / -1 !important;
+  position: static !important;
+  grid-row: auto !important;
+}
+
 /* 有 --- 分隔線時：info 後、hr 前放左欄；hr 之後放右欄 */
 article.two-col:has(> hr) > *:not(blockquote.info):not(hr):not(hr ~ *) {
   grid-column: 1;
