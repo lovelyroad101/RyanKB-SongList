@@ -180,6 +180,34 @@ pre > code > [data-line] {
     display: none !important;
 }
 
+/* 手機版分類／歌單列表頁：隱藏前置日期，每首歌單行顯示不換行 */
+@media all and (max-width: 800px) {
+  ul.section-ul li.section-li {
+    margin-bottom: 0.55rem !important;
+  }
+  ul.section-ul li.section-li > .section {
+    display: block !important;
+    grid-template-columns: 1fr !important;
+  }
+  ul.section-ul li.section-li > .section > .meta {
+    display: none !important;
+  }
+  ul.section-ul li.section-li > .section > .desc {
+    min-width: 0;
+    width: 100%;
+  }
+  ul.section-ul li.section-li > .section > .desc > h3,
+  ul.section-ul li.section-li > .section > .desc > h3 > a {
+    display: block !important;
+    width: 100%;
+    white-space: nowrap !important;
+    overflow: hidden !important;
+    text-overflow: ellipsis !important;
+    font-size: 1rem !important;
+    line-height: 1.45 !important;
+  }
+}
+
 /* ======================================================
    cssclasses: [two-col] 通用雙欄歌單排版
    支援 --- 分隔左/右欄（圖+文、文+圖、純文+純文皆可）
