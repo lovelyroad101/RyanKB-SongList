@@ -195,16 +195,23 @@ pre > code > [data-line] {
   ul.section-ul li.section-li > .section > .desc {
     min-width: 0;
     width: 100%;
+    overflow-x: auto !important;
+    overflow-y: hidden !important;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
   }
-  ul.section-ul li.section-li > .section > .desc > h3,
-  ul.section-ul li.section-li > .section > .desc > h3 > a {
-    display: block !important;
-    width: 100%;
-    white-space: nowrap !important;
-    overflow: hidden !important;
-    text-overflow: ellipsis !important;
+  ul.section-ul li.section-li > .section > .desc::-webkit-scrollbar {
+    display: none;
+  }
+  ul.section-ul li.section-li > .section > .desc > h3 {
+    margin: 0 !important;
     font-size: 1rem !important;
     line-height: 1.45 !important;
+    white-space: nowrap !important;
+  }
+  ul.section-ul li.section-li > .section > .desc > h3 > a {
+    display: inline-block !important;
+    white-space: nowrap !important;
   }
 }
 
